@@ -23,3 +23,7 @@ The FastAPI backend now runs through Compose with locked Python dependencies. Li
 ## Development workflow update
 
 The root AGENTS.md now requires an evidence-based **Next Development Step** and a copy-ready prompt after every development task. S0-03 remains in progress. Increment 2 covers shared request validation and sanitized exception handling and is pending review before execution.
+
+## S0-03 · Increment 2 completed
+
+API v1 now attaches server-generated request IDs to HTTP responses, sanitizes validation and exception responses, and correlates structured diagnostics. All 32 backend tests passed. Compose verified healthy dependencies, both health routes, and real 404/405 responses. See the [API contract](api/ERROR_HANDLING.md) and [test evidence](sprints/sprint-00/TEST_RESULTS.md). S0-03 remains in progress; Increment 3 is pending review.

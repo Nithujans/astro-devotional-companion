@@ -46,3 +46,13 @@ All three services subsequently reported healthy and a final HTTP request return
 Installed runtime dependencies include FastAPI 0.165.0, Uvicorn 0.55.0, Pydantic Settings 2.16.3, asyncpg 0.32.0 and redis 8.2.0. Test dependencies include pytest 9.2.0 and HTTPX 0.29.0. See apps/backend/uv.lock for the complete resolution and hashes.
 
 Created under apps/backend: .dockerignore, Dockerfile, pyproject.toml, uv.lock, app/config.py, app/main.py, app/probes.py and tests/test_health.py. Updated docker-compose.yml, .env.example, README.md, project status, ADR-0001, traceability matrix, sprint board, blockers and this evidence record.
+
+## S0-03 increment 2 · 30 November 2026
+
+- Baseline main at 013ce60. Existing root AGENTS, status and board edits were present. The earlier test image passed 9 tests and emitted the Starlette 1.10.0 warning on the HTTPX 0.29.0 fallback. Inspection of the installed Starlette client confirmed it prefers HTTPX2.
+- Ran uv lock against the digest-pinned backend toolchain. Runtime versions remained FastAPI 0.165.0, Starlette 1.10.0 and Pydantic 2.14.4. Dev HTTPX2 resolved to 2.17.0.
+- Built the tests target and ran docker run --rm --network none astro-s003-i2-tests. Final result: 32 passed in 4.06s, 0 failed, 0 skipped, 0 blocked; no warnings reported. All 9 existing health tests and 23 new cases passed. The new cases include 12 overlapping requests and request-context cleanup, supplied and unsafe correlation headers, malformed and invalid bodies, redaction, safe 405 headers, unexpected failures and subsequent healthy requests.
+- An isolated Uvicorn server on an ephemeral loopback port returned 400 (malformed JSON), 422 (schema), 500 (unexpected exception) and then 200 (liveness). Test routes exist only in the tests.
+- The first standalone offline lock check lacked a writable cache for the non-root user. Retried with docker run --rm --network none -e UV_CACHE_DIR=/tmp/uv-cache astro-s003-i2-tests uv lock --check --offline. Passed; 29 resolved entries.
+- Ran docker compose --env-file .env.example up -d --build --wait. All three containers reported healthy. Loopback HTTP checks with Invoke-WebRequest returned GET /api/v1/health/live 200, GET /api/v1/health/ready 200 (both dependencies up), GET /unknown 404 and POST /api/v1/health/live 405 (Allow includes GET). Each carried a server UUID; both errors matched their header IDs. Compose log checks found the correlated 404/405 events and no synthetic query marker or traceback.
+- Dependency outages and bounded timeout were exercised by the regression suite. Physical service interruptions were last exercised in Increment 1. No backend lint or type-check command is configured.

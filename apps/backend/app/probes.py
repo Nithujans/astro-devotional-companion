@@ -1,5 +1,4 @@
 import asyncio
-import json
 import logging
 from collections.abc import Awaitable, Callable
 
@@ -8,9 +7,9 @@ from redis.asyncio import Redis
 from redis.exceptions import RedisError
 
 from app.config import Settings
+from app.request_context import log_event
 
 Probe = Callable[[Settings], Awaitable[bool]]
-logger = logging.getLogger("astro.health")
 
 
 async def postgres_ready(settings: Settings) -> bool:
@@ -47,5 +46,5 @@ async def check(name: str, probe: Probe, settings: Settings) -> str:
     except (OSError, asyncpg.PostgresError, asyncpg.InterfaceError, RedisError):
         pass
 
-    logger.warning(json.dumps({"event": "dependency_unavailable", "dependency": name}))
+    log_event(logging.WARNING, "dependency_unavailable", dependency=name)
     return "down"

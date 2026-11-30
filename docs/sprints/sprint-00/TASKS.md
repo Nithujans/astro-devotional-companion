@@ -6,7 +6,7 @@ The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 pl
 |---|---|---|---|
 | S0-01 | Project documentation and architecture | DONE | Repository guides, diagrams, module map, risks and ADR-0001 |
 | S0-02 | Development environment | IN_PROGRESS | PostgreSQL, Redis and locked backend verified; frontend service pending |
-| S0-03 | Backend foundation | IN_PROGRESS | Increment 1 verified live/ready, bounded outages, redaction and recovery; shared API errors and middleware pending |
+| S0-03 | Backend foundation | IN_PROGRESS | Increments 1 and 2 verified. Configurable CORS and security middleware pending. |
 | S0-04 | Web foundation | NOT_STARTED | Build accessible Next.js shell and test locale selection and error handling |
 | S0-05 | Persistence and migrations | NOT_STARTED | Test upgrade and downgrade; distinguish proposed and implemented schema |
 | S0-06 | Pure calculation domain and ephemeris contract | NOT_STARTED | Exercise integer operations and duration mathematics independently of providers |
@@ -19,6 +19,10 @@ The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 pl
 
 Start with 01/02, then develop 03/04/05. Pair 06 with 07. Run 08 and 12 alongside engineering. Introduce 09/11 controls with each implementation and automate them in 10. Review the checklist in [the completion report](COMPLETION_REPORT.md) before requesting approval.
 
-### S0-03 · Increment 2 · NOT_STARTED
+### S0-03 · Increment 2 · DONE
 
-Recommended next increment for review: implement shared request validation and sanitized exception handling using the Increment 1 app factory and locked test environment. Verify malformed requests, unexpected errors, redaction and the existing health contracts. The root AGENTS.md governs the handoff after each increment.
+Shared validation, JSON and HTTP exception handling, request IDs and correlated diagnostics verified. All 32 tests passed, including all nine health regressions. The root AGENTS.md governs the handoff after each increment.
+
+### S0-03 · Increment 3 · NOT_STARTED
+
+Recommended for review: configure explicit CORS origins and baseline API security headers. Test allowed/disallowed origins, preflights and header coverage on health and error responses. Preserve request ID and error contracts.

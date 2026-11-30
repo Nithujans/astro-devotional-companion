@@ -10,3 +10,5 @@
 | B06 | RESOLVED. Local Docker engine started; PostgreSQL and Redis passed live checks. | Local development | Live SQL/Redis smoke checks |
 
 S0-03 increment 1 verification completed using the container Python runtime. B01 (missing secondary report) remains open and does not block backend engineering. The test client emitted one upstream HTTPX deprecation warning; revisit the client dependency during S0-09.
+
+Increment 2 closed the Starlette TestClient warning by replacing the dev-only HTTPX fallback with HTTPX2 2.17.0. The earlier unexplained backend start-timestamp change remains open for investigation. B01 remains open. Neither blocked the Increment 2 checks.

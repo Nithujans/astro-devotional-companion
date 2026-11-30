@@ -4,7 +4,7 @@
 |---|---|---|
 | S0-01 | §§3–6, M30/M31, Appendix L | Repository guides, diagrams, module map, risks and ADR-0001 |
 | S0-02 | §3.3, M31 | PostgreSQL, Redis and locked backend verified; frontend service pending |
-| S0-03 | §3.3, M26/M31 | Increment 1 verified live/ready, bounded outages, redaction and recovery; shared API errors and middleware pending |
+| S0-03 | §3.3, M26/M31 | Health and API error contracts verified under M26/M30/M31. See docs/api/ERROR_HANDLING.md and S0-03 Increment 2 test evidence. CORS/security middleware pending. |
 | S0-04 | D-19, M32 | Build accessible Next.js shell and test locale selection and error handling |
 | S0-05 | §3.3, M31 | Test upgrade and downgrade; distinguish proposed and implemented schema |
 | S0-06 | FR-03.15, M03/M05/M06, D-02/D-07 | Exercise integer operations and duration mathematics independently of providers |

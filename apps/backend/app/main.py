@@ -4,6 +4,7 @@ from fastapi import APIRouter, FastAPI
 from fastapi.responses import JSONResponse
 
 from app.config import Settings
+from app.errors import install_error_handling
 from app.probes import Probe, check, postgres_ready, redis_ready
 
 
@@ -14,6 +15,7 @@ def create_app(
 ) -> FastAPI:
     config = settings or Settings()
     app = FastAPI(title="ASTRO development API", version="0.1.0")
+    install_error_handling(app)
     router = APIRouter(prefix="/api/v1/health", tags=["health"])
 
     @router.get("/live")
