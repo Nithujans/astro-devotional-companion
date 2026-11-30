@@ -8,3 +8,5 @@
 | B04 | Pin initial balance rounding and confirm birth inputs before date-dependent TC-DASHA-01 assertions. | Astronomy lead and advisor | Exact golden dates |
 | B05 | Verify reviewer qualifications, source permissions and assignments; record Appendix L approvals. | Content lead and owner | Content readiness and sprint review |
 | B06 | RESOLVED. Local Docker engine started; PostgreSQL and Redis passed live checks. | Local development | Live SQL/Redis smoke checks |
+
+S0-03 increment 1 verification completed using the container Python runtime. B01 (missing secondary report) remains open and does not block backend engineering. The test client emitted one upstream HTTPX deprecation warning; revisit the client dependency during S0-09.

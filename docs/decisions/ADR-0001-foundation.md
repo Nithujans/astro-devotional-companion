@@ -7,3 +7,5 @@ Run PostgreSQL 16 and Redis 7 with Docker Compose. Bind ports to loopback, use s
 This keeps local setup independent of cloud hosting, D-15 residency and ephemeris procurement. Native applications and production deployment remain later decisions.
 
 The cross-platform setup entry point uses the Node standard library, already required by the planned Next.js client. It performs exclusive first-use creation of .env and delegates validation to Compose.
+
+For the S0-03 development backend, use a digest-pinned CPython 3.12/uv image and uv.lock for runtime and test dependencies. Pydantic Settings reads the environment. Each readiness request opens short-lived asyncpg and redis.asyncio connections in parallel and closes them after use. This keeps health probes independent of future application pools and removes startup dependency ordering. The development API binds to loopback on the host and runs as a non-root container user.

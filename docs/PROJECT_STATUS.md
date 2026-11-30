@@ -15,3 +15,7 @@ Follow the [task board](sprints/sprint-00/TASKS.md), [test evidence](sprints/spr
 ## Master prompt batch · 30 November 2026
 
 Started from clean main at 20ba56b. The master prompt, board and traceability matrix now cover S0-01 through S0-12. S0-01 documentation is complete. S0-02 has a cross-platform Node setup command and verified PostgreSQL and Redis services. Next, implement S0-03 backend startup and dependency-aware readiness, then add the backend service and lock its dependencies. Frontend startup, migrations, CI and Phase 1A approval remain pending.
+
+## S0-03 · Increment 1
+
+The FastAPI backend now runs through Compose with locked Python dependencies. Liveness and readiness passed unit and real HTTP checks, including independent dependency failures and recovery. S0-03 remains IN_PROGRESS. Next implement shared validation and sanitized exception handling, followed by configurable CORS/security middleware and the S0-05 persistence and migration integration. [Evidence](sprints/sprint-00/TEST_RESULTS.md)

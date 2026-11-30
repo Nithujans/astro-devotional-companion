@@ -5,8 +5,8 @@ The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 pl
 | ID | Deliverable | Status | Acceptance evidence |
 |---|---|---|---|
 | S0-01 | Project documentation and architecture | DONE | Repository guides, diagrams, module map, risks and ADR-0001 |
-| S0-02 | Development environment | IN_PROGRESS | Local dependency setup; app containers and dependency locks pending |
-| S0-03 | Backend foundation | NOT_STARTED | Test API liveness and dependency-aware readiness, errors and redaction |
+| S0-02 | Development environment | IN_PROGRESS | PostgreSQL, Redis and locked backend verified; frontend service pending |
+| S0-03 | Backend foundation | IN_PROGRESS | Increment 1 verified live/ready, bounded outages, redaction and recovery; shared API errors and middleware pending |
 | S0-04 | Web foundation | NOT_STARTED | Build accessible Next.js shell and test locale selection and error handling |
 | S0-05 | Persistence and migrations | NOT_STARTED | Test upgrade and downgrade; distinguish proposed and implemented schema |
 | S0-06 | Pure calculation domain and ephemeris contract | NOT_STARTED | Exercise integer operations and duration mathematics independently of providers |

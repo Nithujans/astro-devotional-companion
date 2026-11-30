@@ -27,3 +27,11 @@ docker compose stop
 The SQL command uses the example database and user. A healthy local stack returns one SQL row and Redis PONG. Follow [Sprint 0 status](docs/PROJECT_STATUS.md) for implementation and test evidence.
 
 Run `node scripts/setup/local.mjs` from the repository root. It creates `.env` on first use, preserves existing settings and validates the Compose configuration. Follow the Compose commands above to start and test the services.
+
+## Backend health checks
+
+From the repository root run `docker compose --env-file .env.example up -d --build --wait` for the example stack, or omit `--env-file .env.example` to use your local .env. The backend is bound to 127.0.0.1:8000 by default (BACKEND_PORT).
+
+GET /api/v1/health/live returns 200 while the API can serve requests. GET /api/v1/health/ready runs SELECT 1 and PING concurrently and returns 503 if either fails. Each probe has a two-second default budget, configurable via HEALTH_TIMEOUT_SECONDS (positive, maximum five seconds). Allow transport and scheduling overhead; the local HTTP smoke check uses a four-second client deadline at the default setting. The backend can start independently with `docker compose up -d --build backend`.
+
+Run the isolated tests with `docker build --target tests -t astro-backend-s003-tests apps/backend` followed by `docker run --rm --network none astro-backend-s003-tests`.

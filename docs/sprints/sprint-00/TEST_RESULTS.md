@@ -18,3 +18,31 @@ Application tests executed: 0. The starting repository contained no application 
 - Ran `docker compose --env-file .env.example up -d --wait postgres redis` in the actual checkout. Both services reported healthy.
 - Ran `docker compose --env-file .env.example exec -T postgres psql -U astro_dev -d astro_dev -Atc "SELECT 1"` and received 1. Ran `docker compose --env-file .env.example exec -T redis redis-cli ping` and received PONG. Both exited 0.
 - No backend, frontend or migration tests were available. An early Python setup prototype could not run because the local Python installation lacked its encodings module. The delivered setup uses the existing Node runtime and no third-party packages.
+
+## S0-03 increment 1 · 30 November 2026
+
+Baseline main at ab8b12f was clean. Verified plan §3.3, M26 and M31. Docker Desktop was offline initially and started with `docker desktop start --detach`. All Compose commands below used `docker compose --env-file .env.example` in the repository root.
+
+| Command or check | Observed result |
+|---|---|
+| Compose `up -d --wait postgres redis`, PostgreSQL `SELECT 1`, Redis `PING` | Both containers healthy, SQL returned 1, Redis returned PONG. |
+| `uv lock` inside the pinned image | Resolved 28 project and dependency entries. Locked installation succeeded with uv 0.9.30 and CPython 3.12.12. |
+| Compose `up --build -d --wait backend` | Built image and passed container liveness check. |
+| `docker build --target tests -t astro-backend-s003-tests apps/backend` then `docker run --rm --network none astro-backend-s003-tests` | Pytest 9 passed, 0 failed, 0 skipped, 0 blocked; 1 upstream HTTPX test-client deprecation warning. Injected async probes tested independent liveness, readiness combinations, error redaction, cancellation and recovery. |
+| `curl.exe --noproxy '*' --max-time 4` against both health routes; Compose `pause` and `unpause` for each dependency and both together | Results below. Each dependency was restored in a finally block. |
+| `docker inspect` before and after failure sequence | Backend container ID checked by the same inspection handle; start timestamp unchanged during the sequence, restart count 0. |
+| Compose `logs --no-color backend` | Failure records contained the event and dependency label. No example password, PostgreSQL/Redis URI or traceback matched the check. |
+
+| Live scenario | Liveness | Readiness | PostgreSQL / Redis | Readiness time |
+|---|---|---|---|---|
+| Healthy | 200 | 200 | up / up | 48 ms |
+| PostgreSQL paused | 200 | 503 | down / up | 2.007 s |
+| Redis paused | 200 | 503 | up / down | 2.008 s |
+| Both paused | 200 | 503 | down / down | 2.008 s |
+| After each restoration | — | 200 on all three requests | up / up | 21–23 ms |
+
+All three services subsequently reported healthy and a final HTTP request returned ready. A later inspection showed a different backend start timestamp after the outage sequence; its cause was not established. Recovery to HTTP 200 was verified before that change.
+
+Installed runtime dependencies include FastAPI 0.165.0, Uvicorn 0.55.0, Pydantic Settings 2.16.3, asyncpg 0.32.0 and redis 8.2.0. Test dependencies include pytest 9.2.0 and HTTPX 0.29.0. See apps/backend/uv.lock for the complete resolution and hashes.
+
+Created under apps/backend: .dockerignore, Dockerfile, pyproject.toml, uv.lock, app/config.py, app/main.py, app/probes.py and tests/test_health.py. Updated docker-compose.yml, .env.example, README.md, project status, ADR-0001, traceability matrix, sprint board, blockers and this evidence record.
