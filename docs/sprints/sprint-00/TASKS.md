@@ -18,3 +18,7 @@ The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 pl
 | S0-12 | Decisions and blockers | IN_PROGRESS | Decision register exists; reference, licensing and owner approvals outstanding |
 
 Start with 01/02, then develop 03/04/05. Pair 06 with 07. Run 08 and 12 alongside engineering. Introduce 09/11 controls with each implementation and automate them in 10. Review the checklist in [the completion report](COMPLETION_REPORT.md) before requesting approval.
+
+### S0-03 · Increment 2 · NOT_STARTED
+
+Recommended next increment for review: implement shared request validation and sanitized exception handling using the Increment 1 app factory and locked test environment. Verify malformed requests, unexpected errors, redaction and the existing health contracts. The root AGENTS.md governs the handoff after each increment.

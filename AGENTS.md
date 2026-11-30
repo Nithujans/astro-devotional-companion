@@ -72,3 +72,20 @@ Track owners, state, evidence and blocking phase in the decision register. In pa
 ## 9. Codex response contract
 
 For each implementation batch reply concisely with: **scope & source IDs → changes → tests (command/result) → blockers/decisions → next small task**. Do not claim to have accessed a repo, run commands, created files or confirmed an external fact without evidence. Ask only about a genuinely blocking choice; proceed with independent safe work where possible.
+
+## Mandatory Next-Step Recommendation
+
+After every ASTRO development task, increment, or batch, the final response MUST include a section titled **Next Development Step**.
+
+1. State whether the current task is COMPLETED, PARTIALLY COMPLETED, or BLOCKED. Support the status with actual implementation and test evidence, including which checks ran and any verification gaps.
+2. Identify the exact next task ID and increment from the approved Sprint 0 task board.
+3. Explain what the next increment will implement and why it follows from the current results.
+4. List its dependencies, prerequisites, and unresolved blockers.
+5. Provide clear, verifiable acceptance criteria for the next increment.
+6. Include a complete, copy-ready Codex prompt for starting that increment.
+7. Keep the recommendation within the current sprint unless the sprint completion criteria have been satisfied and the project owner has approved the next phase.
+8. Update `docs/PROJECT_STATUS.md` and the relevant sprint tracking documents to reflect actual progress.
+
+If the current task is incomplete, recommend the next logical increment or remediation task. Never skip ahead. Never claim tests, commits, deployments, or stakeholder approvals occurred without evidence.
+
+Never automatically begin the next increment. Recommend it, provide its prompt, then stop for review.

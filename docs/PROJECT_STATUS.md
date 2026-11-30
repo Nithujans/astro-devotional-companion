@@ -19,3 +19,7 @@ Started from clean main at 20ba56b. The master prompt, board and traceability ma
 ## S0-03 · Increment 1
 
 The FastAPI backend now runs through Compose with locked Python dependencies. Liveness and readiness passed unit and real HTTP checks, including independent dependency failures and recovery. S0-03 remains IN_PROGRESS. Next implement shared validation and sanitized exception handling, followed by configurable CORS/security middleware and the S0-05 persistence and migration integration. [Evidence](sprints/sprint-00/TEST_RESULTS.md)
+
+## Development workflow update
+
+The root AGENTS.md now requires an evidence-based **Next Development Step** and a copy-ready prompt after every development task. S0-03 remains in progress. Increment 2 covers shared request validation and sanitized exception handling and is pending review before execution.
