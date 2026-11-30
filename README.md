@@ -25,3 +25,5 @@ docker compose stop
 ```
 
 The SQL command uses the example database and user. A healthy local stack returns one SQL row and Redis PONG. Follow [Sprint 0 status](docs/PROJECT_STATUS.md) for implementation and test evidence.
+
+Run `node scripts/setup/local.mjs` from the repository root. It creates `.env` on first use, preserves existing settings and validates the Compose configuration. Follow the Compose commands above to start and test the services.

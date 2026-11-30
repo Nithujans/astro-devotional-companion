@@ -1,15 +1,16 @@
-# Sprint 0 traceability
+# Sprint 0 requirements traceability
 
-| Source | Task | Acceptance evidence sought |
+| Task | Governing source | Evidence |
 |---|---|---|
-| §§3–6, Appendix L, M30/M31 | S0-01 | Inventory, ADR and decision register |
-| §3.3, M31 | S0-02 | Compose configuration and setup guide; live startup pending |
-| §3.3, M26/M31 | S0-03 | Test liveness and dependency failure separately |
-| D-19, M32 | S0-04 | Build and smoke-test Next.js shell |
-| §3.3, M31 | S0-05 | Exercise SQL, Redis and reversible migration |
-| FR-03.15, M05/M06, Appendices A.6/D.2/D.4 | S0-06 | Exercise segment boundaries and exact partial balance |
-| M03, D-02, Appendix D | S0-07 | Synthetic contract test; independent comparison requires reference inputs |
-| Appendix D.1/D.6, M30 | S0-08 | Track TC-REF-01 and 19 additional profiles |
-| R1/R2/R5/R7, M09–M11, Appendices G/L | S0-09 | Intake checklist available; assignments and rights evidence pending |
-| M25/M26/M30/M31 | S0-10 | Run lint, types, tests, dependency and secret checks |
-| §6, Appendix L | S0-11 | Review engineering evidence and record owner decision |
+| S0-01 | §§3–6, M30/M31, Appendix L | Repository guides, diagrams, module map, risks and ADR-0001 |
+| S0-02 | §3.3, M31 | Local dependency setup; app containers and dependency locks pending |
+| S0-03 | §3.3, M26/M31 | Test API liveness and dependency-aware readiness, errors and redaction |
+| S0-04 | D-19, M32 | Build accessible Next.js shell and test locale selection and error handling |
+| S0-05 | §3.3, M31 | Test upgrade and downgrade; distinguish proposed and implemented schema |
+| S0-06 | FR-03.15, M03/M05/M06, D-02/D-07 | Exercise integer operations and duration mathematics independently of providers |
+| S0-07 | M30, Appendix D | Exercise boundaries and known TC-DASHA-01 inputs; track 20 trusted profiles |
+| S0-08 | R1/R2/R5/R7, M09–M12 | Intake checklist exists; version, integrity and reviewer templates pending |
+| S0-09 | M25/M26/M30 | Run unit, integration, golden and E2E suites, lint, types and security scans |
+| S0-10 | M26/M30/M31 | Validate backend, web, migration and scanning jobs |
+| S0-11 | R8, M25/M26/M31 | Document and review threats, data classes, access, recovery and log controls |
+| S0-12 | §§4/6, Appendix L | Decision register exists; reference, licensing and owner approvals outstanding |

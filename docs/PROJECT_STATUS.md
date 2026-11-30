@@ -11,3 +11,7 @@ Local main at 422627c matched origin/main. The working tree already contained th
 The checkout contained the README, AGENTS instructions, workflow PDF, SRS, plan, architecture blueprint, sprint prompt and desktop.ini. No application, dependency manifest, lockfile, test suite or CI workflow was present at inspection.
 
 Follow the [task board](sprints/sprint-00/TASKS.md), [test evidence](sprints/sprint-00/TEST_RESULTS.md) and [blockers](sprints/sprint-00/BLOCKERS.md).
+
+## Master prompt batch · 30 November 2026
+
+Started from clean main at 20ba56b. The master prompt, board and traceability matrix now cover S0-01 through S0-12. S0-01 documentation is complete. S0-02 has a cross-platform Node setup command and verified PostgreSQL and Redis services. Next, implement S0-03 backend startup and dependency-aware readiness, then add the backend service and lock its dependencies. Frontend startup, migrations, CI and Phase 1A approval remain pending.

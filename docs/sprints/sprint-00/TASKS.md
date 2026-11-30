@@ -1,17 +1,20 @@
 # Sprint 0 board
 
-| Task | Deliverable | Status | Evidence or acceptance step |
-|---|---|---|---|
-| S0-01 | Repository inventory and decisions | DONE | Inventory, ADR and decision register |
-| S0-02 | Development environment | IN_PROGRESS | Compose configuration and setup guide; live startup pending |
-| S0-03 | FastAPI health and readiness | NOT_STARTED | Test liveness and dependency failure separately |
-| S0-04 | Accessible web shell | NOT_STARTED | Build and smoke-test Next.js shell |
-| S0-05 | Service connections and migration | NOT_STARTED | Exercise SQL, Redis and reversible migration |
-| S0-06 | Integer and Dasha mathematics | NOT_STARTED | Exercise segment boundaries and exact partial balance |
-| S0-07 | Ephemeris contract and validation | NOT_STARTED | Synthetic contract test; independent comparison requires reference inputs |
-| S0-08 | Reference harness | NOT_STARTED | Track TC-REF-01 and 19 additional profiles |
-| S0-09 | Source and reviewer intake | IN_PROGRESS | Intake checklist available; assignments and rights evidence pending |
-| S0-10 | CI and security checks | NOT_STARTED | Run lint, types, tests, dependency and secret checks |
-| S0-11 | Sprint review | NOT_STARTED | Review engineering evidence and record owner decision |
+The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 plan governs product requirements. Earlier records used S0-07 for the ephemeris contract (now 06), S0-08 for reference tests (now 07), S0-09 for content (now 08), S0-10 for quality and CI (now 09/10) and S0-11 for sprint review (now the completion report).
 
-Sequence 01 → 02 → 03/04/05 → 06/07/08 → 10 → 11. Source intake (09) runs alongside engineering.
+| ID | Deliverable | Status | Acceptance evidence |
+|---|---|---|---|
+| S0-01 | Project documentation and architecture | DONE | Repository guides, diagrams, module map, risks and ADR-0001 |
+| S0-02 | Development environment | IN_PROGRESS | Local dependency setup; app containers and dependency locks pending |
+| S0-03 | Backend foundation | NOT_STARTED | Test API liveness and dependency-aware readiness, errors and redaction |
+| S0-04 | Web foundation | NOT_STARTED | Build accessible Next.js shell and test locale selection and error handling |
+| S0-05 | Persistence and migrations | NOT_STARTED | Test upgrade and downgrade; distinguish proposed and implemented schema |
+| S0-06 | Pure calculation domain and ephemeris contract | NOT_STARTED | Exercise integer operations and duration mathematics independently of providers |
+| S0-07 | Golden test harness and reference collection | NOT_STARTED | Exercise boundaries and known TC-DASHA-01 inputs; track 20 trusted profiles |
+| S0-08 | Content provenance and review | IN_PROGRESS | Intake checklist exists; version, integrity and reviewer templates pending |
+| S0-09 | Testing and engineering quality | NOT_STARTED | Run unit, integration, golden and E2E suites, lint, types and security scans |
+| S0-10 | CI workflows | NOT_STARTED | Validate backend, web, migration and scanning jobs |
+| S0-11 | Security and privacy | NOT_STARTED | Document and review threats, data classes, access, recovery and log controls |
+| S0-12 | Decisions and blockers | IN_PROGRESS | Decision register exists; reference, licensing and owner approvals outstanding |
+
+Start with 01/02, then develop 03/04/05. Pair 06 with 07. Run 08 and 12 alongside engineering. Introduce 09/11 controls with each implementation and automate them in 10. Review the checklist in [the completion report](COMPLETION_REPORT.md) before requesting approval.

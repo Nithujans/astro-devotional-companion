@@ -35,3 +35,5 @@
 | D-22 | Sunrise standard (upper limb or disc centre, refraction) | Tradition advisor | M18 build |
 
 Ephemeris licensing is OPEN. Engineering and the project owner must document an approved provider route and validation evidence before production use. Initial Dasha balance rounding requires separate evidence from D-07 whole-year stepping.
+
+The master prompt revises the sprint task IDs. Provider contract work belongs to S0-06 and reference evidence to S0-07. Decision owners and deadlines continue to follow plan §4.
