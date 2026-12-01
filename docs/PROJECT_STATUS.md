@@ -54,3 +54,9 @@ Completed the [ephemeris options brief](decisions/DECISION_REGISTER.md#s0-12-inc
 S0-12 Increment 2 completed the [deployment rights assessment](decisions/DECISION_REGISTER.md#s0-12-increment-2-deployment-rights-assessment). Web/PWA first and local Compose are confirmed. Legal operator, ownership and customer access await owner evidence. Provider selection, procurement and independent astronomical verification remain OPEN. Phase 1A remains gated.
 
 S0-12 Increment 3 is BLOCKED pending the dated owner declaration. The [intake record](decisions/DECISION_REGISTER.md#s0-12-increment-3-owner-declaration-intake) identifies the missing operator, signing authority, server/client title references and five deployment dispositions. Resume this increment when owner evidence arrives. Provider selection, procurement and TC-REF-01 validation remain OPEN.
+
+The returned owner form contained no answers or evidence references. S0-12 Increment 3 remains BLOCKED on owner input.
+
+Current S0-12 Increment 3 status: owner statements and five deployment choices are recorded in the [current owner response](decisions/DECISION_REGISTER.md#current-owner-response). Separate-customer deployments are intended. Owner-specified declaration date is 14 January 2027. Increment 3 intake is complete. Rights evidence and counsel review remain outstanding. Provider selection, procurement and independent verification remain OPEN.
+
+S0-12 Increment 4 completed the [candidate delivery inventory](decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory) for PWA, native and customer-operated installations. The owner declaration is the available ownership reference. B03 awaits packaging details, supporting rights evidence and counsel review. Provider selection, procurement and independent TC-REF-01 validation remain OPEN.

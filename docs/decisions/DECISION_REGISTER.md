@@ -153,3 +153,60 @@ The project owner supplies INTEND, EXCLUDE or UNDECIDED for each row. UNDECLARED
 | JPL data via Skyfield | Which notices and rights apply to commercial hosting, shipping code or images, and redistributing kernels or time tables? | Engineering lead supplies a versioned inventory, origin and terms by artifact. Owner identifies recipients and whether they receive calculated outputs or underlying files. Counsel records findings by artifact and delivery model. |
 
 Project owner retains procurement responsibility. Provider selection and procurement remain OPEN. TC-REF-01 independent validation remains OPEN under B02. Phase 1A remains gated.
+
+Follow-up intake, 1 December 2026. The owner returned the declaration template with all fields blank. Declaration date, operator, signing authority, server and client rights holders, and supporting references remain outstanding. All five deployment scenarios retain UNDECLARED status.
+
+### Current owner response
+
+Evidence is the project owner's follow-up message in the S0-12 Increment 3 intake, reviewed 1 December 2026. It supersedes the blank intake above. Owner-specified declaration date: **14 January 2027**, later than the intake review date. This records the date supplied; signature, execution and effective authority have no independent evidence.
+
+The project owner proposes to operate ASTRO and sign in the owner role on the basis of their own decision. They describe themselves as the client and developer and claim the server, PWA and native client software rights personally. These are owner statements. No separate evidence reference for title or signing authority was supplied.
+
+| Deployment scenario | Owner disposition | Scope |
+|---|---|---|
+| Owner-operated web/PWA | INTEND | Owner answered yes. |
+| Native applications | INTEND | Owner answered yes. D-19 keeps implementation in a later phase. |
+| Client-owned deployments | INTEND | The owner explicitly confirmed deployments owned or operated by a separate customer. |
+| Hosted multi-tenant services | EXCLUDE | Owner answered no. |
+| Third-party business API access | EXCLUDE | Owner answered no. |
+
+The **project owner** supplies any available non-sensitive authority or ownership references. **Engineering** identifies which components and data would run on the server or ship with the intended PWA and native clients. **Counsel** reviews the owner's authority and title evidence, AGPL source obligations for those delivery paths, Professional coverage for owner-operated service and distributed clients, and per-artifact rights for the JPL route. For intended customer deployments, engineering identifies the delivered images, code and data. Counsel assesses AGPL conveyance, Professional customer licensing or transfer, and JPL artifact redistribution for those deliveries.
+
+Provider selection and procurement remain OPEN. TC-REF-01 independent validation remains OPEN under B02. Phase 1A remains gated.
+
+## S0-12 Increment 4 component and delivery inventory
+
+**Reviewed 1 December 2026.** The [owner declaration](#current-owner-response) is the available non-sensitive reference for the proposed operator, signing role and claimed personal ownership of the backend, PWA and native clients. It carries the owner-specified date 14 January 2027, after this review. The intake establishes stated intent; independent evidence of title, signature and effective authority is outstanding. The owner intends three deployment scenarios and excludes hosted multi-tenant service and third-party business API access. [Increment 2 rights assessment](#s0-12-increment-2-deployment-rights-assessment)
+
+**Repository evidence.** The [PWA manifest](../../apps/web/src/app/manifest.ts) declares standalone display and icons. The [web image](../../apps/web/Dockerfile) packages Next.js standalone output, static assets and public files. [Compose](../../docker-compose.yml) connects the web service to a separately built local backend. The [provider interface](../../apps/backend/app/integrations/ephemeris.py) declares a calculation contract. The [backend lock](../../apps/backend/uv.lock) and [web package manifest](../../apps/web/package.json) contain no Swiss Ephemeris, Skyfield or jplephem entry. These artifacts establish the foundation only. No release manifest specifying native or customer delivery was identified.
+
+### Proposed contents by recipient
+
+The two candidate calculation bundles are **Swiss** (ASTRO adapter, reviewed binding or direct C interface, Swiss library and compressed numerical files) and **JPL** (ASTRO conversion and convention code, Skyfield, jplephem SPK reader, NumPy and resolved dependencies, DE440s kernel and versioned leap-second/Earth-rotation tables). Both require release-specific time-zone data, convention configuration and notices. Swiss licensing changes rights for the same underlying artifacts. None of these bundles is approved or installed by this increment.
+
+| Intended delivery | Where calculations could run | What the recipient would receive under that proposal | Evidence engineering needs |
+|---|---|---|---|
+| Owner-operated PWA | Owner backend holds one calculation bundle and its data. | Browser receives PWA assets and calculated responses. The proposed browser cache contains UI assets; offline ephemeris files are outside this proposal. | Browser build and cache inventory, backend image contents, actual data and response formats. |
+| Native applications (later phase) | Thin client calls owner backend. An alternative offline build would run a supported port or binding and local data on-device. | Thin client delivers signed app, UI and networking code. Offline delivery would additionally ship a calculation runtime, files, notices and update mechanism. A mobile JPL port or embedded Python stack needs feasibility review. | Publisher, platform, selected delivery mode, app archive inventory and store conditions. |
+| Separate-customer deployment | Customer operates the backend. Candidate delivery is a backend image with one bundle, web image and configuration; another option has the customer obtain data directly. | Customer receives image layers, software and notices. Embedded Swiss files or JPL/time files are transferred with the image. Direct acquisition would require documented upstream access and version checks. End users receive PWA assets and results. | Handoff agreement, operator and recipient, image bill of materials, source/binary scope, registry and data delivery method. |
+
+### Published rights and questions for counsel
+
+Primary sources reviewed **1 December 2026**. The questions below depend on actual packaging and contracts.
+
+| Route | Published terms relevant to these deliveries | Question for counsel |
+|---|---|---|
+| Swiss AGPL | Astrodienst offers a dual licence and requires a choice before public service or distribution. AGPLv3 §13 addresses a modified program serving remote users. §§4–6 address conveying covered copies, including binaries and corresponding source. [Swiss licensing notice](https://raw.githubusercontent.com/aloistr/swisseph/master/LICENSE) · [GNU AGPLv3, 19 November 2007](https://www.gnu.org/licenses/agpl-3.0.en.html) | For the PWA and thin app, which server components are covered and how would remote users obtain source? For offline apps and customer images, what source, notices and installation information must accompany each build? Are store/customer terms compatible? Owner must address the Appendix L baseline before adopting this route. |
+| Swiss Professional | The form covers licensee-owned browser services and distributed apps, including a client calling a server. It addresses outside businesses using an API (§3), notices (§10), binding terms (§13), payment/signature (§14) and transfer (§15). The published CHF 700 term lasts six years. [Astrodienst contract, updated 30 November 2026](https://www.astro.com/swisseph/secont_e_2609.pdf) | Does the proposed holder meet §2 for the owner server and native publisher? For a customer operating its own copy, which party must hold a licence and does a separate licence or transfer apply? Could any retained call to the owner's infrastructure bring §3 into scope despite the excluded business API model? Seek written clarification for the actual handoff. |
+| JPL data via Skyfield | Skyfield and jplephem use MIT terms requiring notices with copies or substantial portions. NumPy has separate binary redistribution conditions. Confirm notices for the actual wheels and bundled libraries. [Skyfield licence](https://raw.githubusercontent.com/skyfielders/python-skyfield/master/LICENSE) · [jplephem licence](https://raw.githubusercontent.com/brandon-rhodes/python-jplephem/master/LICENSE.txt) · [NumPy licence](https://numpy.org/doc/stable/license.html) | For server-only use, which inputs and calculated outputs may be used commercially? For offline apps and customer images, which notices and conditions apply to each shipped library, kernel and time table? Does customer acquisition resolve any specific redistribution obligation? |
+
+JPL documents the DE data product. NAIF distinguishes unmodified NAIF kernels from third-party files whose terms follow the originator. Document the distributor and accompanying terms for the exact DE440s and time files before treating them as redistributable. Skyfield's software licence alone supplies no data clearance. [JPL export information, 21 December 2020](https://ssd.jpl.nasa.gov/planets/eph_export.html) · [NAIF rules](https://naif.jpl.nasa.gov/naif/rules.html) · [Skyfield kernel guide](https://rhodesmill.org/skyfield/planets.html)
+
+### Outstanding evidence and responsibility
+
+- **Project owner:** Identify the contracting and publishing party, capacity to sign, third-party contributions and any assignments or commissioning agreements. Supply available non-sensitive record IDs, dates and custodians; the declaration is the only ownership reference supplied. Confirm the intended native mode and exact customer handoff. Procurement remains an owner decision.
+- **Engineering lead:** Produce release-specific versions, hashes, dependency and data origins, notices and delivery manifests once packaging is specified. Inventory foundation image layers and client assets as well as the calculation bundle. Label unresolved versions explicitly.
+- **Legal counsel:** Review title and authority against the references, assess each delivery under the candidate route, and record any provider clarification needed before use or purchase.
+- **Astronomy lead and tradition advisor:** B02 reference evidence and D-02 convention review remain separate from rights review. [Plan M03 and Appendix L](../project/Devotional_Companion_App_Final_Project_Plan.md) govern validation and acceptance.
+
+Provider selection, procurement and independent TC-REF-01 validation remain OPEN. Phase 1A remains gated.

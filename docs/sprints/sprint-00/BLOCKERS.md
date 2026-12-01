@@ -28,3 +28,9 @@ B02 disposition: original configuration currently unavailable, as confirmed by o
 B03 · S0-12 Increment 2. The [assessment](../../decisions/DECISION_REGISTER.md#s0-12-increment-2-deployment-rights-assessment) assigns the operator, title and deployment declaration to the project owner, component rights to counsel, procurement authority to the owner and technical validation design to engineering. B03 remains OPEN. B02 still requires independently supported reference inputs and review.
 
 B03 · S0-12 Increment 3 BLOCKED. Project owner to supply the dated [declaration fields and scenario dispositions](../../decisions/DECISION_REGISTER.md#s0-12-increment-3-owner-declaration-intake). Engineering owns component and delivery evidence; counsel owns route-specific rights review. B02 remains open independently.
+
+B03 follow-up: blank form received. The project owner still owes the dated answers and evidence references listed in the intake.
+
+B03 update: owner identified as proposed operator, signer and claimed server/client rights holder. Owner to supply available ownership and authority evidence references for counsel. Declaration dated 14 January 2027 by the owner. Separate-customer deployments are intended. Counsel to assess title and authority; engineering to inventory components by delivery target. See the [current owner response](../../decisions/DECISION_REGISTER.md#current-owner-response). B02 remains open.
+
+B03 · Increment 4. The [delivery inventory](../../decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory) identifies missing owner title/authority references, native delivery mode and customer handoff terms. Engineering owns artifact evidence, counsel owns per-delivery rights review and the owner owns procurement. B03 and independent reference blocker B02 remain OPEN.

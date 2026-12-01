@@ -55,8 +55,22 @@ Prepare the owner and counsel review of hosting, distribution, component rights 
 
 The [deployment rights assessment](../../decisions/DECISION_REGISTER.md#s0-12-increment-2-deployment-rights-assessment) records five commercial scenarios, three routes and accountable roles. Provider selection, procurement and independent astronomical verification remain OPEN.
 
-### S0-12 · Increment 3 · BLOCKED
+### S0-12 · Increment 3 · DONE
 
 Record the owner's declaration of operator, software and client ownership, and intended deployment scenarios. Request counsel review against that evidence. Completion depends on a dated owner response; unresolved questions retain a decision role.
 
 [Declaration intake](../../decisions/DECISION_REGISTER.md#s0-12-increment-3-owner-declaration-intake) recorded. All five owner dispositions are undeclared. Resume Increment 3 on receipt of the dated owner response; outstanding B03 and B02 decisions remain open.
+
+Blank owner form received. Increment 3 remains BLOCKED pending a populated declaration.
+
+Current checkpoint: [owner response](../../decisions/DECISION_REGISTER.md#current-owner-response) records three intended and two excluded scenarios. The owner supplied 14 January 2027 as the declaration date. Intake complete. B03 remains open pending rights and licensing evidence.
+
+### S0-12 · Increment 4 · DONE
+
+Prepare the component inventory and rights evidence for counsel across the three intended deployment scenarios.
+
+[Inventory and rights questions](../../decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory) recorded for all three intended targets and all three candidate routes. B03 remains open.
+
+### S0-12 · Increment 5 · Proposed
+
+Collect owner evidence references and clarify native packaging and customer handoff for counsel. Record outstanding decisions where evidence is unavailable.
