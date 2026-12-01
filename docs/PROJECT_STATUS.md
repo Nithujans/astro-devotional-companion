@@ -50,3 +50,7 @@ Owner confirms that the original configuration is currently unavailable. TC-REF-
 ### S0-12 Increment 1 · 1 December 2026
 
 Completed the [ephemeris options brief](decisions/DECISION_REGISTER.md#s0-12-increment-1--ephemeris-licensing-options--1-december-2026). It compares both Swiss licences with local JPL data via Skyfield and assigns the outstanding review questions. S0-12 remains blocked on stakeholder evidence. S0-07 and Phase 1A retain their existing gates. Next proposed increment is S0-12 Increment 2, owner and counsel review preparation.
+
+S0-12 Increment 2 completed the [deployment rights assessment](decisions/DECISION_REGISTER.md#s0-12-increment-2-deployment-rights-assessment). Web/PWA first and local Compose are confirmed. Legal operator, ownership and customer access await owner evidence. Provider selection, procurement and independent astronomical verification remain OPEN. Phase 1A remains gated.
+
+S0-12 Increment 3 is BLOCKED pending the dated owner declaration. The [intake record](decisions/DECISION_REGISTER.md#s0-12-increment-3-owner-declaration-intake) identifies the missing operator, signing authority, server/client title references and five deployment dispositions. Resume this increment when owner evidence arrives. Provider selection, procurement and TC-REF-01 validation remain OPEN.

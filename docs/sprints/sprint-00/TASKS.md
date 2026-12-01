@@ -49,6 +49,14 @@ Prepare an ephemeris licensing options brief using plan M03, the decision regist
 
 The dated comparison is recorded in the [decision register](../../decisions/DECISION_REGISTER.md#s0-12-increment-1--ephemeris-licensing-options--1-december-2026). The research increment is complete. Provider selection and S0-07 reference validation remain open.
 
-### S0-12 · Increment 2 · Proposed
+### S0-12 · Increment 2 · DONE
 
 Prepare the owner and counsel review of hosting, distribution, component rights and validation effort. Record available evidence and assign outstanding decisions before provider selection.
+
+The [deployment rights assessment](../../decisions/DECISION_REGISTER.md#s0-12-increment-2-deployment-rights-assessment) records five commercial scenarios, three routes and accountable roles. Provider selection, procurement and independent astronomical verification remain OPEN.
+
+### S0-12 · Increment 3 · BLOCKED
+
+Record the owner's declaration of operator, software and client ownership, and intended deployment scenarios. Request counsel review against that evidence. Completion depends on a dated owner response; unresolved questions retain a decision role.
+
+[Declaration intake](../../decisions/DECISION_REGISTER.md#s0-12-increment-3-owner-declaration-intake) recorded. All five owner dispositions are undeclared. Resume Increment 3 on receipt of the dated owner response; outstanding B03 and B02 decisions remain open.

@@ -73,3 +73,83 @@ Primary sources below were reviewed on 1 December 2026. Each route includes nume
 | Tradition advisor | Which node convention and comparison settings should govern golden cases? | D-02 decision and independently documented settings for each reference. |
 
 Provider selection, procurement and TC-REF-01 validation remain open. Phase 1A requires separate owner approval.
+
+## S0-12 Increment 2 deployment rights assessment
+
+**1 December 2026 · Assessment complete. Provider selection, procurement and independent astronomical verification OPEN.** This extends the Increment 1 licensing brief above. Its proprietary, owner-operated service is a planning assumption. D-19 establishes the first client platform only.
+
+### What the repository establishes
+
+| Status | Finding and evidence |
+|---|---|
+| CONFIRMED | Web/PWA first is the planned product. Native is a later Phase 2 decision. Project Plan v1.2 §§3–4, D-19 and M03 describe the client, server and calculation responsibilities. [Canonical plan](../project/Devotional_Companion_App_Final_Project_Plan.md) |
+| CONFIRMED | Local development runs web, backend, PostgreSQL and Redis with loopback host bindings. Production hosting and residency are separate decisions. [Compose](../../docker-compose.yml) · [ADR-0001](ADR-0001-foundation.md) |
+| CONFIRMED | S0-06 provides a Python protocol with provider version, UTC instant, body, ayanamsha and mean/true node parameters. The backend lock has no Swiss Ephemeris, Skyfield or jplephem entry. [Provider boundary](../../apps/backend/app/integrations/ephemeris.py) · [Backend lock](../../apps/backend/uv.lock) |
+| UNDECIDED | The reviewed plan, ADRs and register identify project roles but supply no verified legal entity, signing authority, copyright assignment, or ownership record for backend, PWA or future native clients. Repository access and authorship are insufficient evidence of title. |
+| UNDECIDED | Production operator, client distribution, customer hosting, commercial tenants, third-party business API access and transfer of binaries or data need owner confirmation. Local API endpoints establish no customer entitlement. |
+
+### Deployment scenarios for counsel
+
+Each row is a hypothetical commercial arrangement, including the ownership assumption in the first row. The column entries identify what counsel should assess for that scenario.
+
+| Scenario | Swiss AGPL | Swiss Professional | JPL data via Skyfield |
+|---|---|---|---|
+| Owner-operated web/PWA | Identify covered server changes, remote source offer and code delivered to browsers. | Verify licensee owns server software and client, and browser access fits §2. | Inventory server kernel and time tables; inspect assets actually sent to or cached by browsers. |
+| Native applications | Determine whether the engine or covered client code ships; review corresponding source and store terms. | §2 includes a distributed app calling the calculation server. Establish publisher and copyright holder for each app. | Distinguish a thin client from on-device calculations. Inventory notices and rights in any packaged library or offline kernel. |
+| Client-owned deployment | Delivery of source, binaries or container images triggers a conveyance review; assess customer modifications and hosting separately. | Identify the customer's licence or documented transfer. Under §15 a transfer ends the original holder's licence and requires notice. | Identify what crosses into the customer's environment, including layers and kernels. Obtain terms for each redistributed artifact. |
+| Hosted multi-tenant service | Map the covered program and remote users across tenant boundaries. | Distinguish browser users from independent businesses consuming an API. Seek written clarification for reseller or white-label access under §§2–3. | Document who operates the service and whether tenants can retrieve raw data or images alongside calculated outputs. |
+| Third-party business API | Assess network interaction and source access for the covered version. Document any SDK distributed separately. | §3 requires outside business API users to obtain their own licences before use, API documentation to disclose this and the operator to report customer details. Counsel reviews privacy and contracting. | Distinguish calculated responses, bulk kernel delivery and client SDKs. Confirm rights for each offered product. |
+
+### Authoritative evidence for commercial review
+
+- **Swiss AGPL.** Retain the upstream notice for each proposed C library, binding and compressed data release. Map the covered work, modifications, remote source offer under §13 and conveyed copies under §§4–6. Commercial charging alone does not resolve source obligations. Counsel reviews compatibility and the owner decides whether to propose a change to Appendix L. [Provider licensing notice](https://raw.githubusercontent.com/aloistr/swisseph/master/LICENSE) · [GNU AGPLv3](https://www.gnu.org/licenses/agpl-3.0.html)
+- **Swiss Professional.** Review the September 2026 form updated 30 November, including §§2–4, 10, 13–16. Obtain evidence of copyright ownership, binding terms, contract signatures, payment and renewal responsibility before treating coverage as effective. The published CHF 700 six-year offer is a budget input. Procurement authority and any customer reporting process remain open. [Astrodienst contract](https://www.astro.com/swisseph/secont_e_2609.pdf)
+- **JPL alternative.** Candidate inventory includes Skyfield (MIT, retain notices), its SPK reader and numerical dependencies, a DE440s kernel, leap-second and Earth-rotation/time data. Engineering must identify exact releases, distributors and hashes. Counsel reviews per-release licences, notices, commercial hosting and redistribution for each delivered component. JPL describes the numerical data; NAIF distinguishes its own kernels from third-party files. Require the actual kernel origin and terms before relying on redistribution permission. [Skyfield licence](https://raw.githubusercontent.com/skyfielders/python-skyfield/master/LICENSE) · [Skyfield installation](https://rhodesmill.org/skyfield/installation.html) · [JPL export description](https://ssd.jpl.nasa.gov/planets/eph_export.html) · [NAIF rules](https://naif.jpl.nasa.gov/naif/rules.html)
+
+### Technical validation evidence required
+
+Engineering lead owns AC-03.1–3. After route approval, exercise the existing provider boundary and identify any additional operations required for speed, retrograde and Ascendant. Pin software, kernel hashes, time tables, historical zone data, coordinate frame and calculation flags. Record D-01 Lahiri variant, D-02 node mode, convention version and calculation timestamp. Replay the same instant and configuration to verify reproducibility. On Swiss, detect a fallback engine; on JPL, verify time scales, body centres, frame conversion and derived Lahiri/node algorithms independently.
+
+Astronomy lead owns the golden comparison report. Use exact integer boundary cases and all nine Grahas, including ayanamsha switching and time-zone conversion. For permitted reference profiles record inputs, source version, conventions and circular longitude residuals. Apply M03 internal precision of 0.0001° or better and Appendix D.5 limits of 0.001° versus the underlying ephemeris and initially 0.01° versus independent programs. Compare matched Horizons output after ayanamsha conversion and at least two independent Kundli programs; document per-program tolerances and discrepancies. Identify shared JPL data lineage. The tradition advisor owns D-02. The golden harness exercises known mathematics; B02 still lacks the original TC-REF-01 settings, permission and review evidence, and 19 further profiles are outstanding. [Golden manifest](../../data/golden-tests/manifest.json)
+
+### Decision handoff
+
+| Decision role | Open question | Evidence required to advance |
+|---|---|---|
+| Project owner | Which legal entity operates, signs and owns each server and client? Which deployment scenarios, tenants and API customers are intended? | Dated declaration by scenario and references to IP assignments, commissioning agreements or client contracts for counsel. |
+| Legal counsel | Does the chain of title and each component's licence cover the proposed operator, distribution, remote access, commercial activity and disclosure obligations? | Written per-scenario finding tied to named artifacts and contract sections; provider clarification for ambiguity. |
+| Project owner, accountable for procurement | Which option can be funded and who can sign, pay and renew? | Owner budget and authority decision after counsel and engineering review. Selection and procurement remain OPEN. |
+| Engineering lead | Which artifacts ship, and what implementation effort and reproducibility evidence does each route require? | Versioned bill of materials by delivery target, effort estimate and M03 test design. |
+| Tradition advisor | Which mean/true node convention applies under D-02? | Dated decision based on eligible comparison evidence. |
+| Astronomy lead | Are the reference inputs, permissions, independent reviewers and comparison results sufficient for D.5/D.6? | Record B02 evidence and discrepancies per profile. Independent astronomical verification remains OPEN. |
+
+## S0-12 Increment 3 owner declaration intake
+
+**Intake reviewed 1 December 2026. BLOCKED on owner evidence (B03).** No dated declaration or non-sensitive agreement reference accompanied the request or was identified in the reviewed workspace records. The date above is the review date. [Increment 2 assessment](#s0-12-increment-2-deployment-rights-assessment)
+
+| Missing declaration field | Evidence needed from the project owner |
+|---|---|
+| Declaration date and proposed legal operator | Dated statement identifying the entity or individual who would operate the service. |
+| Signing authority | Signing role, scope of authority and a non-sensitive reference to its basis. |
+| Server software ownership | Proposed rights holder and basis for rights in employee, contractor or externally supplied code, as applicable. |
+| Client software ownership | Rights holder and basis for the PWA and each contemplated native or customer client. Identify who publishes each client. |
+
+For agreements held outside Git, supply only an owner-approved record ID or short reference, date and custodian. No reference has been supplied. Counsel owns review of title and authority once the owner supplies the evidence.
+
+| Scenario | Owner disposition | Specific missing answer |
+|---|---|---|
+| Owner-operated web/PWA | UNDECLARED | D-19 confirms web/PWA first. Will the proposed operator own and run it? |
+| Native applications | UNDECLARED | Phase 2 is a planning horizon. Does the owner intend to publish a native client or bundle calculations? |
+| Client-owned deployments | UNDECLARED | Will customers own clients or receive server images, code or data? |
+| Hosted multi-tenant services | UNDECLARED | Will distinct businesses access a hosted tenant or resell access? |
+| Third-party business API access | UNDECLARED | Will outside businesses call the calculation API for their own products? |
+
+The project owner supplies INTEND, EXCLUDE or UNDECIDED for each row. UNDECLARED records missing testimony and implies none of those choices.
+
+| Route | Question ready for counsel to frame against the Increment 2 sources | Evidence still needed for an ASTRO-specific answer |
+|---|---|---|
+| Swiss AGPL | Which components could fall within source obligations on remote interaction or distribution, and could ASTRO satisfy them under its intended product model? | Engineering lead supplies component versions, changes, linking and delivery boundaries. Owner supplies deployment intent and willingness to publish covered source or seek a plan change. |
+| Swiss Professional | Which entity must hold and sign the licence? Do app ownership, business API use or a client transfer trigger contract §§2–3 or §15? | Owner supplies title and authority references, customers and delivery model. Engineering identifies binding and shipped artifacts. Counsel records coverage and any need for written provider clarification. |
+| JPL data via Skyfield | Which notices and rights apply to commercial hosting, shipping code or images, and redistributing kernels or time tables? | Engineering lead supplies a versioned inventory, origin and terms by artifact. Owner identifies recipients and whether they receive calculated outputs or underlying files. Counsel records findings by artifact and delivery model. |
+
+Project owner retains procurement responsibility. Provider selection and procurement remain OPEN. TC-REF-01 independent validation remains OPEN under B02. Phase 1A remains gated.

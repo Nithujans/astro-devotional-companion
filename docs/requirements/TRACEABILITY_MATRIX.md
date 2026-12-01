@@ -16,3 +16,5 @@
 | S0-12 | §§4/6, Appendix L | Decision tracking is current. Licence, trusted references, reviewer appointments and applicable sign-offs require external evidence. |
 
 S0-03 Increment 3 exercises FR-26.13 response headers and supports FR-26.7 through restrictive browser access defaults. M30/M31 evidence is in the sprint test log. FR-26.1 HTTPS/HSTS still requires deployment-specific verification.
+
+S0-12 Increment 2 maps D-19, M03 AC-03.1–3 and Appendices D.5/D.6 and L to the [deployment rights assessment](../decisions/DECISION_REGISTER.md#s0-12-increment-2-deployment-rights-assessment). Assessment complete; provider rights and independent accuracy evidence remain open.
