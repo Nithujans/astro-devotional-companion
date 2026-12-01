@@ -89,3 +89,21 @@ After every ASTRO development task, increment, or batch, the final response MUST
 If the current task is incomplete, recommend the next logical increment or remediation task. Never skip ahead. Never claim tests, commits, deployments, or stakeholder approvals occurred without evidence.
 
 Never automatically begin the next increment. Recommend it, provide its prompt, then stop for review.
+
+## Token-Efficient Development Protocol
+
+1. Read `AGENTS.md` and the current sprint board first. Consult the project-plan sections, source files and ADRs relevant to the task. Expand the review when a dependency or conflict requires it. Follow the source precedence in §1.
+2. Avoid repeated summaries of the project architecture or history.
+3. Keep plans and implementation reports concise. Report relevant excerpts, changed behavior and test outcomes. Avoid printing complete source files, large diffs, dependency listings or successful test logs.
+4. Inspect relevant directories first. Use targeted searches and bound command output.
+5. Implement the smallest complete, maintainable increment. Avoid speculative features and unnecessary refactoring.
+6. Run focused tests during development, then the required regression suite and quality checks before declaring completion.
+7. Never skip security, validation, regression or acceptance tests to save tokens. Existing implementation-quality and production-readiness requirements apply in full.
+8. Fix in-scope failures. Report unresolved failures and their impact accurately.
+9. Update the existing project status and sprint tracking documents concisely, preserving prior information.
+10. Include **Status**, **Changes**, **Tests**, **Blockers** and **Next Development Step** in final development responses.
+11. Follow the Mandatory Next-Step Recommendation above. Give the exact next task ID and increment, objective, prerequisites and acceptance criteria. Include a concise, copy-ready Codex prompt of approximately 100–200 words.
+12. Keep each task prompt specific to its objective. Avoid repeating permanent repository instructions.
+13. Leave changes unstaged and uncommitted unless explicitly authorised.
+14. Never automatically start the next task. Stop for review after the recommendation.
+15. When a task requires substantial additional context or tool activity, favour a clean handoff in `docs/PROJECT_STATUS.md`. Record the verified state, outstanding work and relevant evidence so the next developer can resume without a conversation recap.
