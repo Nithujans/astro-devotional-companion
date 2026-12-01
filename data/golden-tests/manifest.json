@@ -9,9 +9,31 @@
   },
   {
     "case_id": "TC-REF-01",
+    "evidence_scope": "Owner designated the previously reviewed output preview for reference only.",
     "source": "Project Plan v1.2 D.1",
     "status": "blocked",
     "reviewer": null,
-    "reason": "No confirmed birth instant, place and convention; 19 additional independent profiles outstanding."
+    "reason": "Owner confirms original chart configuration is currently unavailable. Preview supports output transcription only. Original inputs and conventions remain unconfirmed; 19 additional independent profiles are outstanding.",
+    "field_status": {
+      "output_preview_identity": "VERIFIED",
+      "prior_transcription_review": "VERIFIED",
+      "separate_input_record": "BLOCKED",
+      "birth_date": "UNCONFIRMED",
+      "local_time": "UNCONFIRMED",
+      "utc_instant": "UNCONFIRMED",
+      "historical_timezone_offset_basis": "UNCONFIRMED",
+      "birth_location": "UNCONFIRMED",
+      "coordinates": "UNCONFIRMED",
+      "ayanamsha": "UNCONFIRMED",
+      "node_type": "UNCONFIRMED",
+      "source_software": "UNCONFIRMED",
+      "source_version": "UNCONFIRMED",
+      "calculation_settings": "UNCONFIRMED",
+      "source_provenance": "UNCONFIRMED",
+      "permitted_use": "UNCONFIRMED",
+      "reviewer_evidence": "UNCONFIRMED",
+      "approved_provider_route": "UNCONFIRMED",
+      "astronomical_comparison": "BLOCKED"
+    }
   }
 ]

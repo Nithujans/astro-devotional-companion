@@ -36,3 +36,19 @@ OpenAPI 3.1, both documented health operations, Swagger rendering and the S0-05 
 Validate TC-REF-01 using owner-supplied private source evidence and record the status of the remaining D.6 profiles. Coordinate S0-12 licence/advisor decisions before external ephemeris comparison. Owner review precedes Phase 1A.
 
 Intake checkpoint, 1 December: four golden tests passed and 13 of 13 D.1 rows were internally consistent. Independent TC-REF-01 validation remains BLOCKED pending the private source and reviewer evidence. The other 19 D.6 profiles remain outstanding.
+
+S0-07 Increment 2 remains BLOCKED for independent validation. Source preview inspected; 13 position/Pada tuples and the displayed Dasha values corroborate the plan transcription. Await input/settings evidence, permissions and reviewer sign-off. No other D.6 profiles were supplied.
+Follow-up: field statuses recorded in the golden manifest; no separate source located and no change to the 19 outstanding profiles or the Phase 1A gate.
+The owner designated the existing preview as reference only. S0-07 Increment 2 remains BLOCKED; the case manifest records the evidence scope.
+
+TC-REF-01 is paused pending new primary evidence. The owner confirms the configuration record is currently unavailable.
+
+### S0-12 · Increment 1 · DONE
+
+Prepare an ephemeris licensing options brief using plan M03, the decision register and official provider documentation. This research is unblocked by B02. Record licence routes, evidence, open questions and decision owners. Provider selection, licensing approval and reference validation remain separate gates.
+
+The dated comparison is recorded in the [decision register](../../decisions/DECISION_REGISTER.md#s0-12-increment-1--ephemeris-licensing-options--1-december-2026). The research increment is complete. Provider selection and S0-07 reference validation remain open.
+
+### S0-12 · Increment 2 · Proposed
+
+Prepare the owner and counsel review of hosting, distribution, component rights and validation effort. Record available evidence and assign outstanding decisions before provider selection.

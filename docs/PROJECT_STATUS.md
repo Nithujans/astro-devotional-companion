@@ -41,3 +41,12 @@ See the [test evidence](sprints/sprint-00/TEST_RESULTS.md) and [completion repor
 ### S0-07 Increment 2 · 1 December 2026
 
 The plan-transcribed TC-REF-01 values passed internal consistency checks. Independent verification is BLOCKED at intake: no private source reference or reviewer evidence accompanied this request. Zero of the 20 required profiles have independent verification recorded. Phase 1A remains gated.
+
+S0-07 Increment 2 source review: the owner-identified chart preview corroborates the transcribed output values. The original inputs, provider conventions and human sign-off remain unconfirmed. TC-REF-01 remains blocked for independent validation; 19 more profiles are outstanding.
+TC-REF-01 follow-up: only the previously reviewed output preview could be identified. Field-level intake statuses are recorded in the golden manifest. Independent comparison remains blocked.
+Owner clarification: TC-REF-01 preview is for reference only. Independent verification remains blocked on separate input/settings evidence and provider and use approvals.
+Owner confirms that the original configuration is currently unavailable. TC-REF-01 remains blocked until new evidence arrives. The next available Sprint 0 work is the S0-12 ephemeris licensing options review.
+
+### S0-12 Increment 1 · 1 December 2026
+
+Completed the [ephemeris options brief](decisions/DECISION_REGISTER.md#s0-12-increment-1--ephemeris-licensing-options--1-december-2026). It compares both Swiss licences with local JPL data via Skyfield and assigns the outstanding review questions. S0-12 remains blocked on stakeholder evidence. S0-07 and Phase 1A retain their existing gates. Next proposed increment is S0-12 Increment 2, owner and counsel review preparation.
