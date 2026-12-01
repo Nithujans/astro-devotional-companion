@@ -1,11 +1,9 @@
 import json
 import logging
-from uuid import uuid4
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from pydantic import BaseModel
-from starlette.datastructures import MutableHeaders
 from starlette.exceptions import HTTPException
 from starlette.responses import JSONResponse, Response
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
@@ -47,7 +45,7 @@ def error_response(
     return JSONResponse({"error": error.model_dump(exclude_none=True)}, status_code=status, headers=headers)
 
 
-class RequestMiddleware:
+class UnexpectedErrorMiddleware:
     def __init__(self, app: ASGIApp):
         self.app = app
 
@@ -55,27 +53,22 @@ class RequestMiddleware:
         if scope["type"] != "http":
             await self.app(scope, receive, send)
             return
-        request_id = str(uuid4())
-        token = request_context.set((request_id, scope))
         started = False
 
-        async def correlated_send(message: Message) -> None:
+        async def track_start(message: Message) -> None:
             nonlocal started
             if message["type"] == "http.response.start":
-                MutableHeaders(scope=message)["X-Request-ID"] = request_id
                 started = True
             await send(message)
 
         try:
-            await self.app(scope, receive, correlated_send)
+            await self.app(scope, receive, track_start)
         except Exception:
             if started:
                 # Let the server terminate an incomplete stream without logging its original exception.
                 log_event(logging.ERROR, "response_already_started")
                 raise RuntimeError("Response terminated after headers were sent") from None
-            await error_response(500, event="unhandled_exception")(scope, receive, correlated_send)
-        finally:
-            request_context.reset(token)
+            await error_response(500, event="unhandled_exception")(scope, receive, send)
 
 
 async def validation_error(request: Request, exc: RequestValidationError) -> Response:
@@ -114,4 +107,4 @@ async def http_error(request: Request, exc: HTTPException) -> Response:
 def install_error_handling(app: FastAPI) -> None:
     app.add_exception_handler(RequestValidationError, validation_error)
     app.add_exception_handler(HTTPException, http_error)
-    app.add_middleware(RequestMiddleware)
+    app.add_middleware(UnexpectedErrorMiddleware)

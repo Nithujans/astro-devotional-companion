@@ -6,7 +6,7 @@ The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 pl
 |---|---|---|---|
 | S0-01 | Project documentation and architecture | DONE | Repository guides, diagrams, module map, risks and ADR-0001 |
 | S0-02 | Development environment | IN_PROGRESS | PostgreSQL, Redis and locked backend verified; frontend service pending |
-| S0-03 | Backend foundation | IN_PROGRESS | Increments 1 and 2 verified. Configurable CORS and security middleware pending. |
+| S0-03 | Backend foundation | IN_PROGRESS | Increments 1–3 verified. Foundation acceptance review and S0-05 integration pending. |
 | S0-04 | Web foundation | NOT_STARTED | Build accessible Next.js shell and test locale selection and error handling |
 | S0-05 | Persistence and migrations | NOT_STARTED | Test upgrade and downgrade; distinguish proposed and implemented schema |
 | S0-06 | Pure calculation domain and ephemeris contract | NOT_STARTED | Exercise integer operations and duration mathematics independently of providers |
@@ -23,6 +23,10 @@ Start with 01/02, then develop 03/04/05. Pair 06 with 07. Run 08 and 12 alongsid
 
 Shared validation, JSON and HTTP exception handling, request IDs and correlated diagnostics verified. All 32 tests passed, including all nine health regressions. The root AGENTS.md governs the handoff after each increment.
 
-### S0-03 · Increment 3 · NOT_STARTED
+### S0-03 · Increment 3 · DONE
 
-Recommended for review: configure explicit CORS origins and baseline API security headers. Test allowed/disallowed origins, preflights and header coverage on health and error responses. Preserve request ID and error contracts.
+Explicit-origin CORS and response headers verified by the full 61-test suite and live Compose HTTP checks.
+
+### S0-03 · Increment 4 · NOT_STARTED
+
+Proposed for review: reconcile backend acceptance against the master prompt, smoke-test development OpenAPI and record remaining persistence/migration dependencies under S0-05. Keep approval and live-service evidence separate.

@@ -6,6 +6,7 @@ from fastapi.responses import JSONResponse
 from app.config import Settings
 from app.errors import install_error_handling
 from app.probes import Probe, check, postgres_ready, redis_ready
+from app.security import ApiCorsMiddleware, ResponsePolicyMiddleware
 
 
 def create_app(
@@ -16,6 +17,15 @@ def create_app(
     config = settings or Settings()
     app = FastAPI(title="ASTRO development API", version="0.1.0")
     install_error_handling(app)
+    app.add_middleware(
+        ApiCorsMiddleware,
+        allow_origins=config.cors_allowed_origins,
+        allow_methods=["GET"],
+        allow_headers=[],
+        allow_credentials=False,
+        expose_headers=["X-Request-ID"],
+    )
+    app.add_middleware(ResponsePolicyMiddleware)
     router = APIRouter(prefix="/api/v1/health", tags=["health"])
 
     @router.get("/live")

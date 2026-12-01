@@ -14,3 +14,5 @@
 | S0-10 | M26/M30/M31 | Validate backend, web, migration and scanning jobs |
 | S0-11 | R8, M25/M26/M31 | Document and review threats, data classes, access, recovery and log controls |
 | S0-12 | §§4/6, Appendix L | Decision register exists; reference, licensing and owner approvals outstanding |
+
+S0-03 Increment 3 exercises FR-26.13 response headers and supports FR-26.7 through restrictive browser access defaults. M30/M31 evidence is in the sprint test log. FR-26.1 HTTPS/HSTS still requires deployment-specific verification.

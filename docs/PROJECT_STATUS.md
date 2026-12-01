@@ -27,3 +27,7 @@ The root AGENTS.md now requires an evidence-based **Next Development Step** and 
 ## S0-03 · Increment 2 completed
 
 API v1 now attaches server-generated request IDs to HTTP responses, sanitizes validation and exception responses, and correlates structured diagnostics. All 32 backend tests passed. Compose verified healthy dependencies, both health routes, and real 404/405 responses. See the [API contract](api/ERROR_HANDLING.md) and [test evidence](sprints/sprint-00/TEST_RESULTS.md). S0-03 remains in progress; Increment 3 is pending review.
+
+## 1 December 2026 · S0-03 Increment 3 completed
+
+The backend now enforces an explicit browser origin allowlist and sets security headers on success, preflights and errors. All 61 backend tests passed. The local Compose service was tested with an explicit origin and restored to the empty default. S0-03 remains IN_PROGRESS pending foundation acceptance review and S0-05 integration. Phase 1A remains gated.

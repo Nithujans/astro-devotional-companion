@@ -24,3 +24,13 @@ Validation details use only a fixed input-source vocabulary and matching top-lev
 JSON diagnostic records include UTC timestamp, severity, event, request ID and the matched route template when available. Dependency failures add a fixed dependency label. Unexpected exceptions log a classification and status without exception text or traceback. Raw URLs, query values, bodies, credentials and cookies are excluded. Uvicorn access logging is disabled in Compose. If streaming has already started, the status cannot be replaced; the middleware logs a safe event and signals stream termination.
 
 See [Sprint 0 test results](../sprints/sprint-00/TEST_RESULTS.md) for unit, isolated Uvicorn and live Compose verification.
+
+## Browser access and response headers
+
+CORS_ALLOWED_ORIGINS is a JSON array of exact canonical HTTP(S) origins. The default is []. To allow the local frontend, set CORS_ALLOWED_ORIGINS='["http://localhost:3000"]' in the local .env, then recreate the backend with Compose. Use the browser's serialized origin (lowercase host, no default port, trailing slash, path, credentials, query, fragment or wildcard).
+
+Only GET is advertised for preflight. Only CORS-safelisted request headers are accepted; Authorization and custom headers are denied. Cross-origin credential permission is always disabled. Allowed origins can read X-Request-ID. An unlisted origin can receive an HTTP response without browser permission to read it. Routes still enforce their own methods. Denied preflights use the sanitized 400 envelope.
+
+The outer response policy creates the correlation context and sets X-Request-ID, X-Content-Type-Options: nosniff, Referrer-Policy: no-referrer, X-Frame-Options: DENY and Content-Security-Policy. CORS runs inside it, around the unexpected-error handler and router. This gives handled errors, 500 fallback responses, readiness failures and intercepted OPTIONS requests the same response headers.
+
+The API CSP is "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'". Only the built-in development documentation HTML uses the separate asset policy in app/security.py for inline bootstrap, Swagger/ReDoc CDN assets, fonts, icons and same-origin OpenAPI access. HSTS is deferred to a confirmed HTTPS deployment (FR-26.1). The local HTTP service emits no HSTS, including when a client supplies X-Forwarded-Proto.
