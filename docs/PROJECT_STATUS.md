@@ -31,3 +31,13 @@ API v1 now attaches server-generated request IDs to HTTP responses, sanitizes va
 ## 1 December 2026 · S0-03 Increment 3 completed
 
 The backend now enforces an explicit browser origin allowlist and sets security headers on success, preflights and errors. All 61 backend tests passed. The local Compose service was tested with an explicit origin and restored to the empty default. S0-03 remains IN_PROGRESS pending foundation acceptance review and S0-05 integration. Phase 1A remains gated.
+
+## Sprint 0 review · 1 December 2026
+
+Local engineering foundation verified. The board records ten DONE tasks and two BLOCKED tasks (S0-07 independent references and S0-12 stakeholder evidence). Next.js, FastAPI, PostgreSQL and Redis run in Compose. The first Alembic revision tracks schema versions; it creates no product tables. Pure integer astrology and exact period-duration tests are independent of any production ephemeris. The source catalogue contains blank metadata forms.
+
+See the [test evidence](sprints/sprint-00/TEST_RESULTS.md) and [completion report](sprints/sprint-00/COMPLETION_REPORT.md). Sprint 0 remains open. Phase 1A requires evidence review and explicit owner approval.
+
+### S0-07 Increment 2 · 1 December 2026
+
+The plan-transcribed TC-REF-01 values passed internal consistency checks. Independent verification is BLOCKED at intake: no private source reference or reviewer evidence accompanied this request. Zero of the 20 required profiles have independent verification recorded. Phase 1A remains gated.

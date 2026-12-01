@@ -4,6 +4,8 @@ ENV PATH="/backend/.venv/bin:$PATH" PYTHONDONTWRITEBYTECODE=1
 COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-dev --no-install-project
 COPY app ./app
+COPY alembic.ini .
+COPY migrations ./migrations
 
 FROM base AS tests
 RUN uv sync --locked --no-install-project

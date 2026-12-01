@@ -1,5 +1,17 @@
 name: astro-dev
 services:
+  web:
+    build: ./apps/web
+    environment:
+      HOSTNAME: 0.0.0.0
+      API_BASE_URL: http://backend:8000
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3000}:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
   backend:
     build: ./apps/backend
     environment:

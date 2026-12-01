@@ -6,7 +6,9 @@ from datetime import UTC, datetime
 from starlette.types import Scope
 
 # ASGI scope is request-local; route matching fills in the template downstream.
-request_context: ContextVar[tuple[str, Scope] | None] = ContextVar("astro_request", default=None)
+request_context: ContextVar[tuple[str, Scope] | None] = ContextVar(
+    "astro_request", default=None
+)
 logger = logging.getLogger("astro.api")
 
 

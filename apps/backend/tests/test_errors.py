@@ -3,8 +3,8 @@ import json
 import socket
 import threading
 import time
-from uuid import UUID, uuid4
 from unittest.mock import AsyncMock
+from uuid import UUID, uuid4
 
 import httpx2
 import pytest
@@ -31,7 +31,9 @@ def app(monkeypatch):
     monkeypatch.setenv("POSTGRES_DB", "synthetic")
     monkeypatch.setenv("POSTGRES_USER", "synthetic")
     monkeypatch.setenv("POSTGRES_PASSWORD", "fake-password-123")
-    api = create_app(Settings(), AsyncMock(return_value=True), AsyncMock(return_value=False))
+    api = create_app(
+        Settings(), AsyncMock(return_value=True), AsyncMock(return_value=False)
+    )
 
     @api.post("/test/input")
     async def validate(example: Example):
@@ -71,15 +73,22 @@ def assert_error(response, status, code):
 
 
 def test_valid(client):
-    assert client.post("/test/input", json={"count": 2, "label": "abc"}).status_code == 200
+    assert (
+        client.post("/test/input", json={"count": 2, "label": "abc"}).status_code == 200
+    )
 
 
-@pytest.mark.parametrize("body", [
-    {"label": "ok"}, {"count": "fake-otp-654321", "label": "ok"},
-    {"count": 20, "label": "ok"}, {"count": 2, "label": "x" * 1000},
-    {"count": "<script>synthetic</script>", "label": "ok"},
-    {"count": "' OR 'synthetic'='synthetic", "label": "ok"},
-])
+@pytest.mark.parametrize(
+    "body",
+    [
+        {"label": "ok"},
+        {"count": "fake-otp-654321", "label": "ok"},
+        {"count": 20, "label": "ok"},
+        {"count": 2, "label": "x" * 1000},
+        {"count": "<script>synthetic</script>", "label": "ok"},
+        {"count": "' OR 'synthetic'='synthetic", "label": "ok"},
+    ],
+)
 def test_invalid_schema(client, body, caplog):
     response = client.post("/test/input", json=body)
     error = assert_error(response, 422, "VALIDATION_ERROR")
@@ -90,15 +99,21 @@ def test_invalid_schema(client, body, caplog):
             assert value not in response.text + caplog.text
 
 
-@pytest.mark.parametrize("payload", [b'{"fake-password-123":', b'{} trailing-secret', b'{"label":"\xff"}'])
+@pytest.mark.parametrize(
+    "payload", [b'{"fake-password-123":', b"{} trailing-secret", b'{"label":"\xff"}']
+)
 def test_malformed(client, payload, caplog):
-    response = client.post("/test/input", content=payload, headers={"Content-Type": "application/json"})
+    response = client.post(
+        "/test/input", content=payload, headers={"Content-Type": "application/json"}
+    )
     assert_error(response, 400, "MALFORMED_JSON")
     assert "fake-password-123" not in response.text + caplog.text
     assert "trailing-secret" not in response.text + caplog.text
 
 
-@pytest.mark.parametrize("status,code", [(400, "BAD_REQUEST"), (409, "CONFLICT"), (429, "HTTP_ERROR")])
+@pytest.mark.parametrize(
+    "status,code", [(400, "BAD_REQUEST"), (409, "CONFLICT"), (429, "HTTP_ERROR")]
+)
 def test_http_exception(client, status, code, caplog):
     response = client.get(f"/test/expected/{status}")
     assert_error(response, status, code)
@@ -114,24 +129,43 @@ def test_framework_errors(client):
 
 
 def test_unexpected_and_redaction(client, caplog):
-    response = client.get("/test/unexpected?dob=2000-01-02", headers={
-        "Authorization": "Bearer fake-api-token-abc", "Cookie": "test=fake-otp-654321",
-    })
+    response = client.get(
+        "/test/unexpected?dob=2000-01-02",
+        headers={
+            "Authorization": "Bearer fake-api-token-abc",
+            "Cookie": "test=fake-otp-654321",
+        },
+    )
     error = assert_error(response, 500, "INTERNAL_SERVER_ERROR")
     records = [json.loads(r.message) for r in caplog.records if r.name == "astro.api"]
     assert len(records) == 1
     record = records[0]
     assert record["request_id"] == error["request_id"]
     assert record["route"] == "/test/unexpected"
-    assert record["event"] == "unhandled_exception" and record["severity"] == "ERROR" and record["timestamp"]
-    for secret in (PRIVATE, "/internal/private.py", "Traceback", "fake-api-token-abc", "fake-otp-654321", "2000-01-02"):
+    assert (
+        record["event"] == "unhandled_exception"
+        and record["severity"] == "ERROR"
+        and record["timestamp"]
+    )
+    for secret in (
+        PRIVATE,
+        "/internal/private.py",
+        "Traceback",
+        "fake-api-token-abc",
+        "fake-otp-654321",
+        "2000-01-02",
+    ):
         assert secret not in response.text + caplog.text
     assert client.get("/api/v1/health/live").status_code == 200
 
 
-@pytest.mark.parametrize("incoming", [None, str(uuid4()), "invalid", "x" * 4096, "bad\r\nX-Fake: value"])
+@pytest.mark.parametrize(
+    "incoming", [None, str(uuid4()), "invalid", "x" * 4096, "bad\r\nX-Fake: value"]
+)
 def test_ids(client, incoming):
-    response = client.get("/unknown", headers={} if incoming is None else {"X-Request-ID": incoming})
+    response = client.get(
+        "/unknown", headers={} if incoming is None else {"X-Request-ID": incoming}
+    )
     error = assert_error(response, 404, "NOT_FOUND")
     assert error["request_id"] != incoming
     assert "x-fake" not in response.headers
@@ -139,14 +173,19 @@ def test_ids(client, incoming):
 
 def test_context_isolation(app):
     async def run():
-        async with httpx2.AsyncClient(transport=httpx2.ASGITransport(app=app), base_url="http://test") as client:
+        async with httpx2.AsyncClient(
+            transport=httpx2.ASGITransport(app=app), base_url="http://test"
+        ) as client:
+
             async def probe():
                 response = await client.get("/test/context")
                 rid = response.headers["x-request-id"]
                 assert response.json() == [rid, rid]
                 assert request_context.get() is None
                 return rid
+
             assert len(set(await asyncio.gather(*(probe() for _ in range(12))))) == 12
+
     asyncio.run(run())
 
 
@@ -156,7 +195,9 @@ def test_health_headers_and_log_context(client, caplog):
     assert live.status_code == 200 and ready.status_code == 503
     assert UUID(live.headers["x-request-id"]).version == 4
     assert ready.json()["checks"] == {"postgresql": "up", "redis": "down"}
-    record = json.loads(next(r.message for r in caplog.records if r.name == "astro.api"))
+    record = json.loads(
+        next(r.message for r in caplog.records if r.name == "astro.api")
+    )
     assert record["request_id"] == ready.headers["x-request-id"]
     assert record["route"] == "/api/v1/health/ready"
 
@@ -167,17 +208,29 @@ def test_isolated_uvicorn_http(app, caplog):
         listener.bind(("127.0.0.1", 0))
         port = listener.getsockname()[1]
         server = uvicorn.Server(uvicorn.Config(app, access_log=False, log_config=None))
-        thread = threading.Thread(target=server.run, kwargs={"sockets": [listener]}, daemon=True)
+        thread = threading.Thread(
+            target=server.run, kwargs={"sockets": [listener]}, daemon=True
+        )
         thread.start()
         try:
             deadline = time.monotonic() + 5
-            while not server.started and thread.is_alive() and time.monotonic() < deadline:
+            while (
+                not server.started and thread.is_alive() and time.monotonic() < deadline
+            ):
                 time.sleep(0.01)
             assert server.started
-            with httpx2.Client(base_url=f"http://127.0.0.1:{port}", trust_env=False, timeout=3) as client:
-                invalid = client.post("/test/input", content=b'{"', headers={"Content-Type": "application/json"})
+            with httpx2.Client(
+                base_url=f"http://127.0.0.1:{port}", trust_env=False, timeout=3
+            ) as client:
+                invalid = client.post(
+                    "/test/input",
+                    content=b'{"',
+                    headers={"Content-Type": "application/json"},
+                )
                 assert_error(invalid, 400, "MALFORMED_JSON")
-                assert_error(client.post("/test/input", json={}), 422, "VALIDATION_ERROR")
+                assert_error(
+                    client.post("/test/input", json={}), 422, "VALIDATION_ERROR"
+                )
                 response = client.get("/test/unexpected")
                 assert_error(response, 500, "INTERNAL_SERVER_ERROR")
                 assert PRIVATE not in response.text + caplog.text

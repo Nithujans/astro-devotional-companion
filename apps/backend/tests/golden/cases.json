@@ -1,0 +1,26 @@
+{
+  "case_id": "TC-DASHA-01",
+  "source": "Project Plan v1.2 Appendix D.2",
+  "status": "partial",
+  "birth_moon_mas": 1181588000,
+  "segments": [
+    11,
+    25,
+    3
+  ],
+  "lord": "Jupiter",
+  "remaining_arcseconds": 18412,
+  "nakshatra_arcseconds": 48000,
+  "first_end": "2009-05-20",
+  "subsequent_ends": [
+    "2028-05-20",
+    "2045-05-20",
+    "2052-05-20",
+    "2072-05-20",
+    "2078-05-20",
+    "2088-05-20",
+    "2095-05-20",
+    "2113-05-20"
+  ],
+  "blocked": "Birth instant and initial balance-to-date convention are unconfirmed. First end is supplied, not derived; interim display tolerance ±1 day."
+}

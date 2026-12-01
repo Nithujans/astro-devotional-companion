@@ -37,3 +37,5 @@
 Ephemeris licensing is OPEN. Engineering and the project owner must document an approved provider route and validation evidence before production use. Initial Dasha balance rounding requires separate evidence from D-07 whole-year stepping.
 
 The master prompt revises the sprint task IDs. Provider contract work belongs to S0-06 and reference evidence to S0-07. Decision owners and deadlines continue to follow plan §4.
+
+1 December review: no new provider, node type or calendar approximation was approved. S0-07 Increment 2 depends on private TC-REF-01 source evidence. S0-12 depends on the advisor, content lead, owner and applicable counsel sign-offs. Keep the original Section 4 due phases for later decisions. The handling of a missing leap-day anniversary and initial fractional balance conversion await confirmed conventions.

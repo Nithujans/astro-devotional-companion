@@ -35,3 +35,7 @@ From the repository root run `docker compose --env-file .env.example up -d --bui
 GET /api/v1/health/live returns 200 while the API can serve requests. GET /api/v1/health/ready runs SELECT 1 and PING concurrently and returns 503 if either fails. Each probe has a two-second default budget, configurable via HEALTH_TIMEOUT_SECONDS (positive, maximum five seconds). Allow transport and scheduling overhead; the local HTTP smoke check uses a four-second client deadline at the default setting. The backend can start independently with `docker compose up -d --build backend`.
 
 Run the isolated tests with `docker build --target tests -t astro-backend-s003-tests apps/backend` followed by `docker run --rm --network none astro-backend-s003-tests`.
+
+## Web shell, migrations and quality checks
+
+Open the [development web shell](http://127.0.0.1:3000) after starting Compose. The server renders English or Tamil interface copy and checks API readiness. See the [foundation test guide](docs/testing/SPRINT_0.md), [database design](docs/database/FOUNDATION.md) and [sprint review](docs/sprints/sprint-00/COMPLETION_REPORT.md).

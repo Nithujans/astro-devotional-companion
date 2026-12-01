@@ -21,9 +21,16 @@ class Settings(BaseSettings):
         for origin in origins:
             url = HttpUrl(origin)
             if (
-                not url.host or "*" in origin or url.username or url.password
-                or url.path != "/" or url.query is not None or url.fragment is not None
+                not url.host
+                or "*" in origin
+                or url.username
+                or url.password
+                or url.path != "/"
+                or url.query is not None
+                or url.fragment is not None
                 or origin != str(url).removesuffix("/")
             ):
-                raise ValueError("Expected a canonical HTTP(S) origin without credentials or path")
+                raise ValueError(
+                    "Expected a canonical HTTP(S) origin without credentials or path"
+                )
         return origins

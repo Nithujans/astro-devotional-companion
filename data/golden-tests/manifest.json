@@ -1,0 +1,17 @@
+[
+  {
+    "case_id": "TC-DASHA-01",
+    "fixture": "../../apps/backend/tests/golden/cases.json",
+    "source": "Project Plan v1.2 D.2",
+    "status": "partial",
+    "reviewer": null,
+    "tolerance": "integer inputs exact; initial date blocked"
+  },
+  {
+    "case_id": "TC-REF-01",
+    "source": "Project Plan v1.2 D.1",
+    "status": "blocked",
+    "reviewer": null,
+    "reason": "No confirmed birth instant, place and convention; 19 additional independent profiles outstanding."
+  }
+]

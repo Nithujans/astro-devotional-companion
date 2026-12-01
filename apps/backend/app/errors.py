@@ -27,7 +27,17 @@ MESSAGES = {
     500: ("INTERNAL_SERVER_ERROR", "An internal server error occurred."),
 }
 MALFORMED = ("MALFORMED_JSON", "The request body contains invalid JSON.")
-METHODS = {"GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "TRACE", "CONNECT"}
+METHODS = {
+    "GET",
+    "HEAD",
+    "POST",
+    "PUT",
+    "PATCH",
+    "DELETE",
+    "OPTIONS",
+    "TRACE",
+    "CONNECT",
+}
 
 
 def error_response(
@@ -38,11 +48,27 @@ def error_response(
     headers: dict[str, str] | None = None,
     event: str = "api_error",
 ) -> JSONResponse:
-    code, message = description or MESSAGES.get(status, ("HTTP_ERROR", "The request could not be processed."))
-    request_id, _ = request_context.get()  # Set by RequestMiddleware for HTTP requests.
-    error = ErrorBody(code=code, message=message, request_id=request_id, details=details)
-    log_event(logging.ERROR if status >= 500 else logging.WARNING, event, code=code, status=status)
-    return JSONResponse({"error": error.model_dump(exclude_none=True)}, status_code=status, headers=headers)
+    code, message = description or MESSAGES.get(
+        status, ("HTTP_ERROR", "The request could not be processed.")
+    )
+    context = request_context.get()
+    if context is None:
+        raise RuntimeError("Missing HTTP request context")
+    request_id, _ = context
+    error = ErrorBody(
+        code=code, message=message, request_id=request_id, details=details
+    )
+    log_event(
+        logging.ERROR if status >= 500 else logging.WARNING,
+        event,
+        code=code,
+        status=status,
+    )
+    return JSONResponse(
+        {"error": error.model_dump(exclude_none=True)},
+        status_code=status,
+        headers=headers,
+    )
 
 
 class UnexpectedErrorMiddleware:
@@ -67,7 +93,9 @@ class UnexpectedErrorMiddleware:
             if started:
                 # Let the server terminate an incomplete stream without logging its original exception.
                 log_event(logging.ERROR, "response_already_started")
-                raise RuntimeError("Response terminated after headers were sent") from None
+                raise RuntimeError(
+                    "Response terminated after headers were sent"
+                ) from None
             await error_response(500, event="unhandled_exception")(scope, receive, send)
 
 
@@ -80,8 +108,12 @@ async def validation_error(request: Request, exc: RequestValidationError) -> Res
     declared = getattr(getattr(body_field, "type_", None), "model_fields", {})
     details = []
     for issue in exc.errors()[:16]:
-        loc = issue.get("loc") or ()
-        source = loc[0] if loc and loc[0] in ("body", "query", "path", "header", "cookie") else "request"
+        loc = list(issue.get("loc") or ())
+        source = (
+            loc[0]
+            if loc and loc[0] in ("body", "query", "path", "header", "cookie")
+            else "request"
+        )
         detail = {"location": source}
         if source == "body" and len(loc) > 1 and loc[1] in declared:
             detail["field"] = loc[1]
@@ -105,6 +137,6 @@ async def http_error(request: Request, exc: HTTPException) -> Response:
 
 
 def install_error_handling(app: FastAPI) -> None:
-    app.add_exception_handler(RequestValidationError, validation_error)
-    app.add_exception_handler(HTTPException, http_error)
+    app.exception_handler(RequestValidationError)(validation_error)
+    app.exception_handler(HTTPException)(http_error)
     app.add_middleware(UnexpectedErrorMiddleware)

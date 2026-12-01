@@ -12,3 +12,11 @@
 S0-03 increment 1 verification completed using the container Python runtime. B01 (missing secondary report) remains open and does not block backend engineering. The test client emitted one upstream HTTPX deprecation warning; revisit the client dependency during S0-09.
 
 Increment 2 closed the Starlette TestClient warning by replacing the dev-only HTTPX fallback with HTTPX2 2.17.0. The earlier unexplained backend start-timestamp change remains open for investigation. B01 remains open. Neither blocked the Increment 2 checks.
+
+### Owner handoff · 1 December 2026
+
+B02–B05 remain open. Supply privately held source references and a qualified reviewer for TC-REF-01; confirm collection status and ownership for the 19 other D.6 profiles. Record licence evidence, D-02 comparison and advisor decision, initial balance rounding and confirmation of applicable defaults (especially D-01/D-10/D-19). For a leap-day anniversary with no matching day the current domain raises ValueError pending a confirmed date policy.
+
+The content lead needs named qualified independent reviewers, rights decisions and source records for the Appendix L worklist. The templates record zero approvals. B01 remains a secondary-document gap. The historical backend start-timestamp investigation remains open. Hosted CI and production restore/HTTPS checks have no execution evidence here.
+
+S0-07 Increment 2 intake · 1 December: B02 awaits a private source pointer, source edition/software version, permitted-use evidence, reviewer evidence, confirmed date/instant and time zone/offset, place and calculation conventions. D.1 supplies transcribed expected outputs only. The remaining 19 profiles have no supplied or verified intake records. B03 remains open for approved provider/licensing evidence and the advisor decision on D-02. The inferred date is excluded from pass/fail inputs.

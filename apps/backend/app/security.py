@@ -8,7 +8,9 @@ from starlette.types import ASGIApp, Message, Receive, Scope, Send
 from app.errors import error_response
 from app.request_context import request_context
 
-API_CSP = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+API_CSP = (
+    "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+)
 # FastAPI's built-in development HTML loads Swagger UI/ReDoc from jsDelivr.
 DOCS_CSP = (
     API_CSP + "; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; "
@@ -24,7 +26,8 @@ class ApiCorsMiddleware(CORSMiddleware):
         if response.status_code == 400:
             # Retain CORS/Vary semantics while using the shared safe error body.
             headers = {
-                key: value for key, value in response.headers.items()
+                key: value
+                for key, value in response.headers.items()
                 if key.startswith("access-control-") or key == "vary"
             }
             return error_response(400, headers=headers)
@@ -49,10 +52,11 @@ class ResponsePolicyMiddleware:
                 headers["X-Content-Type-Options"] = "nosniff"
                 headers["Referrer-Policy"] = "no-referrer"
                 headers["X-Frame-Options"] = "DENY"
-                docs_html = (
-                    scope["path"] in {"/docs", "/redoc", "/docs/oauth2-redirect"}
-                    and headers.get("content-type", "").startswith("text/html")
-                )
+                docs_html = scope["path"] in {
+                    "/docs",
+                    "/redoc",
+                    "/docs/oauth2-redirect",
+                } and headers.get("content-type", "").startswith("text/html")
                 headers["Content-Security-Policy"] = DOCS_CSP if docs_html else API_CSP
             await send(message)
 

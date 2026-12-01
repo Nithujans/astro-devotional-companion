@@ -30,18 +30,29 @@ def test_liveness_is_independent(settings, pg, redis):
         probe.assert_not_awaited()
 
 
-@pytest.mark.parametrize("pg,redis", [(True, True), (False, True), (True, False), (False, False)])
+@pytest.mark.parametrize(
+    "pg,redis", [(True, True), (False, True), (True, False), (False, False)]
+)
 def test_readiness(settings, pg, redis, caplog):
     sensitive = "postgresql://synthetic:synthetic-private-value@internal.invalid"
-    pg_probe = AsyncMock(return_value=True, side_effect=None if pg else asyncpg.InvalidPasswordError(sensitive))
-    redis_probe = AsyncMock(return_value=True, side_effect=None if redis else RedisConnectionError(sensitive))
+    pg_probe = AsyncMock(
+        return_value=True,
+        side_effect=None if pg else asyncpg.InvalidPasswordError(sensitive),
+    )
+    redis_probe = AsyncMock(
+        return_value=True,
+        side_effect=None if redis else RedisConnectionError(sensitive),
+    )
     with TestClient(create_app(settings, pg_probe, redis_probe)) as client:
         response = client.get("/api/v1/health/ready")
     healthy = pg and redis
     assert response.status_code == (200 if healthy else 503)
     assert response.json() == {
         "status": "ready" if healthy else "not_ready",
-        "checks": {"postgresql": "up" if pg else "down", "redis": "up" if redis else "down"},
+        "checks": {
+            "postgresql": "up" if pg else "down",
+            "redis": "up" if redis else "down",
+        },
     }
     for token in ("postgresql://", "internal.invalid", "synthetic-private-value"):
         assert token not in response.text + caplog.text
@@ -63,6 +74,8 @@ def test_timeout(settings):
 
 def test_recovers_without_restart(settings):
     postgres = AsyncMock(side_effect=[ConnectionRefusedError(), True])
-    with TestClient(create_app(settings, postgres, AsyncMock(return_value=True))) as client:
+    with TestClient(
+        create_app(settings, postgres, AsyncMock(return_value=True))
+    ) as client:
         assert client.get("/api/v1/health/ready").status_code == 503
         assert client.get("/api/v1/health/ready").status_code == 200
