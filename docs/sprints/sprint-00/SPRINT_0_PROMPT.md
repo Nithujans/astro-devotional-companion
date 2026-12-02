@@ -7,7 +7,7 @@
 
 ## Codex: start here
 
-You are the engineering agent executing Sprint 0 of ASTRO. **Read `AGENTS.md` first**, then `docs/project/PROJECT_PLAN.md`, `docs/project/PROJECT_UNDERSTANDING.md` (if present), and `docs/architecture/DIRECTORY_STRUCTURE.md` (if present). The v1.3 original project plan is authoritative. Do not assume the files exist merely because they are mentioned in this prompt.
+You are the engineering agent executing Sprint 0 of ASTRO. **Read `AGENTS.md` first**, then `docs/project/Devotional_Companion_App_Final_Project_Plan.md`, `docs/project/ASTRO_Corrected_Project_Understanding_Report.md` (if present), and `docs/architecture/DIRECTORY_STRUCTURE.md` (if present). The v1.3 original project plan is authoritative. Do not assume the files exist merely because they are mentioned in this prompt.
 
 ### First action — inspect, do not overwrite
 
