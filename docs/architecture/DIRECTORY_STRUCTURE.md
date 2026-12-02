@@ -1,6 +1,8 @@
 # ASTRO — Production Repository Directory Blueprint
 
-**Status:** Proposed implementation structure for a **monorepo + FastAPI modular monolith**, aligned with Project Plan v1.2 (29 Nov 2026). Folder placement is an engineering recommendation, **not a claim the folders already exist**. Create incrementally during Sprint 0 and later phases. Preserve repository files when integrating.
+**Delivery baseline v1.3 — 2 December 2026.** One complete public launch of all 35 modules (M01–M35), including all specified advanced features, on web/PWA, Android and iPhone/iOS. Mobile uses React Native + Expo + TypeScript; web uses React/Next.js; backend uses Python/FastAPI. Internal milestones organize development only. Research-marked details require approved specifications and validation before launch. A separate macOS desktop app is not included.
+
+**Status:** Proposed implementation structure for a **monorepo + FastAPI modular monolith**, aligned with Project Plan v1.3 (2 Dec 2026). Folder placement is an engineering recommendation, **not a claim the folders already exist**. Create incrementally during Sprint 0 and subsequent internal milestones. Preserve repository files when integrating.
 
 ## 1. Repository topology
 
@@ -104,14 +106,17 @@ astro/                               # Existing Git repository root; do not nest
 │   │   │   ├── services/               # HTTP client, API request wrappers
 │   │   │   ├── lib/
 │   │   │   ├── hooks/
-│   │   │   ├── i18n/                   # English/Tamil reviewed interface strings
+│   │   │   ├── i18n/                   # Reviewed interface strings for all launch languages
 │   │   │   ├── styles/
 │   │   │   └── types/
 │   │   └── tests/
 │   │       ├── unit/
 │   │       └── accessibility/
 │   └── mobile/
-│       └── README.md                   # Placeholder only; native Phase 2
+│       ├── package.json                # React Native + Expo + TypeScript
+│       ├── app.json                    # App configuration; no secrets
+│       ├── src/                        # Mobile screens, features, services, i18n
+│       └── tests/                      # Mobile behavior and accessibility
 │
 ├── packages/
 │   ├── api-contracts/                 # OpenAPI artifacts or generated client later
@@ -146,7 +151,7 @@ astro/                               # Existing Git repository root; do not nest
 ├── docs/
 │   ├── PROJECT_STATUS.md
 │   ├── project/
-│   │   ├── PROJECT_PLAN.md            # Original v1.2, unchanged
+│   │   ├── PROJECT_PLAN.md            # Current v1.3 specification
 │   │   └── PROJECT_UNDERSTANDING.md   # Corrected report, secondary
 │   ├── architecture/
 │   │   ├── DIRECTORY_STRUCTURE.md
@@ -204,45 +209,45 @@ This is a guideline rather than mandatory empty files. Modules consisting only o
 
 ## 3. Mapping of **all 35 plan modules**
 
-The following maps original module identity to its intended code/document home. **Phase** is from the plan's Module Index, with explicitly noted partial phases. Cross-cutting modules need not have their own backend package.
+The following maps original module identity to its intended code/document home. All modules are required for the complete launch. Cross-cutting modules need not have their own backend package.
 
-| ID | Plan module | Phase | Primary implementation home |
+| ID | Plan module | Delivery | Primary implementation home |
 |---|---|---|---|
-| M01 | Authentication and Account | 1A | `apps/backend/app/modules/auth/`; `apps/web/src/features/auth/` |
-| M02 | User Profile and Birth Details | 1A | `.../modules/profiles/`; web `features/profile/` |
-| M03 | Astronomy and Calculation Engine | 1A; **pure core in Sprint 0** | `.../modules/astronomy/domain/`; `.../integrations/ephemeris/` |
-| M04 | Planetary Positions Viewer | 1B | `.../modules/planetary_positions/`; web `features/planetary-positions/` |
-| M05 | Vimshottari Dasha | 1B viewer; **pure math in Sprint 0**; Antardasha entitlement 1C | `.../modules/dasha/domain/`; web `features/dasha/` later |
-| M06 | Raasi and Nakshatra Calculator | 1A; **pure core in Sprint 0** | `.../modules/raasi_nakshatra/domain/`; web `features/raasi-nakshatra/` later |
-| M07 | Birth Chart and Divisional Charts | 2 | `.../modules/birth_charts/`; web `features/charts/` |
-| M08 | Prayer Recommendation Engine | 1A | `.../modules/recommendations/` |
-| M09 | Prayer Library and Canonical Text | 1A | `.../modules/prayers/`; web `features/prayers/` |
-| M10 | Source and Provenance Management | 1A; **catalog templates Sprint 0** | `.../modules/provenance/`; `content/source-catalog/` |
-| M11 | Review and Approval Workflow | 1A; **workflow design Sprint 0** | `.../modules/content_review/`; `content/review-templates/` |
-| M12 | Language, Transliteration, Translation | 1A English/Tamil | `.../modules/localization/`; web `i18n/` |
-| M13 | Audio Recitation | 3 | `.../modules/audio/`; S3 adapter later |
-| M14 | Home Dashboard | 1A minimal; 1B full | `.../modules/dashboard/`; web `features/dashboard/` |
-| M15 | Reminders and Notifications | 1A | `.../modules/reminders/`; `.../integrations/messaging/` |
-| M16 | Bookmarks and Reading Progress | 1A | `.../modules/bookmarks/`; web `features/bookmarks/` |
-| M17 | Parihara | 2 | `.../modules/parihara/` |
-| M18 | Panchang and Muhurta Display | 1B one Drik convention | `.../modules/panchang/`; web `features/panchang/` |
-| M19 | Festival and Vrata Calendar | 2 | `.../modules/festivals/` |
-| M20 | Search | 1A | `.../modules/search/`; web `features/search/` |
-| M21 | Subscriptions and Payments | 1C | `.../modules/subscriptions/`; gateway adapter later |
-| M22 | Entitlements | 1C | `.../modules/entitlements/` |
-| M23 | Admin Dashboard | 1A content; later additions per module | `.../modules/admin/`; web `features/admin/` |
-| M24 | Audit Logs | 1A | `.../modules/audit/`; shared audit writer |
-| M25 | Privacy, Consent and Data Rights | 1A | `.../modules/privacy/`; `docs/security/` |
-| M26 | Security | 1A and ongoing | `.../core/security.py`; middleware; CI scans; `docs/security/` |
-| M27 | Support and Help Desk | 1B | `.../modules/support/` |
-| M28 | Settings and Preferences | 1A minimal, later expansion | `.../modules/settings/`; web `features/settings/` |
-| M29 | Analytics and Monitoring | 1B; **error monitoring 1A** | `.../modules/analytics/`; `infrastructure/monitoring/` |
-| M30 | Testing and Validation | 1A onward; **foundation Sprint 0** | `apps/backend/tests/`, `apps/web/tests/`, root `tests/`, `data/golden-tests/` |
-| M31 | Infrastructure, DevOps and Release | 1A onward; **foundation Sprint 0** | `.github/workflows/`, `infrastructure/`, `scripts/` |
-| M32 | Accessibility, Responsiveness, Localisation | 1A onward; **baseline Sprint 0** | web `components/`, `styles/`, `i18n/`, accessibility tests |
-| M33 | Non-Functional Requirements | all | `docs/requirements/`, `tests/performance/`, monitoring configuration |
-| M34 | Notification Templates | 1A | `.../integrations/messaging/`; versioned approved templates |
-| M35 | Legal and Compliance Pages | 1A | web `app/` legal routes + `docs/security/` for counsel-reviewed source; no invented legal approval |
+| M01 | Authentication and Account | Required at launch | `apps/backend/app/modules/auth/`; `apps/web/src/features/auth/` |
+| M02 | User Profile and Birth Details | Required at launch | `.../modules/profiles/`; web `features/profile/` |
+| M03 | Astronomy and Calculation Engine | Required at launch | `.../modules/astronomy/domain/`; `.../integrations/ephemeris/` |
+| M04 | Planetary Positions Viewer | Required at launch | `.../modules/planetary_positions/`; web `features/planetary-positions/` |
+| M05 | Vimshottari Dasha | Required at launch | `.../modules/dasha/domain/`; web `features/dasha/` later |
+| M06 | Raasi and Nakshatra Calculator | Required at launch | `.../modules/raasi_nakshatra/domain/`; web `features/raasi-nakshatra/` later |
+| M07 | Birth Chart and Divisional Charts | Required at launch | `.../modules/birth_charts/`; web `features/charts/` |
+| M08 | Prayer Recommendation Engine | Required at launch | `.../modules/recommendations/` |
+| M09 | Prayer Library and Canonical Text | Required at launch | `.../modules/prayers/`; web `features/prayers/` |
+| M10 | Source and Provenance Management | Required at launch | `.../modules/provenance/`; `content/source-catalog/` |
+| M11 | Review and Approval Workflow | Required at launch | `.../modules/content_review/`; `content/review-templates/` |
+| M12 | Language, Transliteration, Translation | Required at launch | `.../modules/localization/`; web `i18n/` |
+| M13 | Audio Recitation | Required at launch | `.../modules/audio/`; S3 adapter later |
+| M14 | Home Dashboard | Required at launch | `.../modules/dashboard/`; web `features/dashboard/` |
+| M15 | Reminders and Notifications | Required at launch | `.../modules/reminders/`; `.../integrations/messaging/` |
+| M16 | Bookmarks and Reading Progress | Required at launch | `.../modules/bookmarks/`; web `features/bookmarks/` |
+| M17 | Parihara | Required at launch | `.../modules/parihara/` |
+| M18 | Panchang and Muhurta Display | Required at launch | `.../modules/panchang/`; web `features/panchang/` |
+| M19 | Festival and Vrata Calendar | Required at launch | `.../modules/festivals/` |
+| M20 | Search | Required at launch | `.../modules/search/`; web `features/search/` |
+| M21 | Subscriptions and Payments | Required at launch | `.../modules/subscriptions/`; gateway adapter later |
+| M22 | Entitlements | Required at launch | `.../modules/entitlements/` |
+| M23 | Admin Dashboard | Required at launch | `.../modules/admin/`; web `features/admin/` |
+| M24 | Audit Logs | Required at launch | `.../modules/audit/`; shared audit writer |
+| M25 | Privacy, Consent and Data Rights | Required at launch | `.../modules/privacy/`; `docs/security/` |
+| M26 | Security | Required at launch | `.../core/security.py`; middleware; CI scans; `docs/security/` |
+| M27 | Support and Help Desk | Required at launch | `.../modules/support/` |
+| M28 | Settings and Preferences | Required at launch | `.../modules/settings/`; web `features/settings/` |
+| M29 | Analytics and Monitoring | Required at launch | `.../modules/analytics/`; `infrastructure/monitoring/` |
+| M30 | Testing and Validation | Required at launch | `apps/backend/tests/`, `apps/web/tests/`, root `tests/`, `data/golden-tests/` |
+| M31 | Infrastructure, DevOps and Release | Required at launch | `.github/workflows/`, `infrastructure/`, `scripts/` |
+| M32 | Accessibility, Responsiveness, Localisation | Required at launch | web `components/`, `styles/`, `i18n/`, accessibility tests |
+| M33 | Non-Functional Requirements | Required at launch | `docs/requirements/`, `tests/performance/`, monitoring configuration |
+| M34 | Notification Templates | Required at launch | `.../integrations/messaging/`; versioned approved templates |
+| M35 | Legal and Compliance Pages | Required at launch | web `app/` legal routes + `docs/security/` for counsel-reviewed source; no invented legal approval |
 
 The literal `.../modules/` in table rows abbreviates `apps/backend/app/modules/`. Do not make a filesystem folder literally named `...`.
 

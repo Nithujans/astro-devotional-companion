@@ -1,10 +1,16 @@
 # Devotional Companion App: Final Project Plan
 
-**Version 1.2 (final plan baseline). Date: 29 November 2026. Supersedes v1.0 and v1.1.**
+**Delivery baseline v1.3 — 2 December 2026.** One complete public launch of all 35 modules (M01–M35), including all specified advanced features, on web/PWA, Android and iPhone/iOS. Mobile uses React Native + Expo + TypeScript; web uses React/Next.js; backend uses Python/FastAPI. Internal milestones organize development only. Research-marked details require approved specifications and validation before launch. A separate macOS desktop app is not included.
+
+**Version 1.3 delivery revision, 2 December 2026. Consolidated release and platform specification.**
 
 Modular specification. Each module can be built, tested and handed over independently.
 
-Read Sections 1 and 2 first. Sections 3 to 6 cover architecture, decisions, module index and phases. Modules M01 to M35 each list purpose, requirements, rules, data, edge cases and acceptance criteria. Appendices hold reference data, test cases, the API outline and the data model.
+
+
+## 0. How to Use This Document
+
+Read Sections 1 and 2 first. Sections 3 to 6 cover architecture, decisions, module index and launch scope. Modules M01 to M35 each list purpose, requirements, rules, data, edge cases and acceptance criteria. Appendices hold reference data, test cases, the API outline and the data model.
 
 ## 1. Product Vision and Non-Negotiable Rules
 
@@ -31,7 +37,7 @@ Daily practitioners; learners of Sanskrit and Tamil devotional texts; families w
 
 ### 1.4 Scope Boundaries
 
-**In scope:** prayer library, personalised recommendations, Raasi and Nakshatra, planetary positions, Vimshottari Dasha viewer, Panchang basics, admin content pipeline, accounts, and (Phase 1C) payments.
+**In scope:** prayer library, personalised recommendations, Raasi and Nakshatra, planetary positions, Vimshottari Dasha viewer, Panchang basics, admin content pipeline, accounts, and (complete launch) payments.
 
 **Out of scope at launch:** predictions and daily horoscopes, marriage matching, Prashna, Muhurta selection, Jaimini analysis, AI chat about astrology, live video, forums, a ritual-item marketplace.
 
@@ -72,17 +78,17 @@ Vimshottari Dasha is a predictive technique in traditional use. This app present
 
 ### 3.1 Layers
 
-1. **Client apps:** responsive web first (installable PWA); native mobile later (D-19).
-2. **Backend:** auth, business logic, rules engine, notifications; payments from Phase 1C.
+1. **Client apps:** responsive web/installable PWA and React Native + Expo Android/iOS apps for one complete launch (D-19).
+2. **Backend:** auth, business logic, rules engine, notifications; payments from complete launch.
 3. **Astronomical calculation engine:** Sun, Moon, planets, ayanamsha, Ascendant, retrograde, combustion, backed by a validated ephemeris. Swiss Ephemeris is dual-licensed (AGPL, or Professional licence at CHF 700 for 6 years **\[VERIFIED\]**). A closed-source network service needs the Professional licence. The alternative is JPL data through an MIT-licensed library with the project's own ayanamsha, node and combustion code; it must pass the same reference tests.
 4. **Vedic configuration engine:** conventions as versioned data.
 5. **Calendar and Panchang engine.**
 6. **Content service:** prayers, sources, translations, audio, versions.
 7. **Recommendation engine.**
-8. **Chart rendering:** North and South Indian in Phase 2; others later.
+8. **Chart rendering:** North, South, East, West and Sri Lankan layouts, with required research and validation before launch.
 9. **Admin and back office.**
 10. **Data stores:** relational DB, object storage, cache, search index.
-11. **Integrations:** email, SMS, push, analytics, monitoring; payments from Phase 1C.
+11. **Integrations:** email, SMS, push, analytics, monitoring; payments from complete launch.
 
 ### 3.2 Principles
 
@@ -98,7 +104,7 @@ Vimshottari Dasha is a predictive technique in traditional use. This app present
 | --- | --- | --- |
 | Backend | Python (FastAPI), modular monolith | Fits astronomy libraries and about 10,000 daily users. Microservices are unnecessary. |
 | Web | React / Next.js, installable PWA | SEO for library pages. |
-| Mobile | Web-first for beta; React Native or Flutter in Phase 2 (D-19) | Native doubles QA and brings store review and billing rules. Judgement, to revisit with retention data. |
+| Mobile | React Native + Expo + TypeScript for Android and iOS (D-19) | Required for the single complete launch; platform-specific QA, signing and store readiness required. |
 | Database | PostgreSQL | Relational content and audit. |
 | Cache / queue | Redis; job queue | Notifications, bulk calculation. |
 | Object storage | S3-compatible | Audio, scans, images. |
@@ -116,8 +122,8 @@ Vimshottari Dasha is a predictive technique in traditional use. This app present
 | D-04 | Combustion orbs | Moon 12, Mars 17, Mercury 14 (12 retrograde), Jupiter 11, Venus 10 (8 retrograde), Saturn 15 degrees; table versioned | Commonly used values; texts differ. |
 | D-06 | Unknown birth time | Day-range method (M02 BR-02.1) | Avoids inventing a Nakshatra. |
 | D-07 | Dasha display | Show start and end dates. Year length: calendar-year arithmetic (adding whole calendar years), which reproduces TC-DASHA-01. Other conventions are config variants. | The sample's nine end dates all fall on 20 May across 104 calendar years. |
-| D-10 | Panchang calculation system | Drik (Thirukanitha), one convention, one region at launch | Computable from the ephemeris. Vakya needs its own tables. Shown on screen. |
-| D-19 | Platform | Web/PWA first | See 3.3. |
+| D-10 | Panchang calculation system | Drik (Thirukanitha), Drik Tamil baseline plus researched regional conventions before launch | Computable from the ephemeris. Vakya needs its own tables. Shown on screen. |
+| D-19 | Platform | Web/PWA, Android and iOS in one complete launch | Owner delivery change dated 2 December 2026; React Native + Expo mobile. |
 | D-21 | Dasha wording | As in 1.5 | Protects R3. |
 
 ### 4.2 Open decisions (owner and deadline)
@@ -125,61 +131,61 @@ Vimshottari Dasha is a predictive technique in traditional use. This app present
 | ID | Decision | Owner | Needed before |
 | --- | --- | --- | --- |
 | D-02 | Node type, mean or true. Test both against TC-REF-01 in Sprint 0; default mean node if inconclusive. | Tradition advisor | M03 build |
-| D-05 | House system. Proposed: whole-sign for the Rasi chart, Sripati/Bhava Chalit as an optional view. | Tradition advisor | Phase 2 (M07) |
+| D-05 | House system. Proposed: whole-sign for the Rasi chart, Sripati/Bhava Chalit as an optional view. | Tradition advisor | complete launch (M07) |
 | D-08 | Closed: TC-DASHA-01 discrepancy resolved (see D.2). | None | None |
 | D-09 | Tamil transliteration convention | Language reviewers | M12 build |
-| D-11 | Payment gateway | Product and finance | Phase 1C |
-| D-12 | Plans, prices, free tier | Product and business | Phase 1C |
-| D-13 | Grace period and refund policy | Business and legal | Phase 1C; account-deletion grace (7 days proposed) before 1A |
+| D-11 | Payment gateway | Product and finance | complete launch |
+| D-12 | Plans, prices, free tier | Product and business | complete launch |
+| D-13 | Grace period and refund policy | Business and legal | complete launch; account-deletion grace (7 days proposed) before account implementation |
 | D-14 | Minimum age. Default: under 18 only with verifiable parental consent. | Legal | M01 build |
 | D-15 | Data residency | Legal and engineering | Infra setup |
 | D-16 | Restricted (initiation-only) content policy | Tradition advisor | M09 publish |
-| D-17 | Parihara scope | Tradition advisor and product | Phase 2 |
+| D-17 | Parihara scope | Tradition advisor and product | complete launch |
 | D-18 | Support impersonation policy | Security | M23 build |
-| D-20 | Offline reading policy | Product and rights | Phase 2 |
+| D-20 | Offline reading policy | Product and rights | complete launch |
 | D-22 | Sunrise standard (upper limb or disc centre, refraction) | Tradition advisor | M18 build |
 
 ## 5. Module Index
 
-| ID | Module | Priority | Phase |
+| ID | Module | Priority | Delivery |
 | --- | --- | --- | --- |
-| M01 | Authentication and Account | Must | 1A |
-| M02 | User Profile and Birth Details | Must | 1A |
-| M03 | Astronomy and Calculation Engine | Must | 1A |
-| M04 | Planetary Positions Viewer | Must | 1B |
-| M05 | Vimshottari Dasha (Mahadasha list; Antardasha in 1C) | Must | 1B |
-| M06 | Raasi and Nakshatra Calculator | Must | 1A |
-| M07 | Birth Chart and Divisional Charts | Should | 2 |
-| M08 | Prayer Recommendation Engine | Must | 1A |
-| M09 | Prayer Library and Canonical Text | Must | 1A |
-| M10 | Source and Provenance Management | Must | 1A |
-| M11 | Review and Approval Workflow | Must | 1A |
-| M12 | Language, Transliteration, Translation | Must | 1A (English, Tamil) |
-| M13 | Audio Recitation | Could | 3 |
-| M14 | Home Dashboard | Must | 1A (minimal), 1B (full) |
-| M15 | Reminders and Notifications | Must | 1A |
-| M16 | Bookmarks and Reading Progress | Must | 1A |
-| M17 | Parihara Module | Should | 2 |
-| M18 | Panchang and Muhurta Display | Must | 1B (one convention) |
-| M19 | Festival and Vrata Calendar | Should | 2 |
-| M20 | Search | Must | 1A |
-| M21 | Subscriptions and Payments | Must | 1C |
-| M22 | Entitlements | Must | 1C |
-| M23 | Admin Dashboard | Must | 1A (content), later parts follow modules |
-| M24 | Audit Logs | Must | 1A |
-| M25 | Privacy, Consent, Data Rights | Must | 1A |
-| M26 | Security | Must | 1A |
-| M27 | Support and Help Desk | Should | 1B |
-| M28 | Settings and Preferences | Must | 1A (minimal) |
-| M29 | Analytics and Monitoring | Should | 1B (error monitoring in 1A) |
-| M30 | Testing and Validation | Must | 1A onward |
-| M31 | Infrastructure, DevOps, Release | Must | 1A |
-| M32 | Accessibility and Localisation | Must | 1A |
-| M33 | Non-Functional Requirements | Must | All |
-| M34 | Notification Templates | Must | 1A |
-| M35 | Legal and Compliance Pages | Must | 1A |
+| M01 | Authentication and Account | Must | Complete launch |
+| M02 | User Profile and Birth Details | Must | Complete launch |
+| M03 | Astronomy and Calculation Engine | Must | Complete launch |
+| M04 | Planetary Positions Viewer | Must | Complete launch |
+| M05 | Vimshottari Dasha (Mahadasha list; Antardasha at launch) | Must | Complete launch |
+| M06 | Raasi and Nakshatra Calculator | Must | Complete launch |
+| M07 | Birth Chart and Divisional Charts | Must | Complete launch |
+| M08 | Prayer Recommendation Engine | Must | Complete launch |
+| M09 | Prayer Library and Canonical Text | Must | Complete launch |
+| M10 | Source and Provenance Management | Must | Complete launch |
+| M11 | Review and Approval Workflow | Must | Complete launch |
+| M12 | Language, Transliteration, Translation | Must | Complete launch |
+| M13 | Audio Recitation | Must | Complete launch |
+| M14 | Home Dashboard | Must | Complete launch |
+| M15 | Reminders and Notifications | Must | Complete launch |
+| M16 | Bookmarks and Reading Progress | Must | Complete launch |
+| M17 | Parihara Module | Must | Complete launch |
+| M18 | Panchang and Muhurta Display | Must | Complete launch |
+| M19 | Festival and Vrata Calendar | Must | Complete launch |
+| M20 | Search | Must | Complete launch |
+| M21 | Subscriptions and Payments | Must | Complete launch |
+| M22 | Entitlements | Must | Complete launch |
+| M23 | Admin Dashboard | Must | Complete launch |
+| M24 | Audit Logs | Must | Complete launch |
+| M25 | Privacy, Consent, Data Rights | Must | Complete launch |
+| M26 | Security | Must | Complete launch |
+| M27 | Support and Help Desk | Must | Complete launch |
+| M28 | Settings and Preferences | Must | Complete launch |
+| M29 | Analytics and Monitoring | Must | Complete launch |
+| M30 | Testing and Validation | Must | Complete launch |
+| M31 | Infrastructure, DevOps, Release | Must | Complete launch |
+| M32 | Accessibility and Localisation | Must | Complete launch |
+| M33 | Non-Functional Requirements | Must | Complete launch |
+| M34 | Notification Templates | Must | Complete launch |
+| M35 | Legal and Compliance Pages | Must | Complete launch |
 
-## 6. Build Plan
+## 6. Development Dependencies and Complete Launch Scope
 
 ### Sprint 0 (about 2 weeks, before feature work)
 
@@ -190,25 +196,25 @@ Vimshottari Dasha is a predictive technique in traditional use. This app present
 5. Write the pure-function core: integer-arithmetic sign, Nakshatra and Pada (M06) and Vimshottari (M05), with the D.4 boundary tests. TC-DASHA-01 passing is the first green test.
 6. Appoint the tradition advisor and text reviewers; start M10 source records.
 
-### Phase 1A: core loop (free beta)
+### Core user experience
 
-M01, M02, M03, M06, M08, M09, M10, M11, M12 (English and Tamil), M14 (minimal), M15, M16, M20, M23 (content part), M24, M25, M26, M28 (minimal), M30, M31, M32, M34, M35.
+M01, M02, M03, M06, M08, M09, M10, M11, M12 (all six interface languages), M14 (minimal), M15, M16, M20, M23 (content part), M24, M25, M26, M28 (minimal), M30, M31, M32, M34, M35.
 
 **Target:** a user can sign up, enter birth details, see Raasi and Nakshatra with the calculation basis, receive a daily approved prayer in English or Tamil, read it, bookmark it and set a reminder.
 
-### Phase 1B: calculation and calendar views
+### Calculation and calendar views
 
-M04, M05 (Mahadasha list with start and end dates), M14 (full), M18 (one Drik convention, one region), M27, M29.
+M04, M05 (Mahadasha list with start and end dates), M14 (full), M18 (Drik baseline and researched regional conventions), M27, M29.
 
-### Phase 1C: monetisation
+### Payments and entitlements
 
 M21 and M22, started only after (a) app-store and platform billing rules are re-checked, (b) a gateway is chosen, (c) at least 50 rights-cleared prayers are published, and (d) legal review of subscription terms is complete.
 
-### Phase 2
+### Charts, mobile and advanced features
 
-M07 (D1 chart, North and South Indian), M17 (approved items only), M19, native mobile apps, Antardasha detail if not in 1C, further vargas after research.
+M07 (D1 chart, North and South Indian), M17 (approved items only), M19, native mobile apps, Antardasha detail, further vargas after research.
 
-### Phase 3
+### Audio, languages and researched extensions
 
 M13 (audio), more languages (Hindi, Telugu, Kannada, Malayalam), extended Dasha systems, East, West and Sri Lankan layouts, regional Panchang variants.
 
@@ -268,7 +274,7 @@ The technical path is licence and conventions, then M03, M06, M02, M05, M04. The
 
 ## M02. User Profile and Birth Details
 
-**Purpose.** Collect the birth information that drives Raasi, Nakshatra, planetary positions and recommendations. Family profiles arrive in Phase 2.
+**Purpose.** Collect the birth information that drives Raasi, Nakshatra, planetary positions and recommendations. Family profiles arrive at the complete launch.
 
 - FR-02.1 Required: date of birth. Optional but recommended: birth time.
 - FR-02.2 Birth time status: `KNOWN`, `APPROXIMATE` (for example "morning", stored as a start and end window), `UNKNOWN`.
@@ -342,7 +348,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-04.7 Footnote legend always visible.
 - FR-04.8 Timestamp: "Calculated for \[date\], \[time\] IST, Lahiri ayanamsha."
 - FR-04.9 Retrograde and combust rows use shading plus a symbol and a text label.
-- FR-04.10 Export as PDF or image (Phase 2).
+- FR-04.10 Export as PDF or image (complete launch).
 
 **Business rules**
 
@@ -375,7 +381,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-05.6 Abbreviations with tooltips: Ke Ketu, Ve Venus, Su Sun, Mo Moon, Ma Mars, Ra Rahu, Ju Jupiter, Sa Saturn, Me Mercury.
 - FR-05.7 Show the basis: Moon's Nakshatra, pada, ayanamsha, birth-time status, year-length rule.
 - FR-05.8 Dates computed to the day.
-- FR-05.9 Free users see the Mahadasha list. Antardasha and the full timeline are paid (M22) once Phase 1C starts; the paywall text is neutral.
+- FR-05.9 Free users see the Mahadasha list. Antardasha and the full timeline are paid (M22) at launch; the paywall text is neutral.
 
 **Business rules.** BR-05.1 Labels say "Jupiter Mahadasha (calculated period)", never "Jupiter period will bring". BR-05.2 Year length: calendar-year arithmetic by default (D-07); alternatives are configuration variants documented with their date differences. BR-05.3 State that the calculation uses the sidereal Moon and the chosen ayanamsha. BR-05.4 Results are stored per profile with an inputs hash.
 
@@ -392,7 +398,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-06.1 Janma Raasi index = (longitude in integer units divided by one sign) + 1 (1 Mesha to 12 Meena).
 - FR-06.2 Janma Nakshatra index = (longitude divided by one Nakshatra) + 1 (1 Ashwini to 27 Revati).
 - FR-06.3 Pada = ((longitude mod one Nakshatra) divided by one Pada) + 1. Integer division throughout.
-- FR-06.4 Names at launch in **Sanskrit, Tamil and English** (Appendix A, with review status). Other languages in Phase 3.
+- FR-06.4 Names at launch in **Sanskrit, Tamil and English** (Appendix A, with review status). Include reviewed Hindi, Telugu, Kannada and Malayalam names before launch.
 - FR-06.5 Detail view shows Nakshatra lord, deity, symbol and Gana where approved.
 - FR-06.6 Daily view: Moon Nakshatra at sunrise and at the current instant; if it changes during the day, show both with times.
 - FR-06.7 Boundary indicator within 1 degree of a Nakshatra or Pada boundary.
@@ -406,9 +412,9 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-06.1 The worked example reproduces. AC-06.2 100 test longitudes including boundaries match the reference table. AC-06.3 Names show in the selected language and script.
 
-## M07. Birth Chart and Divisional Charts (Phase 2)
+## M07. Birth Chart and Divisional Charts (complete launch)
 
-**Purpose.** D1 Rashi chart now; divisional charts later; regional layouts.
+**Purpose.** D1 Rashi chart, researched divisional charts and specified regional layouts, validated before launch.
 
 - FR-07.1 Compute Lagna and house cusps from M03 per D-05.
 - FR-07.2 Place each planet in its sign and house.
@@ -418,7 +424,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-07.6 No overlap for empty or crowded houses; on mobile offer a list view.
 - FR-07.7 Chart data is renderer-independent; renderers are separate modules.
 - FR-07.8 Each chart shows convention set, Lagna and birth-time status.
-- FR-07.9 Image export (Phase 2).
+- FR-07.9 Image export (complete launch).
 - FR-07.10 Unknown birth time: sign-based chart only, labelled "Birth time unknown".
 
 **Business rules.** BR-07.1 Rendering conventions come from the research document. BR-07.2 Interpretive text is out of scope. BR-07.3 **D9 (Navamsa)** is a continuous cycle of 9 divisions of 3 degrees 20 minutes per sign: D9 sign index = floor(sidereal longitude / 3 degrees 20 minutes) mod 12, counting from Aries. Other vargas (D3, D7, D10, D30 and so on) each have their own rules and are implemented only after research.
@@ -489,7 +495,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-09.2 Detail page: Devanagari text, transliteration, approved translation, source citation, tradition, deity, ritual context, length, reviewer attribution.
 - FR-09.3 "Original text is unchanged" notice on translations.
 - FR-09.4 Filters: deity, type, category, language, length, tradition.
-- FR-09.5 Bookmark and share link (title only in preview); print view in Phase 2.
+- FR-09.5 Bookmark and share link (title only in preview); print view at the complete launch.
 - FR-09.6 Font-size control; verse line breaks preserved.
 - FR-09.7 Correct Devanagari shaping and fonts; verses numbered where the source numbers them.
 - FR-09.8 Stable URLs.
@@ -538,7 +544,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 ## M12. Language, Transliteration and Translation
 
-**Launch languages.** Interface and translations: English and Tamil. Canonical text: Sanskrit in Devanagari. Transliteration: IAST (default Latin) and Tamil script where approved (D-09). Hindi, Telugu, Kannada, Malayalam in Phase 3.
+**Launch languages.** Interface and reviewed translations: English, Tamil, Hindi, Telugu, Kannada and Malayalam. Canonical text: Sanskrit in Devanagari. Transliteration: IAST (default Latin) and Tamil script where approved (D-09). Each supported language requires reviewed resources before launch.
 
 - FR-12.1 User chooses interface language, prayer language, transliteration scheme and whether to show the translation.
 - FR-12.2 Original Sanskrit stays visible with a translation unless the user picks "translation only" (default: keep original).
@@ -554,7 +560,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-12.1 Switching language does not change Sanskrit text. AC-12.2 Devanagari, IAST and Tamil-script test queries return the expected prayer. AC-12.3 Fonts render without boxes or broken conjuncts on test devices.
 
-## M13. Audio Recitation (Phase 3)
+## M13. Audio Recitation (complete launch)
 
 - FR-13.1 Audio links to a specific prayer content version; if the text changes, the audio is flagged.
 - FR-13.2 Controls: play, pause, speed (0.75x, 1x, 1.25x), repeat, background play on mobile.
@@ -569,12 +575,12 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 **Cards, in order.** (1) Greeting and date, Gregorian and Panchang, for example "Saturday, \[date\], \[Tamil month\], \[Paksha\]", with the Panchang part from M18 and verified against the reference Panchangam (28 Nov 2026 falls in Karthigai, not Margazhi). (2) Today's recommended prayer (M08). (3) Panchang summary (M18). (4) Your Raasi and Nakshatra (M06). (5) Planetary movement summary (M04). (6) Continue reading (M16). (7) Festival or vrata notice (M19). (8) Reminder status (M15).
 
 - FR-14.1 Loads within 2 seconds on 4G using cached daily data.
-- FR-14.2 Card reordering (Phase 2).
+- FR-14.2 Card reordering (complete launch).
 - FR-14.3 Empty states: incomplete profile prompts birth details; no recommendation shows the general collection.
 - FR-14.4 Recalculated at local midnight or the configured daily start.
 - FR-14.5 Shows the calculation timestamp for planetary data.
 
-**Phase 1A** ships cards 1, 2, 4, 6 and 8; cards 3, 5 and 7 arrive with their modules. **Acceptance.** AC-14.1 All cards render for a complete and an empty profile. AC-14.2 No predictive text.
+All eight dashboard cards ship at the complete launch. **Acceptance.** AC-14.1 All cards render for a complete and an empty profile. AC-14.2 No predictive text.
 
 ## M15. Reminders and Notifications
 
@@ -598,11 +604,11 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-16.3 "Continue reading" card.
 - FR-16.4 Optional practice-day count, can be turned off, no penalty for missed days.
 - FR-16.5 Sync across devices for logged-in users.
-- FR-16.6 Export as a list (Phase 2).
+- FR-16.6 Export as a list (complete launch).
 
 **Rules.** BR-16.1 A bookmark opens the latest approved version; the reader sees a notice if the text changed. **Acceptance.** AC-16.1 Sync within 10 seconds across two devices. AC-16.2 A deleted prayer shows an archived notice, not a crash.
 
-## M17. Parihara (Remedial Worship) Module (Phase 2)
+## M17. Parihara (Remedial Worship) Module (complete launch)
 
 **Critical rule.** An authentic prayer is not automatically a parihara. A parihara must be recommended by an identified authority, not inferred from Raasi or Nakshatra. Users are never told a planet is harmful to them or that a remedy guarantees an outcome.
 
@@ -624,7 +630,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Muhurta windows (display only).** Rahu Kalam, Yamagandam, Gulika Kalam, Abhijit, Dur Muhurta, Brahma Muhurta; Choghadiya, planetary hours and Amrit Kalam only if the convention uses them.
 
-- FR-18.1 **Phase 1B:** one convention, Drik (Thirukanitha) Tamil Panchangam, one region (D-10). Further conventions (Telugu, Kannada, Malayalam, North Indian, Bengali, Sinhala) follow research. Each convention sets month system, day boundary rule, Muhurta list and naming.
+- FR-18.1 Drik (Thirukanitha) Tamil Panchangam is the baseline (D-10). Telugu, Kannada, Malayalam, North Indian, Bengali and Sinhala conventions require research, specification and validation before the complete launch. Each convention sets month system, day boundary rule, Muhurta list and naming.
 - FR-18.2 Each element shows start and end times, with a label when it spans midnight.
 - FR-18.3 Muhurta windows are computed from sunrise and sunset or clock-time rules per convention; the method label is shown.
 - FR-18.4 Show the rule source and the reference Panchangam used for validation.
@@ -637,7 +643,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-18.1 For reference dates all five elements match the chosen reference Panchangam within 1 minute. AC-18.2 Rahu Kalam for a test place matches within 1 minute. AC-18.3 Each element carries a convention label.
 
-## M19. Festival and Vrata Calendar (Phase 2)
+## M19. Festival and Vrata Calendar (complete launch)
 
 - FR-19.1 Festival list per convention.
 - FR-19.2 Record: names, date rule (Tithi and Nakshatra condition), regional variation, approved associated prayers, sourced observance notes.
@@ -658,15 +664,15 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-20.6 Query logs contain no personal identifiers.
 - FR-20.7 "No results" suggests categories and offers a request form (M27).
 
-**Acceptance.** AC-20.1 Top 5 results for 30 known queries include the expected prayer. AC-20.2 p95 under 500 ms at Phase 1 library size.
+**Acceptance.** AC-20.1 Top 5 results for 30 known queries include the expected prayer. AC-20.2 p95 under 500 ms at complete launch library size.
 
-## M21. Subscriptions and Payments (Phase 1C)
+## M21. Subscriptions and Payments (complete launch)
 
 **Start gates.** (a) Platform billing rules re-checked, (b) gateway chosen, (c) 50 rights-cleared prayers published, (d) legal review of terms done.
 
-**Platform billing position.** On the web, a gateway with UPI, cards and net banking applies. Inside native apps, digital subscriptions generally must use the platform's billing: Google Play requires Play Billing by default but permits an alternative billing programme for India, and Play supports UPI Autopay **\[VERIFIED\]**; Apple's India treatment of UPI and recurring payments **\[VERIFY\]**. The Supreme Court is hearing a challenge to Play billing terms (November 2026), so re-check at the gate. The web-first beta avoids the issue.
+**Platform billing position.** On the web, a gateway with UPI, cards and net banking applies. Inside native apps, digital subscriptions generally must use the platform's billing: Google Play requires Play Billing by default but permits an alternative billing programme for India, and Play supports UPI Autopay **\[VERIFIED\]**; Apple's India treatment of UPI and recurring payments **\[VERIFY\]**. The Supreme Court is hearing a challenge to Play billing terms (November 2026), so re-check at the gate. Platform billing validation is a required launch gate for both mobile apps.
 
-**Methods.** UPI (QR, UPI ID, intent), UPI AutoPay or e-mandate, cards with tokenisation, net banking, optional wallets; international cards in Phase 2.
+**Methods.** UPI (QR, UPI ID, intent), UPI AutoPay or e-mandate, cards with tokenisation, net banking, optional wallets; international cards at the complete launch.
 
 **Gateway selection \[D-11\].** Criteria: UPI and AutoPay support, pricing, settlement time, dispute handling, webhook reliability, PCI-DSS scope, documentation, Indian-entity support, fit with RBI payment aggregator and recurring-payment rules **\[VERIFY\]**. Legal review required.
 
@@ -682,8 +688,8 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-21.8 Refunds handled in admin with reason and approval.
 - FR-21.9 Plain failure message suggesting alternatives.
 - FR-21.10 No card numbers stored; gateway tokens only.
-- FR-21.11 INR for Indian users; other currencies in Phase 2.
-- FR-21.12 Coupons (Phase 2).
+- FR-21.11 INR for Indian users; other currencies at the complete launch.
+- FR-21.12 Coupons (complete launch).
 
 **Rules.** BR-21.1 Entitlements are granted only on webhook-confirmed success. BR-21.2 Refund and cancellation terms are visible before purchase. BR-21.3 No payment prompt inside parihara content. BR-21.4 Donations are a separate flow with separate receipts. BR-21.5 Payment records retained as tax law requires (confirm period with an accountant).
 
@@ -693,7 +699,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-21.1 Sandbox UPI payment grants entitlement within 10 seconds. AC-21.2 A duplicate webhook creates no second entitlement. AC-21.3 Cancel stops renewal and keeps access to period end. AC-21.4 No full card number appears in logs or database (security scan).
 
-## M22. Entitlements (Phase 1C)
+## M22. Entitlements (complete launch)
 
 | Feature | Free | Premium |
 | --- | --- | --- |
@@ -728,7 +734,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 | Recommendation rules | Create, approve, preview, version history |
 | Planetary, Dasha, Panchang, chart settings | Ayanamsha, house system, orbs, node type, durations, conventions, verification runs |
 | User management | Search, privacy-limited profile view, tickets, lock or unlock |
-| Subscription management | Plans, orders, refunds, coupons (Phase 1C) |
+| Subscription management | Plans, orders, refunds, coupons (complete launch) |
 | Notifications | Templates, opt-in campaigns, delivery logs |
 | Audit logs, feature flags, reports | M24; rollout by tradition, region, group; coverage, turnaround, reconciliation |
 | Roles and permissions | Researcher, Reviewer, Editor, Support, Finance, Admin |
@@ -768,7 +774,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-25.5 Grievance officer contact on the Privacy page.
 - FR-25.6 Retention schedule (Appendix E) runs as automated jobs.
 - FR-25.7 Breach response procedure documented and tested, meeting the 72-hour deadline.
-- FR-25.8 **Age.** Default: users under 18 can register only with verifiable parental consent (D-14). Until the consent flow is built, Phase 1A restricts sign-up to 18 and over with an age declaration.
+- FR-25.8 **Age.** Default: users under 18 can register only with verifiable parental consent (D-14). Until the consent flow is built, complete launch restricts sign-up to 18 and over with an age declaration.
 - FR-25.9 Analytics anonymised or pseudonymised with opt-out.
 - FR-25.10 Cookie banner with categories.
 
@@ -793,7 +799,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-26.1 No critical or high open pentest findings at launch. AC-26.2 Restore completes within the RTO.
 
-## M27. Support and Help Desk (Phase 1B)
+## M27. Support and Help Desk (complete launch)
 
 - FR-27.1 In-app help and FAQ, multi-language.
 - FR-27.2 Contact form: category (account, payment, content, technical, content suggestion), description, optional attachments.
@@ -806,7 +812,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 ## M28. Settings and Preferences
 
-- FR-28.1 Interface language. FR-28.2 Prayer language and transliteration scheme. FR-28.3 Calendar convention and month system. FR-28.4 Ayanamsha and house system (advanced). FR-28.5 Planetary display: sidereal or tropical, outer planets on or off. FR-28.6 Prayer preferences: deity, length, categories, weekday rules, Nakshatra-based collections. FR-28.7 Notification preferences. FR-28.8 Accessibility: font size, high contrast, reduced motion. FR-28.9 Privacy settings. FR-28.10 Account settings. FR-28.11 Subscription settings (Phase 1C).
+- FR-28.1 Interface language. FR-28.2 Prayer language and transliteration scheme. FR-28.3 Calendar convention and month system. FR-28.4 Ayanamsha and house system (advanced). FR-28.5 Planetary display: sidereal or tropical, outer planets on or off. FR-28.6 Prayer preferences: deity, length, categories, weekday rules, Nakshatra-based collections. FR-28.7 Notification preferences. FR-28.8 Accessibility: font size, high contrast, reduced motion. FR-28.9 Privacy settings. FR-28.10 Account settings. FR-28.11 Subscription settings (complete launch).
 
 **Rule.** BR-28.1 Advanced astrology settings warn that changing them changes results.
 
@@ -816,14 +822,14 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-29.2 Content analytics: most-read prayers, searches with no results, coverage by deity and language.
 - FR-29.3 Calculation monitoring: error rate, latency, failed runs, nightly drift against the reference test set.
 - FR-29.4 Application monitoring: uptime, latency, errors, alerts.
-- FR-29.5 Payment monitoring (Phase 1C): success rate by method, webhook lag, reconciliation mismatches.
+- FR-29.5 Payment monitoring (complete launch): success rate by method, webhook lag, reconciliation mismatches.
 - FR-29.6 Dashboards for product, engineering, content and finance.
 
 **Acceptance.** AC-29.1 Alert within 5 minutes of the error rate crossing its threshold. AC-29.2 A nightly reference failure is reported to the tradition advisor and engineering.
 
 ## M30. Testing and Validation
 
-**Test types.** Unit tests for formulas (Raasi, Nakshatra, Pada, Dasha, Panchang boundaries); reference tests (Appendix D); regression tests on ephemeris or convention change; content tests (source, reviewer, rights, text hash equals approved hash); copy-review scans for predictive and fear-based phrases; integration tests (email, SMS, push, and payments in sandbox from 1C); end-to-end flows (sign-up, reset, profile, dashboard, read, bookmark, reminder, and checkout and cancellation from 1C); usability tests including Tamil speakers; accessibility (WCAG 2.1 AA); performance; security; localisation.
+**Test types.** Unit tests for formulas (Raasi, Nakshatra, Pada, Dasha, Panchang boundaries); reference tests (Appendix D); regression tests on ephemeris or convention change; content tests (source, reviewer, rights, text hash equals approved hash); copy-review scans for predictive and fear-based phrases; integration tests (email, SMS, push, and payments in sandbox before launch); end-to-end flows (sign-up, reset, profile, dashboard, read, bookmark, reminder, and checkout and cancellation before launch); usability tests including Tamil speakers; accessibility (WCAG 2.1 AA); performance; security; localisation.
 
 **Validation protocol.** (1) Calculation validation against a trusted Panchangam and ephemeris. (2) Human validation of Dasha and chart outputs by a qualified astrologer, documented. (3) Content validation by qualified reviewers. (4) Release sign-off by the tradition advisor for calculation and content changes.
 
@@ -839,7 +845,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-31.6 Content and rules deploy as versioned data.
 - FR-31.7 Daily full and hourly incremental backups; restore tested quarterly.
 - FR-31.8 Monitoring and on-call rota.
-- FR-31.9 Store releases with staged rollout (Phase 2).
+- FR-31.9 Coordinate complete Android/iOS store releases with the website launch after store approval and readiness checks.
 - FR-31.10 Disaster recovery targets, for example RTO 4 hours and RPO 1 hour (to confirm).
 
 ## M32. Accessibility, Responsiveness and Localisation
@@ -859,14 +865,14 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 | Data residency | Primary data in India if policy or counsel requires (D-15). |
 | Localisation | Launch languages per M12. |
 | Browsers | Latest two versions of Chrome, Edge, Safari, Firefox. |
-| Mobile | Android 9 and above; iOS 15 and above, when native apps ship. |
+| Mobile | Android 9 and above; iOS 15 and above, at the coordinated launch; engineering must validate compatibility with the selected SDK before pinning minimum OS versions. |
 | Offline | Cached prayer text for paid users where rights allow (D-20). |
 
 ## M34. Notifications and Email/SMS Templates
 
 **Minimum set.** Welcome; email verification; password reset; password changed; account locked; new-device login; payment successful with invoice; payment failed; renewal reminder; subscription cancelled; refund processed; account deletion requested and completed; support ticket created and updated; festival reminder (opt-in); daily prayer reminder.
 
-- FR-34.1 English and Tamil at launch.
+- FR-34.1 Reviewed templates in English, Tamil, Hindi, Telugu, Kannada and Malayalam at launch.
 - FR-34.2 No predictive or fear-based wording.
 - FR-34.3 Security templates never show the reset token in a message preview.
 - FR-34.4 Each template has a version and an owner.
@@ -1008,7 +1014,7 @@ Each page gives the classical definition, the source, and a note that the app do
 
 **Calendar.** Festival (id, name\_i18n, convention\_id, date\_rule\_json, observance\_notes\_i18n, source\_id); FestivalOccurrence (id, festival\_id, year, date, verified\_at).
 
-**Commerce (Phase 1C).** Plan; Subscription; Order (with idempotency\_key); Payment; Refund; Invoice; Coupon.
+**Commerce (complete launch).** Plan; Subscription; Order (with idempotency\_key); Payment; Refund; Invoice; Coupon.
 
 **Other.** Bookmark; ReadingProgress; Reminder; Ticket; AuditLog (id, actor\_id, action, object\_type, object\_id, before\_json, after\_json, ip\_hash, created\_at, prev\_hash, hash); FeatureFlag.
 
@@ -1095,13 +1101,13 @@ At least 20 reference profiles from trusted Kundli software and printed Panchang
 
 **Profile and places.** GET and PUT /profile; GET /places/search?q=; GET /places/{id}.
 
-**Calculations.** GET /calc/planets, /calc/planets/birth, /calc/raasi-nakshatra, /calc/dasha/vimshottari, /calc/panchang, /calc/charts/d1 (Phase 2); GET /calc/dasha/vimshottari/{mahadasha}/antardasha (paid from 1C).
+**Calculations.** GET /calc/planets, /calc/planets/birth, /calc/raasi-nakshatra, /calc/dasha/vimshottari, /calc/panchang, /calc/charts/d1 (complete launch); GET /calc/dasha/vimshottari/{mahadasha}/antardasha (paid at launch).
 
 **Content.** GET /prayers, /prayers/{id}, /prayers/{id}/versions/{v}, /search, /recommendations/today.
 
 **User actions.** POST and DELETE /bookmarks; PUT /progress/{prayer\_id}; POST, PUT, DELETE /reminders; POST /feedback/content-suggestion; POST /support/tickets.
 
-**Commerce (1C).** GET /plans; POST /orders; POST /payments/upi/intent; POST /webhooks/payments (signature verified); POST /subscriptions/{id}/cancel; GET /invoices/{id}.
+**Commerce (launch).** GET /plans; POST /orders; POST /payments/upi/intent; POST /webhooks/payments (signature verified); POST /subscriptions/{id}/cancel; GET /invoices/{id}.
 
 **Admin (role-restricted).** /admin/prayers, /sources, /reviews, /rules, /settings/planetary, /settings/dasha, /users, /subscriptions, /audit, /reports.
 
@@ -1163,7 +1169,7 @@ API: application programming interface. CI/CD: continuous integration and delive
 - [ ] Copy review checklist adopted (Appendix I).
 - [ ] Technology stack confirmed (Section 3.3).
 - [ ] Team roles assigned: product, backend, frontend, data and astronomy, content, QA, design, security.
-- [ ] Phase 1C gates scheduled: platform billing re-check, gateway, 50 prayers, legal review of terms.
+- [ ] complete launch gates scheduled: platform billing re-check, gateway, 50 prayers, legal review of terms.
 
 ---
 

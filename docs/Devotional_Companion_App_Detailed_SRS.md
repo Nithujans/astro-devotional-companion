@@ -1,10 +1,10 @@
 # Astro Project — Devotional Companion App
 # Software Requirements Specification (SRS)
 
-**SRS version:** 1.0 — detailed draft for stakeholder review  
-**Prepared:** 29 November 2026  
-**Source baseline:** *Devotional Companion App: Final Project Plan*, version 1.2, dated 29 November 2026  
-**Platforms:** responsive web/PWA first; native mobile in Phase 2  
+**SRS version:** 1.1 — consolidated delivery baseline; open decisions retained  
+**Prepared:** 29 November 2026; revised 2 December 2026  
+**Source baseline:** *Devotional Companion App: Final Project Plan*, version 1.3, revised 2 December 2026  
+**Platforms:** web/PWA, Android and iPhone/iOS in one complete public launch.
 **Status:** Requirements specification, not an approved implementation or a certification of legal compliance.
 
 ## Contents
@@ -38,7 +38,7 @@ The current uploaded plan is authoritative. Earlier project conversations, comme
 
 | Marker | Meaning | Implementation treatment |
 | --- | --- | --- |
-| FR-xx.n | Functional requirement inherited from source module Mxx | Required in its assigned phase, subject to explicit decisions |
+| FR-xx.n | Functional requirement inherited from source module Mxx | Required before the complete launch, subject to explicit decisions |
 | BR-xx.n | Inherited business rule | Enforced by the backend as well as relevant UI |
 | AC-xx.n | Inherited acceptance criterion | Preserve traceability in QA evidence |
 | R1–R8 | Non-negotiable product rules | Apply to all releases and every user-facing channel |
@@ -94,7 +94,7 @@ Daily practitioners; learners of Sanskrit and Tamil devotional texts; families w
 
 #### 1.4 Scope Boundaries
 
-**In scope:** prayer library, personalised recommendations, Raasi and Nakshatra, planetary positions, Vimshottari Dasha viewer, Panchang basics, admin content pipeline, accounts, and (Phase 1C) payments.
+**In scope:** prayer library, personalised recommendations, Raasi and Nakshatra, planetary positions, Vimshottari Dasha viewer, Panchang basics, admin content pipeline, accounts, and (complete launch) payments.
 
 **Out of scope at launch:** predictions and daily horoscopes, marriage matching, Prashna, Muhurta selection, Jaimini analysis, AI chat about astrology, live video, forums, a ritual-item marketplace.
 
@@ -135,17 +135,17 @@ Vimshottari Dasha is a predictive technique in traditional use. This app present
 
 #### 3.1 Layers
 
-1. **Client apps:** responsive web first (installable PWA); native mobile later (D-19).
-2. **Backend:** auth, business logic, rules engine, notifications; payments from Phase 1C.
+1. **Client apps:** responsive web/installable PWA and React Native + Expo Android/iOS apps for one complete launch (D-19).
+2. **Backend:** auth, business logic, rules engine, notifications; payments from complete launch.
 3. **Astronomical calculation engine:** Sun, Moon, planets, ayanamsha, Ascendant, retrograde, combustion, backed by a validated ephemeris. Swiss Ephemeris is dual-licensed (AGPL, or Professional licence at CHF 700 for 6 years **\[VERIFIED\]**). A closed-source network service needs the Professional licence. The alternative is JPL data through an MIT-licensed library with the project's own ayanamsha, node and combustion code; it must pass the same reference tests.
 4. **Vedic configuration engine:** conventions as versioned data.
 5. **Calendar and Panchang engine.**
 6. **Content service:** prayers, sources, translations, audio, versions.
 7. **Recommendation engine.**
-8. **Chart rendering:** North and South Indian in Phase 2; others later.
+8. **Chart rendering:** North, South, East, West and Sri Lankan layouts, with required research and validation before launch.
 9. **Admin and back office.**
 10. **Data stores:** relational DB, object storage, cache, search index.
-11. **Integrations:** email, SMS, push, analytics, monitoring; payments from Phase 1C.
+11. **Integrations:** email, SMS, push, analytics, monitoring; payments from complete launch.
 
 #### 3.2 Principles
 
@@ -161,7 +161,7 @@ Vimshottari Dasha is a predictive technique in traditional use. This app present
 | --- | --- | --- |
 | Backend | Python (FastAPI), modular monolith | Fits astronomy libraries and about 10,000 daily users. Microservices are unnecessary. |
 | Web | React / Next.js, installable PWA | SEO for library pages. |
-| Mobile | Web-first for beta; React Native or Flutter in Phase 2 (D-19) | Native doubles QA and brings store review and billing rules. Judgement, to revisit with retention data. |
+| Mobile | React Native + Expo + TypeScript for Android and iOS (D-19) | Required for the single complete launch; platform-specific QA, signing and store readiness required. |
 | Database | PostgreSQL | Relational content and audit. |
 | Cache / queue | Redis; job queue | Notifications, bulk calculation. |
 | Object storage | S3-compatible | Audio, scans, images. |
@@ -177,7 +177,7 @@ All permissions shall be enforced server-side. Roles may be combined only where 
 | --- | --- | --- |
 | Visitor | Browse public published material and legal/help pages where enabled | No private profile, paid or restricted data |
 | Registered adult user | Manage own profile, preferences, readings, reminders and account | No other user's data or administrative mutation |
-| Premium user, Phase 1C | Registered-user actions plus currently entitled features | Subscription does not grant reviewer or initiation authority |
+| Premium user, launch | Registered-user actions plus currently entitled features | Subscription does not grant reviewer or initiation authority |
 | Researcher | Create source records, metadata and draft text; submit evidence | Cannot approve own submission or publish own creation |
 | Qualified text reviewer | Review assigned texts within recorded qualifications | Cannot review own submission; mandatory second factor |
 | Second reviewer | Independently review applicable Vedic/tradition-specific texts | Must differ from researcher and first reviewer |
@@ -194,116 +194,79 @@ All permissions shall be enforced server-side. Roles may be combined only where 
 
 ## 4. Release scope and dependencies
 
-| Release | Deliverable | Exclusions / gates |
+One public release shall include all M01–M35 and all specified capabilities. Web/PWA, Android and iOS shall be ready together. React Native + Expo + TypeScript is the mobile stack; React/Next.js and FastAPI remain the web and backend stacks. Internal milestones do not authorize partial public releases.
+
+| Workstream | Required launch coverage | Dependency / accountable role |
 | --- | --- | --- |
-| Sprint 0 | Decisions, reviewer roster, source acquisition, core integer arithmetic, reproducible test harness, infrastructure | Select lawful ephemeris route; confirm reference inputs; do not present provisional data as validated |
-| 1A — free beta | Account, profile, Raasi/Nakshatra, approved prayers, recommendations, English/Tamil, bookmarks, reminders, search, content administration, privacy/security/audit/accessibility | No payments, complete Panchang view, public Dasha viewer, festivals, charts or parihara; daily features requiring later engines remain gated |
-| 1B | Planetary viewer, Mahadasha list, one-region Drik Panchang, expanded home, support, analytics | Festival dashboard card remains Phase 2 despite source shorthand “full dashboard” |
-| 1C | Checkout, subscriptions, backend entitlements and proposed Antardasha release | Billing/gateway/legal review and at least 50 rights-cleared published prayers; resolve commercial policy first |
-| 2 | D1 charts, family profiles, festivals, gated parihara, native mobile, exports and approved offline capabilities | Research and decision gates apply; Antardasha may move here only by explicit scope decision |
-| 3 | Audio, additional languages, regional variants and other approved extensions | Extended Dasha systems, chart layouts and vargas require their own detailed specifications |
+| Foundation | Repository, CI, infrastructure, validated arithmetic and reference fixtures | Engineering; tradition advisor for conventions |
+| Devotional experience | Accounts, profiles, recommendations, verified library, bookmarks, reminders and search | Product/content leads; approved rights and reviews |
+| Calculation and calendar | Planetary positions, Mahadasha/Antardasha, charts, festivals, Panchang and specified regional extensions | Engineering/tradition advisor; independent reference validation |
+| Advanced capabilities | Family profiles, approved Parihara, exports, audio and rights-permitted offline reading | Product/content/security leads; consent and rights decisions |
+| Languages | English, Tamil, Hindi, Telugu, Kannada and Malayalam interface/reviewed language aids; source scripts preserved | Language reviewers; canonical text never generated or auto-translated |
+| Commerce | Payments, subscriptions, entitlements, refunds, invoices and specified currency/coupon features | Product/finance/legal; store billing, gateway and policy review |
+| Operations | All admin, privacy, security, accessibility, support and operational requirements | Engineering/QA/security/legal; evidence and sign-offs |
 
-The module index and full build sequence from the plan follow. Their priority labels apply within the listed phase, not as instructions to build everything in Phase 1A.
+Research-marked extensions remain required scope whose exact specification and acceptance criteria must be resolved before implementation and launch. No unspecified algorithm, language content, legal approval or reference evidence is inferred. Sprint 0 remains an internal foundation milestone. Deployment and store publication require the applicable release authorization.
+## 5. Module Index
 
-### 5. Module Index
-
-| ID | Module | Priority | Phase |
+| ID | Module | Priority | Delivery |
 | --- | --- | --- | --- |
-| M01 | Authentication and Account | Must | 1A |
-| M02 | User Profile and Birth Details | Must | 1A |
-| M03 | Astronomy and Calculation Engine | Must | 1A |
-| M04 | Planetary Positions Viewer | Must | 1B |
-| M05 | Vimshottari Dasha (Mahadasha list; Antardasha in 1C) | Must | 1B |
-| M06 | Raasi and Nakshatra Calculator | Must | 1A |
-| M07 | Birth Chart and Divisional Charts | Should | 2 |
-| M08 | Prayer Recommendation Engine | Must | 1A |
-| M09 | Prayer Library and Canonical Text | Must | 1A |
-| M10 | Source and Provenance Management | Must | 1A |
-| M11 | Review and Approval Workflow | Must | 1A |
-| M12 | Language, Transliteration, Translation | Must | 1A (English, Tamil) |
-| M13 | Audio Recitation | Could | 3 |
-| M14 | Home Dashboard | Must | 1A (minimal), 1B (full) |
-| M15 | Reminders and Notifications | Must | 1A |
-| M16 | Bookmarks and Reading Progress | Must | 1A |
-| M17 | Parihara Module | Should | 2 |
-| M18 | Panchang and Muhurta Display | Must | 1B (one convention) |
-| M19 | Festival and Vrata Calendar | Should | 2 |
-| M20 | Search | Must | 1A |
-| M21 | Subscriptions and Payments | Must | 1C |
-| M22 | Entitlements | Must | 1C |
-| M23 | Admin Dashboard | Must | 1A (content), later parts follow modules |
-| M24 | Audit Logs | Must | 1A |
-| M25 | Privacy, Consent, Data Rights | Must | 1A |
-| M26 | Security | Must | 1A |
-| M27 | Support and Help Desk | Should | 1B |
-| M28 | Settings and Preferences | Must | 1A (minimal) |
-| M29 | Analytics and Monitoring | Should | 1B (error monitoring in 1A) |
-| M30 | Testing and Validation | Must | 1A onward |
-| M31 | Infrastructure, DevOps, Release | Must | 1A |
-| M32 | Accessibility and Localisation | Must | 1A |
-| M33 | Non-Functional Requirements | Must | All |
-| M34 | Notification Templates | Must | 1A |
-| M35 | Legal and Compliance Pages | Must | 1A |
-
-### 6. Build Plan
-
-#### Sprint 0 (about 2 weeks, before feature work)
-
-1. Confirm D-01, the ephemeris licence route, D-10 and D-19.
-2. Reconstruct and confirm reference profile TC-REF-01; settle D-02 by computing Rahu under both node types for that date.
-3. Collect the other 19 reference pofiles (D.6).
-4. Set up repo, CI, PostgreSQL and the golden-test harness.
-5. Write the pure-function core: integer-arithmetic sign, Nakshatra and Pada (M06) and Vimshottari (M05), with the D.4 boundary tests. TC-DASHA-01 passing is the first green test.
-6. Appoint the tradition advisor and text reviewers; start M10 source records.
-
-#### Phase 1A: core loop (free beta)
-
-M01, M02, M03, M06, M08, M09, M10, M11, M12 (English and Tamil), M14 (minimal), M15, M16, M20, M23 (content part), M24, M25, M26, M28 (minimal), M30, M31, M32, M34, M35.
-
-**Target:** a user can sign up, enter birth details, see Raasi and Nakshatra with the calculation basis, receive a daily approved prayer in English or Tamil, read it, bookmark it and set a reminder.
-
-#### Phase 1B: calculation and calendar views
-
-M04, M05 (Mahadasha list with start and end dates), M14 (full), M18 (one Drik convention, one region), M27, M29.
-
-#### Phase 1C: monetisation
-
-M21 and M22, started only after (a) app-store and platform billing rules are re-checked, (b) a gateway is chosen, (c) at least 50 rights-cleared prayers are published, and (d) legal review of subscription terms is complete.
-
-#### Phase 2
-
-M07 (D1 chart, North and South Indian), M17 (approved items only), M19, native mobile apps, Antardasha detail if not in 1C, further vargas after research.
-
-#### Phase 3
-
-M13 (audio), more languages (Hindi, Telugu, Kannada, Malayalam), extended Dasha systems, East, West and Sri Lankan layouts, regional Panchang variants.
-
-#### Critical path
-
-The technical path is licence and conventions, then M03, M06, M02, M05, M04. The real critical path is **content**: 50 double-verified, rights-cleared prayers and qualified reviewers take months, so start sourcing in Sprint 0, in parallel with code.
+| M01 | Authentication and Account | Must | Complete launch |
+| M02 | User Profile and Birth Details | Must | Complete launch |
+| M03 | Astronomy and Calculation Engine | Must | Complete launch |
+| M04 | Planetary Positions Viewer | Must | Complete launch |
+| M05 | Vimshottari Dasha (Mahadasha list; Antardasha at launch) | Must | Complete launch |
+| M06 | Raasi and Nakshatra Calculator | Must | Complete launch |
+| M07 | Birth Chart and Divisional Charts | Must | Complete launch |
+| M08 | Prayer Recommendation Engine | Must | Complete launch |
+| M09 | Prayer Library and Canonical Text | Must | Complete launch |
+| M10 | Source and Provenance Management | Must | Complete launch |
+| M11 | Review and Approval Workflow | Must | Complete launch |
+| M12 | Language, Transliteration, Translation | Must | Complete launch |
+| M13 | Audio Recitation | Must | Complete launch |
+| M14 | Home Dashboard | Must | Complete launch |
+| M15 | Reminders and Notifications | Must | Complete launch |
+| M16 | Bookmarks and Reading Progress | Must | Complete launch |
+| M17 | Parihara Module | Must | Complete launch |
+| M18 | Panchang and Muhurta Display | Must | Complete launch |
+| M19 | Festival and Vrata Calendar | Must | Complete launch |
+| M20 | Search | Must | Complete launch |
+| M21 | Subscriptions and Payments | Must | Complete launch |
+| M22 | Entitlements | Must | Complete launch |
+| M23 | Admin Dashboard | Must | Complete launch |
+| M24 | Audit Logs | Must | Complete launch |
+| M25 | Privacy, Consent, Data Rights | Must | Complete launch |
+| M26 | Security | Must | Complete launch |
+| M27 | Support and Help Desk | Must | Complete launch |
+| M28 | Settings and Preferences | Must | Complete launch |
+| M29 | Analytics and Monitoring | Must | Complete launch |
+| M30 | Testing and Validation | Must | Complete launch |
+| M31 | Infrastructure, DevOps, Release | Must | Complete launch |
+| M32 | Accessibility and Localisation | Must | Complete launch |
+| M33 | Non-Functional Requirements | Must | Complete launch |
+| M34 | Notification Templates | Must | Complete launch |
+| M35 | Legal and Compliance Pages | Must | Complete launch |
 
 
 ## 5. End-to-end use cases
 
 | ID | Actor and trigger | Preconditions | Success path | Alternate / failure path | Trace |
 | --- | --- | --- | --- | --- | --- |
-| UC-01 | Adult creates account | Approved terms/privacy available | Select language, declare age, enter contact/credential, consent, verify contact as required, enter account | Invalid input, duplicate contact and throttling use safe messages; under-18 flow unavailable in 1A | M01, M25, M34 |
+| UC-01 | Adult creates account | Approved terms/privacy available | Select language, declare age, enter contact/credential, consent, verify contact as required, enter account | Invalid input, duplicate contact and throttling use safe messages; under-18 flow unavailable in launch | M01, M25, M34 |
 | UC-02 | User resets password | Account recovery channel available | Request reset, receive valid link, set password, invalidate sessions, notify | Generic request response; expired/used token cannot reset; retries limited | M01, M26 |
 | UC-03 | User enters birth details | Signed in; date/place validation available | Save input and time certainty, resolve historical offset, calculate, show basis | Ambiguous local time prompts offset choice; unknown time produces candidates; engine failure never becomes fabricated data | M02, M03, M06 |
 | UC-04 | User opens today's prayer | Published general collection exists | Determine local date and preferences, evaluate approved rules, return primary plus optional prayers and explanation | Incomplete profile or no eligible rule uses approved fallback; no approved fallback gives honest empty state | M08, M09, M14 |
 | UC-05 | User reads and saves | Prayer is visible and permitted | Display canonical version, optional approved language aids, source; save bookmark/progress | Withdrawn content shows availability notice; absent translation does not invoke machine translation | M09, M12, M16 |
 | UC-06 | User schedules reminder | First reading completed; channel permission/consent | Choose time/days, persist reminder, schedule, deliver title-only content | Permission denied leaves in-app status; opt-out invalidates queued work; delivery failure recorded | M15, M34 |
 | UC-07 | Researcher submits prayer | Source and rights record exist | Independent text verification, submit, qualified review, second review where required, language review, editor publish | Mismatch, missing source, insufficient rights or self-approval blocks transition | M09–M11, M24 |
-| UC-08 | User views planetary/Dasha data | Feature phase enabled; usable input | Select date or birth context, calculate, display neutral data and convention | Unknown birth time hides unsupported Lagna/house data and exposes uncertainty; out-of-range input rejected | M03–M06 |
+| UC-08 | User views planetary/Dasha data | Feature prerequisites satisfied; usable input | Select date or birth context, calculate, display neutral data and convention | Unknown birth time hides unsupported Lagna/house data and exposes uncertainty; out-of-range input rejected | M03–M06 |
 | UC-09 | User opens Panchang | Supported region/convention/place configured | Compute local-day segments, display transitions and method/source | No sunrise yields unavailable dependent windows; unsupported tradition cannot silently use another | M18 |
-| UC-10 | User subscribes | 1C gates satisfied; verified contact | Create order, gateway checkout, verify signed webhook, activate entitlement, invoice | Redirect alone never grants access; duplicate/out-of-order event handled; pending reconciled | M21, M22 |
+| UC-10 | User subscribes | launch gates satisfied; verified contact | Create order, gateway checkout, verify signed webhook, activate entitlement, invoice | Redirect alone never grants access; duplicate/out-of-order event handled; pending reconciled | M21, M22 |
 | UC-11 | User cancels / requests refund | Own active subscription or eligible payment | Cancel renewal, retain access to policy-defined end; approved refund changes ledger and access | Provider failure stays pending with reconciliation; replay cannot duplicate refund | M21–M24 |
 | UC-12 | User deletes account | Recent identity confirmation | Confirm request, cancel renewal where applicable, wait configured grace, erase/minimize data and record completion | Cancellation failure or lawful retention handled explicitly; restored backup reapplies deletion ledger | M01, M21, M25 |
 | UC-13 | User reports content error | Public content or support form available | Create ticket identifying prayer/version; route to reviewer; correction creates new version | User suggestion never directly changes published text | M11, M27 |
 
 ## 6. Detailed functional requirements — source baseline
-
-The following 35 modules preserve source requirement IDs and substantive text for complete traceability. Sections 7–15 add implementation detail and identify issues that remain unresolved. Source claims about laws, policies and prices remain subject to Section 1.3. Module-level acceptance is necessary but not sufficient for release; cross-cutting gates also apply.
 
 ### M01. Authentication and Account
 
@@ -355,7 +318,7 @@ The following 35 modules preserve source requirement IDs and substantive text fo
 
 ### M02. User Profile and Birth Details
 
-**Purpose.** Collect the birth information that drives Raasi, Nakshatra, planetary positions and recommendations. Family profiles arrive in Phase 2.
+**Purpose.** Collect the birth information that drives Raasi, Nakshatra, planetary positions and recommendations. Family profiles arrive at the complete launch.
 
 - FR-02.1 Required: date of birth. Optional but recommended: birth time.
 - FR-02.2 Birth time status: `KNOWN`, `APPROXIMATE` (for example "morning", stored as a start and end window), `UNKNOWN`.
@@ -429,7 +392,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-04.7 Footnote legend always visible.
 - FR-04.8 Timestamp: "Calculated for \[date\], \[time\] IST, Lahiri ayanamsha."
 - FR-04.9 Retrograde and combust rows use shading plus a symbol and a text label.
-- FR-04.10 Export as PDF or image (Phase 2).
+- FR-04.10 Export as PDF or image (complete launch).
 
 **Business rules**
 
@@ -462,7 +425,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-05.6 Abbreviations with tooltips: Ke Ketu, Ve Venus, Su Sun, Mo Moon, Ma Mars, Ra Rahu, Ju Jupiter, Sa Saturn, Me Mercury.
 - FR-05.7 Show the basis: Moon's Nakshatra, pada, ayanamsha, birth-time status, year-length rule.
 - FR-05.8 Dates computed to the day.
-- FR-05.9 Free users see the Mahadasha list. Antardasha and the full timeline are paid (M22) once Phase 1C starts; the paywall text is neutral.
+- FR-05.9 Free users see the Mahadasha list. Antardasha and the full timeline are paid (M22) at launch; the paywall text is neutral.
 
 **Business rules.** BR-05.1 Labels say "Jupiter Mahadasha (calculated period)", never "Jupiter period will bring". BR-05.2 Year length: calendar-year arithmetic by default (D-07); alternatives are configuration variants documented with their date differences. BR-05.3 State that the calculation uses the sidereal Moon and the chosen ayanamsha. BR-05.4 Results are stored per profile with an inputs hash.
 
@@ -479,7 +442,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-06.1 Janma Raasi index = (longitude in integer units divided by one sign) + 1 (1 Mesha to 12 Meena).
 - FR-06.2 Janma Nakshatra index = (longitude divided by one Nakshatra) + 1 (1 Ashwini to 27 Revati).
 - FR-06.3 Pada = ((longitude mod one Nakshatra) divided by one Pada) + 1. Integer division throughout.
-- FR-06.4 Names at launch in **Sanskrit, Tamil and English** (Appendix A, with review status). Other languages in Phase 3.
+- FR-06.4 Names at launch in **Sanskrit, Tamil and English** (Appendix A, with review status). Include reviewed Hindi, Telugu, Kannada and Malayalam names before launch.
 - FR-06.5 Detail view shows Nakshatra lord, deity, symbol and Gana where approved.
 - FR-06.6 Daily view: Moon Nakshatra at sunrise and at the current instant; if it changes during the day, show both with times.
 - FR-06.7 Boundary indicator within 1 degree of a Nakshatra or Pada boundary.
@@ -493,9 +456,9 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-06.1 The worked example reproduces. AC-06.2 100 test longitudes including boundaries match the reference table. AC-06.3 Names show in the selected language and script.
 
-### M07. Birth Chart and Divisional Charts (Phase 2)
+### M07. Birth Chart and Divisional Charts (complete launch)
 
-**Purpose.** D1 Rashi chart now; divisional charts later; regional layouts.
+**Purpose.** D1 Rashi chart, researched divisional charts and specified regional layouts, validated before launch.
 
 - FR-07.1 Compute Lagna and house cusps from M03 per D-05.
 - FR-07.2 Place each planet in its sign and house.
@@ -505,7 +468,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-07.6 No overlap for empty or crowded houses; on mobile offer a list view.
 - FR-07.7 Chart data is renderer-independent; renderers are separate modules.
 - FR-07.8 Each chart shows convention set, Lagna and birth-time status.
-- FR-07.9 Image export (Phase 2).
+- FR-07.9 Image export (complete launch).
 - FR-07.10 Unknown birth time: sign-based chart only, labelled "Birth time unknown".
 
 **Business rules.** BR-07.1 Rendering conventions come from the research document. BR-07.2 Interpretive text is out of scope. BR-07.3 **D9 (Navamsa)** is a continuous cycle of 9 divisions of 3 degrees 20 minutes per sign: D9 sign index = floor(sidereal longitude / 3 degrees 20 minutes) mod 12, counting from Aries. Other vargas (D3, D7, D10, D30 and so on) each have their own rules and are implemented only after research.
@@ -576,7 +539,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-09.2 Detail page: Devanagari text, transliteration, approved translation, source citation, tradition, deity, ritual context, length, reviewer attribution.
 - FR-09.3 "Original text is unchanged" notice on translations.
 - FR-09.4 Filters: deity, type, category, language, length, tradition.
-- FR-09.5 Bookmark and share link (title only in preview); print view in Phase 2.
+- FR-09.5 Bookmark and share link (title only in preview); print view at the complete launch.
 - FR-09.6 Font-size control; verse line breaks preserved.
 - FR-09.7 Correct Devanagari shaping and fonts; verses numbered where the source numbers them.
 - FR-09.8 Stable URLs.
@@ -625,7 +588,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 ### M12. Language, Transliteration and Translation
 
-**Launch languages.** Interface and translations: English and Tamil. Canonical text: Sanskrit in Devanagari. Transliteration: IAST (default Latin) and Tamil script where approved (D-09). Hindi, Telugu, Kannada, Malayalam in Phase 3.
+**Launch languages.** Interface and reviewed translations: English, Tamil, Hindi, Telugu, Kannada and Malayalam. Canonical text: Sanskrit in Devanagari. Transliteration: IAST (default Latin) and Tamil script where approved (D-09). Each supported language requires reviewed resources before launch.
 
 - FR-12.1 User chooses interface language, prayer language, transliteration scheme and whether to show the translation.
 - FR-12.2 Original Sanskrit stays visible with a translation unless the user picks "translation only" (default: keep original).
@@ -641,7 +604,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-12.1 Switching language does not change Sanskrit text. AC-12.2 Devanagari, IAST and Tamil-script test queries return the expected prayer. AC-12.3 Fonts render without boxes or broken conjuncts on test devices.
 
-### M13. Audio Recitation (Phase 3)
+### M13. Audio Recitation (complete launch)
 
 - FR-13.1 Audio links to a specific prayer content version; if the text changes, the audio is flagged.
 - FR-13.2 Controls: play, pause, speed (0.75x, 1x, 1.25x), repeat, background play on mobile.
@@ -656,12 +619,12 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 **Cards, in order.** (1) Greeting and date, Gregorian and Panchang, for example "Saturday, \[date\], \[Tamil month\], \[Paksha\]", with the Panchang part from M18 and verified against the reference Panchangam (28 Nov 2026 falls in Karthigai, not Margazhi). (2) Today's recommended prayer (M08). (3) Panchang summary (M18). (4) Your Raasi and Nakshatra (M06). (5) Planetary movement summary (M04). (6) Continue reading (M16). (7) Festival or vrata notice (M19). (8) Reminder status (M15).
 
 - FR-14.1 Loads within 2 seconds on 4G using cached daily data.
-- FR-14.2 Card reordering (Phase 2).
+- FR-14.2 Card reordering (complete launch).
 - FR-14.3 Empty states: incomplete profile prompts birth details; no recommendation shows the general collection.
 - FR-14.4 Recalculated at local midnight or the configured daily start.
 - FR-14.5 Shows the calculation timestamp for planetary data.
 
-**Phase 1A** ships cards 1, 2, 4, 6 and 8; cards 3, 5 and 7 arrive with their modules. **Acceptance.** AC-14.1 All cards render for a complete and an empty profile. AC-14.2 No predictive text.
+All eight dashboard cards ship at the complete launch. **Acceptance.** AC-14.1 All cards render for a complete and an empty profile. AC-14.2 No predictive text.
 
 ### M15. Reminders and Notifications
 
@@ -685,11 +648,11 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-16.3 "Continue reading" card.
 - FR-16.4 Optional practice-day count, can be turned off, no penalty for missed days.
 - FR-16.5 Sync across devices for logged-in users.
-- FR-16.6 Export as a list (Phase 2).
+- FR-16.6 Export as a list (complete launch).
 
 **Rules.** BR-16.1 A bookmark opens the latest approved version; the reader sees a notice if the text changed. **Acceptance.** AC-16.1 Sync within 10 seconds across two devices. AC-16.2 A deleted prayer shows an archived notice, not a crash.
 
-### M17. Parihara (Remedial Worship) Module (Phase 2)
+### M17. Parihara (Remedial Worship) Module (complete launch)
 
 **Critical rule.** An authentic prayer is not automatically a parihara. A parihara must be recommended by an identified authority, not inferred from Raasi or Nakshatra. Users are never told a planet is harmful to them or that a remedy guarantees an outcome.
 
@@ -711,7 +674,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Muhurta windows (display only).** Rahu Kalam, Yamagandam, Gulika Kalam, Abhijit, Dur Muhurta, Brahma Muhurta; Choghadiya, planetary hours and Amrit Kalam only if the convention uses them.
 
-- FR-18.1 **Phase 1B:** one convention, Drik (Thirukanitha) Tamil Panchangam, one region (D-10). Further conventions (Telugu, Kannada, Malayalam, North Indian, Bengali, Sinhala) follow research. Each convention sets month system, day boundary rule, Muhurta list and naming.
+- FR-18.1 Drik (Thirukanitha) Tamil Panchangam is the baseline (D-10). Telugu, Kannada, Malayalam, North Indian, Bengali and Sinhala conventions require research, specification and validation before the complete launch. Each convention sets month system, day boundary rule, Muhurta list and naming.
 - FR-18.2 Each element shows start and end times, with a label when it spans midnight.
 - FR-18.3 Muhurta windows are computed from sunrise and sunset or clock-time rules per convention; the method label is shown.
 - FR-18.4 Show the rule source and the reference Panchangam used for validation.
@@ -724,7 +687,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-18.1 For reference dates all five elements match the chosen reference Panchangam within 1 minute. AC-18.2 Rahu Kalam for a test place matches within 1 minute. AC-18.3 Each element carries a convention label.
 
-### M19. Festival and Vrata Calendar (Phase 2)
+### M19. Festival and Vrata Calendar (complete launch)
 
 - FR-19.1 Festival list per convention.
 - FR-19.2 Record: names, date rule (Tithi and Nakshatra condition), regional variation, approved associated prayers, sourced observance notes.
@@ -745,15 +708,15 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-20.6 Query logs contain no personal identifiers.
 - FR-20.7 "No results" suggests categories and offers a request form (M27).
 
-**Acceptance.** AC-20.1 Top 5 results for 30 known queries include the expected prayer. AC-20.2 p95 under 500 ms at Phase 1 library size.
+**Acceptance.** AC-20.1 Top 5 results for 30 known queries include the expected prayer. AC-20.2 p95 under 500 ms at complete launch library size.
 
-### M21. Subscriptions and Payments (Phase 1C)
+### M21. Subscriptions and Payments (complete launch)
 
 **Start gates.** (a) Platform billing rules re-checked, (b) gateway chosen, (c) 50 rights-cleared prayers published, (d) legal review of terms done.
 
-**Platform billing position.** On the web, a gateway with UPI, cards and net banking applies. Inside native apps, digital subscriptions generally must use the platform's billing: Google Play requires Play Billing by default but permits an alternative billing programme for India, and Play supports UPI Autopay **\[VERIFIED\]**; Apple's India treatment of UPI and recurring payments **\[VERIFY\]**. The Supreme Court is hearing a challenge to Play billing terms (November 2026), so re-check at the gate. The web-first beta avoids the issue.
+**Platform billing position.** On the web, a gateway with UPI, cards and net banking applies. Inside native apps, digital subscriptions generally must use the platform's billing: Google Play requires Play Billing by default but permits an alternative billing programme for India, and Play supports UPI Autopay **\[VERIFIED\]**; Apple's India treatment of UPI and recurring payments **\[VERIFY\]**. The Supreme Court is hearing a challenge to Play billing terms (November 2026), so re-check at the gate. Platform billing validation is a required launch gate for both mobile apps.
 
-**Methods.** UPI (QR, UPI ID, intent), UPI AutoPay or e-mandate, cards with tokenisation, net banking, optional wallets; international cards in Phase 2.
+**Methods.** UPI (QR, UPI ID, intent), UPI AutoPay or e-mandate, cards with tokenisation, net banking, optional wallets; international cards at the complete launch.
 
 **Gateway selection \[D-11\].** Criteria: UPI and AutoPay support, pricing, settlement time, dispute handling, webhook reliability, PCI-DSS scope, documentation, Indian-entity support, fit with RBI payment aggregator and recurring-payment rules **\[VERIFY\]**. Legal review required.
 
@@ -769,8 +732,8 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-21.8 Refunds handled in admin with reason and approval.
 - FR-21.9 Plain failure message suggesting alternatives.
 - FR-21.10 No card numbers stored; gateway tokens only.
-- FR-21.11 INR for Indian users; other currencies in Phase 2.
-- FR-21.12 Coupons (Phase 2).
+- FR-21.11 INR for Indian users; other currencies at the complete launch.
+- FR-21.12 Coupons (complete launch).
 
 **Rules.** BR-21.1 Entitlements are granted only on webhook-confirmed success. BR-21.2 Refund and cancellation terms are visible before purchase. BR-21.3 No payment prompt inside parihara content. BR-21.4 Donations are a separate flow with separate receipts. BR-21.5 Payment records retained as tax law requires (confirm period with an accountant).
 
@@ -780,7 +743,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-21.1 Sandbox UPI payment grants entitlement within 10 seconds. AC-21.2 A duplicate webhook creates no second entitlement. AC-21.3 Cancel stops renewal and keeps access to period end. AC-21.4 No full card number appears in logs or database (security scan).
 
-### M22. Entitlements (Phase 1C)
+### M22. Entitlements (complete launch)
 
 | Feature | Free | Premium |
 | --- | --- | --- |
@@ -815,7 +778,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 | Recommendation rules | Create, approve, preview, version history |
 | Planetary, Dasha, Panchang, chart settings | Ayanamsha, house system, orbs, node type, durations, conventions, verification runs |
 | User management | Search, privacy-limited profile view, tickets, lock or unlock |
-| Subscription management | Plans, orders, refunds, coupons (Phase 1C) |
+| Subscription management | Plans, orders, refunds, coupons (complete launch) |
 | Notifications | Templates, opt-in campaigns, delivery logs |
 | Audit logs, feature flags, reports | M24; rollout by tradition, region, group; coverage, turnaround, reconciliation |
 | Roles and permissions | Researcher, Reviewer, Editor, Support, Finance, Admin |
@@ -855,7 +818,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-25.5 Grievance officer contact on the Privacy page.
 - FR-25.6 Retention schedule (Appendix E) runs as automated jobs.
 - FR-25.7 Breach response procedure documented and tested, meeting the 72-hour deadline.
-- FR-25.8 **Age.** Default: users under 18 can register only with verifiable parental consent (D-14). Until the consent flow is built, Phase 1A restricts sign-up to 18 and over with an age declaration.
+- FR-25.8 **Age.** Default: users under 18 can register only with verifiable parental consent (D-14). Until the consent flow is built, complete launch restricts sign-up to 18 and over with an age declaration.
 - FR-25.9 Analytics anonymised or pseudonymised with opt-out.
 - FR-25.10 Cookie banner with categories.
 
@@ -880,7 +843,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 **Acceptance.** AC-26.1 No critical or high open pentest findings at launch. AC-26.2 Restore completes within the RTO.
 
-### M27. Support and Help Desk (Phase 1B)
+### M27. Support and Help Desk (complete launch)
 
 - FR-27.1 In-app help and FAQ, multi-language.
 - FR-27.2 Contact form: category (account, payment, content, technical, content suggestion), description, optional attachments.
@@ -893,7 +856,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 
 ### M28. Settings and Preferences
 
-- FR-28.1 Interface language. FR-28.2 Prayer language and transliteration scheme. FR-28.3 Calendar convention and month system. FR-28.4 Ayanamsha and house system (advanced). FR-28.5 Planetary display: sidereal or tropical, outer planets on or off. FR-28.6 Prayer preferences: deity, length, categories, weekday rules, Nakshatra-based collections. FR-28.7 Notification preferences. FR-28.8 Accessibility: font size, high contrast, reduced motion. FR-28.9 Privacy settings. FR-28.10 Account settings. FR-28.11 Subscription settings (Phase 1C).
+- FR-28.1 Interface language. FR-28.2 Prayer language and transliteration scheme. FR-28.3 Calendar convention and month system. FR-28.4 Ayanamsha and house system (advanced). FR-28.5 Planetary display: sidereal or tropical, outer planets on or off. FR-28.6 Prayer preferences: deity, length, categories, weekday rules, Nakshatra-based collections. FR-28.7 Notification preferences. FR-28.8 Accessibility: font size, high contrast, reduced motion. FR-28.9 Privacy settings. FR-28.10 Account settings. FR-28.11 Subscription settings (complete launch).
 
 **Rule.** BR-28.1 Advanced astrology settings warn that changing them changes results.
 
@@ -903,14 +866,14 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-29.2 Content analytics: most-read prayers, searches with no results, coverage by deity and language.
 - FR-29.3 Calculation monitoring: error rate, latency, failed runs, nightly drift against the reference test set.
 - FR-29.4 Application monitoring: uptime, latency, errors, alerts.
-- FR-29.5 Payment monitoring (Phase 1C): success rate by method, webhook lag, reconciliation mismatches.
+- FR-29.5 Payment monitoring (complete launch): success rate by method, webhook lag, reconciliation mismatches.
 - FR-29.6 Dashboards for product, engineering, content and finance.
 
 **Acceptance.** AC-29.1 Alert within 5 minutes of the error rate crossing its threshold. AC-29.2 A nightly reference failure is reported to the tradition advisor and engineering.
 
 ### M30. Testing and Validation
 
-**Test types.** Unit tests for formulas (Raasi, Nakshatra, Pada, Dasha, Panchang boundaries); reference tests (Appendix D); regression tests on ephemeris or convention change; content tests (source, reviewer, rights, text hash equals approved hash); copy-review scans for predictive and fear-based phrases; integration tests (email, SMS, push, and payments in sandbox from 1C); end-to-end flows (sign-up, reset, profile, dashboard, read, bookmark, reminder, and checkout and cancellation from 1C); usability tests including Tamil speakers; accessibility (WCAG 2.1 AA); performance; security; localisation.
+**Test types.** Unit tests for formulas (Raasi, Nakshatra, Pada, Dasha, Panchang boundaries); reference tests (Appendix D); regression tests on ephemeris or convention change; content tests (source, reviewer, rights, text hash equals approved hash); copy-review scans for predictive and fear-based phrases; integration tests (email, SMS, push, and payments in sandbox before launch); end-to-end flows (sign-up, reset, profile, dashboard, read, bookmark, reminder, and checkout and cancellation before launch); usability tests including Tamil speakers; accessibility (WCAG 2.1 AA); performance; security; localisation.
 
 **Validation protocol.** (1) Calculation validation against a trusted Panchangam and ephemeris. (2) Human validation of Dasha and chart outputs by a qualified astrologer, documented. (3) Content validation by qualified reviewers. (4) Release sign-off by the tradition advisor for calculation and content changes.
 
@@ -926,7 +889,7 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 - FR-31.6 Content and rules deploy as versioned data.
 - FR-31.7 Daily full and hourly incremental backups; restore tested quarterly.
 - FR-31.8 Monitoring and on-call rota.
-- FR-31.9 Store releases with staged rollout (Phase 2).
+- FR-31.9 Coordinate complete Android/iOS store releases with the website launch after store approval and readiness checks.
 - FR-31.10 Disaster recovery targets, for example RTO 4 hours and RPO 1 hour (to confirm).
 
 ### M32. Accessibility, Responsiveness and Localisation
@@ -946,14 +909,14 @@ BR-02.2 When the entered time is within 2 hours of a Nakshatra or Pada change of
 | Data residency | Primary data in India if policy or counsel requires (D-15). |
 | Localisation | Launch languages per M12. |
 | Browsers | Latest two versions of Chrome, Edge, Safari, Firefox. |
-| Mobile | Android 9 and above; iOS 15 and above, when native apps ship. |
+| Mobile | Android 9 and above; iOS 15 and above, at the coordinated launch; engineering must validate compatibility with the selected SDK before pinning minimum OS versions. |
 | Offline | Cached prayer text for paid users where rights allow (D-20). |
 
 ### M34. Notifications and Email/SMS Templates
 
 **Minimum set.** Welcome; email verification; password reset; password changed; account locked; new-device login; payment successful with invoice; payment failed; renewal reminder; subscription cancelled; refund processed; account deletion requested and completed; support ticket created and updated; festival reminder (opt-in); daily prayer reminder.
 
-- FR-34.1 English and Tamil at launch.
+- FR-34.1 Reviewed templates in English, Tamil, Hindi, Telugu, Kannada and Malayalam at launch.
 - FR-34.2 No predictive or fear-based wording.
 - FR-34.3 Security templates never show the reset token in a message preview.
 - FR-34.4 Each template has a version and an owner.
@@ -985,7 +948,7 @@ Each SUP entry is a proposed clarification of its corresponding module. It adds 
 | SUP-11 Review | All state transitions shall validate the actor's role, qualifications, version and required prior approvals in one transaction. | Stale approval of an older draft cannot publish the newest version. |
 | SUP-12 Languages | Normalize text before reviewer approval and hashing; no normalization or typography rewrite after approval may silently change the approved payload. | Language switch leaves the canonical text hash unchanged. |
 | SUP-13 Audio | Playback and downloads shall enforce rights and entitlements independently of visible controls. | A copied media URL cannot bypass expired rights; changed text flags linked audio for review. |
-| SUP-14 Home | Each card shall have loading, empty, error and phase-disabled behavior; later-phase data shall not be fabricated. | A failed planetary request does not prevent reading the daily prayer. |
+| SUP-14 Home | Each card shall have loading, empty, error and unavailable behavior; missing data shall not be fabricated. | A failed planetary request does not prevent reading the daily prayer. |
 | SUP-15 Reminders | Jobs shall carry reminder version, intended local occurrence and an idempotency key; consent and active status shall be rechecked at dispatch. | Duplicate job execution sends at most one provider request per occurrence; cancelled reminder is suppressed. |
 | SUP-16 Reading | Progress shall identify prayer version and verse/section; migration to a new version shall be explicit when anchors change. | Changed verse numbering never jumps silently to an unrelated verse. |
 | SUP-17 Parihara | All seven gate answers, advisor approval and neutral display copy shall be versioned together. | Missing one answer blocks publication through both UI and API. |
@@ -1050,7 +1013,7 @@ The source's 20 May 2113 reference end date exceeds the 1900–2100 calculation 
 
 ### 8.5 Panchang and planetary verification — CALC-05
 
-Use only the selected Drik Tamil convention and approved region in 1B. Define month system, day boundary, sunrise standard, coordinate precision, transition solver, time-scale conversion and rounding. Root-finding shall identify all relevant daily transitions to the accuracy needed for the one-minute acceptance threshold. Missing sunrise or moonrise is a valid result, not zero or midnight. A window requiring sunrise cannot be fabricated when sunrise is absent.
+Use Drik Tamil as the baseline convention; complete and independently validate the specified regional conventions before launch. Define month system, day boundary, sunrise standard, coordinate precision, transition solver, time-scale conversion and rounding. Root-finding shall identify all relevant daily transitions to the accuracy needed for the one-minute acceptance threshold. Missing sunrise or moonrise is a valid result, not zero or midnight. A window requiring sunrise cannot be fabricated when sunrise is absent.
 
 Use the shortest angular Sun–planet separation for combustion. The source does not settle orb equality, stationary-speed threshold or dignity precedence when labels overlap; these belong in versioned convention rules. Nodes remain opposite and non-combust; true-node direction comes from the selected engine's speed. Eclipse flags require independently supported event data; generic proximity is insufficient.
 
@@ -1099,7 +1062,7 @@ Appendix C supplies the baseline entities. The following constraints make those 
 | Place/time-zone service | Search query, coordinates, IANA zone | Show ambiguity; support validated manual coordinates; no silent birthplace substitution |
 | Ephemeris integration | Time/coordinates/configuration → astronomical values | Fail explicitly; record versions; no approximate fallback disguised as validated output |
 | Email/SMS/push | Contact/device destination and approved template variables | Retry with deduplication, delivery status and consent recheck |
-| Payment gateway, 1C | Order amount/currency, tokenized checkout, signed events | Pending state until authoritative confirmation; reconciliation after timeout |
+| Payment gateway, launch | Order amount/currency, tokenized checkout, signed events | Pending state until authoritative confirmation; reconciliation after timeout |
 | Object storage | Approved public assets and private evidence | Separate authorization rules; signed limited-lived access where applicable |
 | Monitoring/analytics | Redacted operational events | Bounded queues; telemetry failure does not expose data or change a calculation |
 
@@ -1114,20 +1077,20 @@ Specific gateway, place provider, email/SMS provider and monitoring products are
 - **INT-05:** Mutating retriable financial endpoints shall accept idempotency keys and reject reuse with a different payload. Admin edits shall carry expected version. No state-changing operation shall be implemented as a GET.
 - **INT-06:** Never place passwords, reset tokens, full birth inputs or gateway secrets in URLs, telemetry or error details. Client-side storage and cookie/token strategy shall undergo security review.
 
-| API family | Minimum request / response contract | Phase |
+| API family | Minimum request / response contract | Delivery |
 | --- | --- | --- |
-| Authentication | Login identifier, credential/OTP, locale; session or generic recovery acknowledgement | 1A |
-| Profile | Birth date, certainty, optional time/window, place/offset, convention; saved revision and calculation status | 1A |
-| Raasi/Nakshatra | Authorized profile or validated calculation context; candidate sets, certainty, basis and warnings | 1A |
-| Prayers/search | Query/filters/page; visible records with stable ID, version, language availability and source attribution | 1A |
-| Recommendations | User context/local date; maximum one primary and three optional, rule/version/reason/source | 1A |
-| Bookmarks/progress | Prayer/version/anchor and client revision; accepted server revision and sync state | 1A |
-| Reminders | Schedule, zone, consented channel, active flag; ID/version/next occurrence | 1A |
-| Planetary/Dasha/Panchang | Date/place/profile and approved convention; structured result envelope | 1B |
-| Orders/payments | Plan ID and idempotency key; server-priced order, currency, checkout reference and state | 1C |
-| Webhooks | Provider event ID, signature and payload; durable acknowledgement after safe processing/queueing | 1C |
-| Admin review/publish | Target version, action, checklist/reason and expected revision; transition/audit reference | 1A onward |
-| Data rights | Authenticated export/deletion request; job/reference/status and authorized delivery | 1A |
+| Authentication | Login identifier, credential/OTP, locale; session or generic recovery acknowledgement | launch |
+| Profile | Birth date, certainty, optional time/window, place/offset, convention; saved revision and calculation status | launch |
+| Raasi/Nakshatra | Authorized profile or validated calculation context; candidate sets, certainty, basis and warnings | launch |
+| Prayers/search | Query/filters/page; visible records with stable ID, version, language availability and source attribution | launch |
+| Recommendations | User context/local date; maximum one primary and three optional, rule/version/reason/source | launch |
+| Bookmarks/progress | Prayer/version/anchor and client revision; accepted server revision and sync state | launch |
+| Reminders | Schedule, zone, consented channel, active flag; ID/version/next occurrence | launch |
+| Planetary/Dasha/Panchang | Date/place/profile and approved convention; structured result envelope | launch |
+| Orders/payments | Plan ID and idempotency key; server-priced order, currency, checkout reference and state | launch |
+| Webhooks | Provider event ID, signature and payload; durable acknowledgement after safe processing/queueing | launch |
+| Admin review/publish | Target version, action, checklist/reason and expected revision; transition/audit reference | launch onward |
+| Data rights | Authenticated export/deletion request; job/reference/status and authorized delivery | launch |
 
 A final design shall add missing lifecycle endpoints, such as export status, reminder listing, notification opt-out and review transitions, without changing scope or skipping authorization.
 
@@ -1175,7 +1138,7 @@ The calculation is deterministic for a fixed snapshot, not merely a profile and 
 
 **OPS-02 — Privacy/legal obligations:** Maintain an approved register containing jurisdiction, obligation, effective date, trigger, deadline, authority/source and accountable owner. Configure notices, consent, data-rights deadlines, incident escalation and retention from that register. The plan's legal dates and 72-hour statement are not sufficient implementation evidence. Before launch, counsel shall identify which obligations apply at launch and which later changes require scheduled implementation.
 
-**OPS-03 — Minors:** Phase 1A shall enforce the plan's 18+ age declaration while verifiable parental consent is unavailable. Family profiles in Phase 2 introduce data subjects who may differ from the account holder; their consent/minor handling requires a dedicated approved flow before collection. Do not treat the subscriber's consent as automatically sufficient for every family member.
+**OPS-03 — Minors:** launch shall enforce the plan's 18+ age declaration while verifiable parental consent is unavailable. Family profiles in launch introduce data subjects who may differ from the account holder; their consent/minor handling requires a dedicated approved flow before collection. Do not treat the subscriber's consent as automatically sufficient for every family member.
 
 **OPS-04 — Retention:** Appendix E remains draft. Configure a separate retention period and legal-hold rule per category; do not hard-code illustrative values as law. Logs and backups are included in deletion planning. Report completion only to the extent verified; distinguish primary-store erasure from scheduled backup rotation and lawful retention.
 
@@ -1202,7 +1165,7 @@ The targets below are inherited unless explicitly labeled proposed. Load model, 
 | NFR-11 | Payment entitlement within 10 s in sandbox; general change propagation ≤60 s | Measure from verified webhook receipt; include cache invalidation and duplicate events |
 | NFR-12 | Alert within 5 minutes of threshold crossing | Threshold, observation window and routing require approved configuration |
 | NFR-13 | WCAG 2.1 AA target; 360 px responsive; non-color status indicators | Automated checks plus keyboard, screen reader, text enlargement and Tamil/Devanagari manual review |
-| NFR-14 | Latest two Chrome/Edge/Safari/Firefox versions | Pin actual tested versions per release; native Android 9+/iOS 15+ baseline reassessed at Phase 2 |
+| NFR-14 | Latest two Chrome/Edge/Safari/Firefox versions | Pin actual tested versions per release; native Android 9+/iOS 15+ baseline reassessed at launch |
 | NFR-15 | Reproducible versioned outputs and immutable approved content | Replay fixtures and hash checks; review retention of engine/reference assets |
 | NFR-16 | Restore quarterly; proposed RTO 4 h / RPO 1 h | Record achieved restore time/data-loss window; targets remain provisional until approved |
 
@@ -1210,22 +1173,22 @@ The targets below are inherited unless explicitly labeled proposed. Load model, 
 
 ### 14.1 Source decisions
 
-D-01 Lahiri, D-03 outer-planet hiding, D-04 combustion table, D-06 day-range uncertainty, D-07 calendar-year arithmetic, D-10 Drik and D-19 web/PWA are source defaults subject to change control. D-08 is closed. D-21 appears both as a decision needing confirmation and a resolved default; retain neutral wording and obtain advisor/product sign-off rather than treating the discrepancy as permission for predictions.
+D-01 Lahiri, D-03 outer-planet hiding, D-04 combustion table, D-06 day-range uncertainty, D-07 calendar-year arithmetic, D-10 Drik and D-19 complete web/PWA + Android/iOS launch are source defaults subject to change control. D-08 is closed. D-21 appears both as a decision needing confirmation and a resolved default; retain neutral wording and obtain advisor/product sign-off rather than treating the discrepancy as permission for predictions.
 
 | Source ID | Required decision / confirmation | Owner / gate |
 | --- | --- | --- |
 | D-02 | Mean/true node; source default mean if test inconclusive | Tradition advisor / M03 |
 | D-05 | Whole-sign versus optional Sripati/Bhava Chalit | Tradition advisor / M07 |
 | D-09 | Tamil transliteration scheme | Language reviewers / M12 |
-| D-11 | Gateway | Product and finance / 1C |
-| D-12 | Plans, prices, final limits, lifetime option | Product/business / 1C |
-| D-13 | Refunds, renewal grace and separate deletion grace | Business/legal / deletion before 1A; commerce before 1C |
+| D-11 | Gateway | Product and finance / launch |
+| D-12 | Plans, prices, final limits, lifetime option | Product/business / launch |
+| D-13 | Refunds, renewal grace and separate deletion grace | Business/legal / deletion before launch; commerce before launch |
 | D-14 | Age and parental consent policy | Legal / M01 |
 | D-15 | Residency and processor locations | Legal/engineering / infrastructure |
 | D-16 | Restricted/initiatory content policy | Tradition advisor / M09 publication |
-| D-17 | Parihara scope | Product/advisor / Phase 2 |
+| D-17 | Parihara scope | Product/advisor / launch |
 | D-18 | Support impersonation | Security / relevant M23 functionality |
-| D-20 | Offline access and rights/revocation policy | Product/rights / Phase 2 |
+| D-20 | Offline access and rights/revocation policy | Product/rights / launch |
 | D-22 | Sunrise standard | Tradition advisor / M18 |
 
 ### 14.2 SRS gaps requiring explicit resolution
@@ -1234,24 +1197,24 @@ D-01 Lahiri, D-03 outer-planet hiding, D-04 combustion table, D-06 day-range unc
 | --- | --- | --- | --- |
 | GAP-01 | Integer mas rounding versus “sign from unrounded value” | Make normalized stored mas authoritative; document quantization and half-mas boundary behavior | Engine contract |
 | GAP-02 | 1900–2100 range versus reference Dasha end in 2113 | Apply range to astronomical inputs; permit derived timeline dates beyond it, with explicit supported output range | M05 acceptance |
-| GAP-03 | 3-day expiry grace versus period-end downgrade; deletion grace also shares D-13 | Separate cancellation, failed-renewal grace, refund revocation and deletion policies; approve access-state truth table | 1A deletion / 1C commerce |
+| GAP-03 | 3-day expiry grace versus period-end downgrade; deletion grace also shares D-13 | Separate cancellation, failed-renewal grace, refund revocation and deletion policies; approve access-state truth table | launch deletion / launch commerce |
 | GAP-04 | Partial Mahadasha and fractional calendar arithmetic incomplete | Approve fractional-year/month rule, leap-day treatment, parent start derivation, rounding residual allocation and endpoint convention | Dasha golden tests |
 | GAP-05 | Sanskrit-only required fields conflict with Tamil-origin Prabandham/bhajan possibilities | Either restrict initial canonical corpus to Sanskrit or approve language-neutral canonical text fields; never manufacture Sanskrit originals | Content schema |
 | GAP-06 | Public “APPROVED” content versus separate PUBLISHED state; translation approvals versus missing-translation fallback | Require published approved version; only actually displayed language aids must be approved; permit absent translation with notice | Publication workflow |
-| GAP-07 | Festival rules described as launch priority but M19 is Phase 2 | Gate festival conditions/card/reminders until verified occurrences exist; 1A uses available general/deity/weekday rules | 1A scope |
-| GAP-08 | “Full dashboard” in 1B includes Phase 2 festival card; some M06 daily-at-sunrise data needs M18 | Define card-level phase flags; defer sunrise-specific daily view until approved calculation dependency exists | 1A/1B UI |
+| GAP-07 | Release sequencing conflict resolved by the complete-launch decision; festival evidence remains required | Verified festival occurrences, rules and reminders must be ready before launch | Content lead / tradition advisor |
+| GAP-08 | Dashboard sequencing conflict resolved; calculation dependencies remain | All cards require tested loading/empty/error states and validated sunrise/calendar inputs before launch | Engineering / QA |
 | GAP-09 | Guaranteed reminder arrival ignores external delivery limits and DST choices | Measure server dispatch separately; approve quiet-hour postponement, skipped/repeated local-time and device-zone policy | M15 |
-| GAP-10 | Antardasha assigned 1C but optionally Phase 2 | Commit to 1C or record deferral; never sell an unavailable promised feature | 1C plans |
-| GAP-11 | “1 free / 5 premium family profiles” versus family feature Phase 2 | Treat 1A primary profile separately; gate extra profiles; decide downgrade handling without data loss | 1C/2 |
+| GAP-10 | Antardasha delivery timing resolved: required at launch | Finish arithmetic, entitlements, neutral wording and acceptance evidence | Engineering / product |
+| GAP-11 | Family profiles required at launch; limits and downgrade handling remain open | Approve limits under D-12, consent and downgrade rules without data loss | Product / privacy lead |
 | GAP-12 | No-ads premium wording without advertising specification | Do not infer an ad platform; decide whether all releases are ad-free until separately scoped | Commercial copy |
 | GAP-13 | Source reference profile inferred, other 19 profiles absent | Acquire confirmed source inputs and independent fixtures; use supplied longitudes only for arithmetic consistency tests | Sprint 0 / validation |
 | GAP-14 | Stationary “one day” lacks threshold; combustion equality and dignity overlap undefined | Version precise thresholds/precedence and validate advisor-approved examples | M04 |
 | GAP-15 | “One region” unspecified; current Panchang location not distinguished from birthplace | Select launch region/reference; store chosen calendar location separately from birth and device locations | M18 |
 | GAP-16 | Notification fallback language, repetition window, recommendation tie-break and “no eligible general prayer” behavior missing | Approve deterministic ranking/history window and reviewed fallback/empty-state copy | M08/M15 |
-| GAP-17 | Rights expiry, cached offline copies and content-version withdrawal interaction incomplete | Enforce online withdrawal immediately; define lawful offline expiry/revalidation without claiming instant deletion of disconnected copies | Content / Phase 2 offline |
+| GAP-17 | Rights expiry, cached offline copies and content-version withdrawal interaction incomplete | Enforce online withdrawal immediately; define lawful offline expiry/revalidation without claiming instant deletion of disconnected copies | Content / launch offline |
 | GAP-18 | Legal dates, licence price/route, store billing, historical time-zone assertions need primary confirmation | Record verified applicable sources at launch/procurement gates; do not hard-code source narrative as current fact | Relevant release gate |
 | GAP-19 | Retention periods, peak load, DR targets and provider choices remain examples/unset | Approve operational configuration and measurable load model | Production readiness |
-| GAP-20 | Family consent, native billing, extended Dasha/vargas only high-level | Write separate detailed feature specifications before implementation; avoid extrapolating D9 to other vargas | Phase 2/3 |
+| GAP-20 | Family consent, native billing, extended Dasha/vargas only high-level | Write separate detailed feature specifications before implementation; avoid extrapolating D9 to other vargas | launch |
 
 None of these issues authorizes silently expanding or deleting the source scope. Track them as decisions with owner, due date, evidence and approved outcome.
 
@@ -1262,7 +1225,7 @@ None of these issues authorizes silently expanding or deleting the source scope.
 1. **Unit:** integer angular classifications, normalizing/truncating, Dasha fractions and date boundaries, permission predicates, state transitions and entitlement evaluation.
 2. **Reference:** confirmed planetary fixtures against the ephemeris, JPL comparison and two independent Kundli programs under aligned settings; 20 reference profiles; Panchang fixtures from the approved convention.
 3. **Integration:** database transactions, job retries, notifications, consent revocation, rights withdrawals, provider webhooks/reconciliation, object authorization and audit durability.
-4. **End-to-end:** UC-01–UC-13 in applicable phases, including error paths and attempts to bypass the UI through direct API calls.
+4. **End-to-end:** UC-01–UC-13 in all relevant user journeys, including error paths and attempts to bypass the UI through direct API calls.
 5. **Content:** source completeness, reviewer independence, rights checks, byte/hash equality, approved translation linkage and no-predictions copy review.
 6. **Quality:** Tamil/English usability, Devanagari shaping, IAST search, accessibility, supported browser/device matrix, security and measured load/restore tests.
 
@@ -1295,20 +1258,19 @@ Phrase scans are a supporting control, not proof of safe copy. Human reviewers s
 
 Each FR/BR shall map to one or more tests and an owner. This SRS preserves original identifiers rather than renumbering them. The source module index maps all 35 modules to priority/release; SUP-01–SUP-35 add one explicit module-level implementation and acceptance contract each. UC and AT tables provide cross-module traceability. They are not a claim that every detailed test has already been written or passed.
 
-The engineering tracker shall contain: requirement ID, baseline/source section, phase, decision dependency, implementation ticket, test IDs, test result, evidence link and approver. Keep test fixtures versioned independently from generated outputs. An implementation-generated expected value cannot count as independent reference evidence.
+The engineering tracker shall contain: requirement ID, baseline/source section, dependency milestone, decision dependency, implementation ticket, test IDs, test result, evidence link and approver. Keep test fixtures versioned independently from generated outputs. An implementation-generated expected value cannot count as independent reference evidence.
 
-### 15.4 Release exit criteria — QA-03
+### 15.4 Complete release exit criteria — QA-03
 
-**Phase 1A:** Core loop works in English and Tamil; all selected texts have verified sources/rights/review; public/private access tests pass; age gate and privacy pages approved; admin/reviewer 2FA enforced; unknown-time behavior correct; no high/critical security findings; deployed backup/restore and monitoring ready; required accessibility/performance checks pass; no prediction or generated canonical text. Source records for the first 50 prayers are a preparation target; 50 published rights-cleared prayers is specifically a Phase 1C gate unless product approves an additional beta minimum.
+All M01–M35 and their specified capabilities shall pass applicable acceptance criteria on the relevant web/mobile/admin surfaces before public release. No module may be omitted because of its former release grouping.
 
-**Phase 1B:** Planetary, Mahadasha and selected Drik Panchang meet confirmed reference criteria; Dasha arithmetic and supported date range resolved; support workflow works; dashboard card scope is accurate; pending research is not displayed as verified fact.
-
-**Phase 1C:** All four commerce start gates met; gateway sandbox and reconciliation scenarios pass; signed events and server entitlements verified; plan limits, grace, cancellation/refund and invoices approved; no claims about unavailable features; platform-specific billing reviewed for the actual distribution channel.
-
-**Phase 2/3:** Each new capability has approved source/research evidence, platform/security/privacy review, updated API/data contracts, migration tests, rights/entitlement enforcement and its own acceptance suite. Unspecified future features are not release-ready simply because they appear in the roadmap.
-
-Release sign-off shall include product, engineering, QA, security/privacy and the tradition advisor for calculation/content changes; legal/finance sign off applicable policies and commerce. Record exceptions with scope, rationale, owner and expiry. Exceptions must not bypass R1–R8, missing publication rights or required security gates.
-
+- All supported languages, full dashboard, calculations, charts, audio, festivals, family profiles and approved Parihara are tested with source/rights/reviewer evidence.
+- Every blocking decision and GAP entry has an approved resolution, accountable owner and evidence; release timing changes alone do not resolve calculation, consent, legal or commercial contracts.
+- At least 50 rights-cleared, reviewed prayers are published; canonical content and language aids meet publication rules.
+- Commerce gates, sandbox/reconciliation tests, native billing and server-side entitlements pass; prices, limits, grace and refunds are approved.
+- Web, Android and iOS builds pass acceptance, accessibility, security, performance, backup/restore and operational checks. No high/critical security findings remain.
+- Repository/domain/store ownership references, signed-build evidence and store approval are recorded without secrets. Release lead owns packaging/store readiness; project owner owns final release acceptance.
+- Website and approved store applications are coordinated for one public launch. Normal maintenance and security updates continue afterward.
 ## 16. Source appendices A–L
 
 The following appendices are reproduced from the supplied plan for reference and traceability. Draft tables, inferred dates, research items, historical VERIFIED labels and unresolved policies retain their original status. Section 14 identifies conflicts and required clarifications. Appendix H's reference to Section 4 means the source plan's decision register, summarized in this SRS Section 14; Appendix J's external research document is unavailable. The final checklist is a source planning checklist, not a report of completed work.
@@ -1441,7 +1403,7 @@ Each page gives the classical definition, the source, and a note that the app do
 
 **Calendar.** Festival (id, name\_i18n, convention\_id, date\_rule\_json, observance\_notes\_i18n, source\_id); FestivalOccurrence (id, festival\_id, year, date, verified\_at).
 
-**Commerce (Phase 1C).** Plan; Subscription; Order (with idempotency\_key); Payment; Refund; Invoice; Coupon.
+**Commerce (launch).** Plan; Subscription; Order (with idempotency\_key); Payment; Refund; Invoice; Coupon.
 
 **Other.** Bookmark; ReadingProgress; Reminder; Ticket; AuditLog (id, actor\_id, action, object\_type, object\_id, before\_json, after\_json, ip\_hash, created\_at, prev\_hash, hash); FeatureFlag.
 
@@ -1528,13 +1490,13 @@ At least 20 reference profiles from trusted Kundli software and printed Panchang
 
 **Profile and places.** GET and PUT /profile; GET /places/search?q=; GET /places/{id}.
 
-**Calculations.** GET /calc/planets, /calc/planets/birth, /calc/raasi-nakshatra, /calc/dasha/vimshottari, /calc/panchang, /calc/charts/d1 (Phase 2); GET /calc/dasha/vimshottari/{mahadasha}/antardasha (paid from 1C).
+**Calculations.** GET /calc/planets, /calc/planets/birth, /calc/raasi-nakshatra, /calc/dasha/vimshottari, /calc/panchang, /calc/charts/d1 (launch); GET /calc/dasha/vimshottari/{mahadasha}/antardasha (paid from launch).
 
 **Content.** GET /prayers, /prayers/{id}, /prayers/{id}/versions/{v}, /search, /recommendations/today.
 
 **User actions.** POST and DELETE /bookmarks; PUT /progress/{prayer\_id}; POST, PUT, DELETE /reminders; POST /feedback/content-suggestion; POST /support/tickets.
 
-**Commerce (1C).** GET /plans; POST /orders; POST /payments/upi/intent; POST /webhooks/payments (signature verified); POST /subscriptions/{id}/cancel; GET /invoices/{id}.
+**Commerce (launch).** GET /plans; POST /orders; POST /payments/upi/intent; POST /webhooks/payments (signature verified); POST /subscriptions/{id}/cancel; GET /invoices/{id}.
 
 **Admin (role-restricted).** /admin/prayers, /sources, /reviews, /rules, /settings/planetary, /settings/dasha, /users, /subscriptions, /audit, /reports.
 
@@ -1596,7 +1558,7 @@ API: application programming interface. CI/CD: continuous integration and delive
 - [ ] Copy review checklist adopted (Appendix I).
 - [ ] Technology stack confirmed (Section 3.3).
 - [ ] Team roles assigned: product, backend, frontend, data and astronomy, content, QA, design, security.
-- [ ] Phase 1C gates scheduled: platform billing re-check, gateway, 50 prayers, legal review of terms.
+- [ ] launch gates scheduled: platform billing re-check, gateway, 50 prayers, legal review of terms.
 
 ---
 
@@ -1605,4 +1567,4 @@ End of source appendices.
 
 ---
 
-**SRS provenance:** Derived from the uploaded plan v1.2. Source SHA-256: `569067114214a4b00c87a6a5de47e31c66d7ddf57e18739309cb201f3d1b043b`. Supplemental material in Sections 3, 5 and 7–15 is authored for this SRS and remains subject to the approval/status rules in Section 1.
+**SRS provenance:** The original SRS was derived from plan v1.2. This revision aligns inherited modules and architecture to plan v1.3 and the approved complete-launch decision. Supplemental requirements remain proposals where the plan is silent; no historical file hash is asserted for this revision.
