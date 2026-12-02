@@ -2,6 +2,8 @@
 
 **Delivery baseline v1.3 — 2 December 2026.** One complete public launch of all 35 modules (M01–M35), including all specified advanced features, on web/PWA, Android and iPhone/iOS. Mobile uses React Native + Expo + TypeScript; web uses React/Next.js; backend uses Python/FastAPI. Internal milestones organize development only. Research-marked details require approved specifications and validation before launch. A separate macOS desktop app is not included.
 
+Owner clarification, 2 December 2026. The complete public launch is scheduled for **14 January 2027**. Complete implementation and release acceptance before that date. Mobile calculations run on the ASTRO server. The ephemeris library and numerical data stay on ASTRO infrastructure; mobile users receive calculated results. Separate customers receive user access to the ASTRO service only.
+
 **Version 1.3 delivery revision, 2 December 2026. Consolidated release and platform specification.**
 
 Modular specification. Each module can be built, tested and handed over independently.

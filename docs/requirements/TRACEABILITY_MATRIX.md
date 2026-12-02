@@ -1,5 +1,7 @@
 # Sprint 0 requirements traceability
 
+Current baseline: plan v1.3 and [SRS v1.1](../Devotional_Companion_App_Detailed_SRS.md). Trace M01–M35 and their FR/BR/AC IDs through SRS QA-02. Existing Sprint 0 evidence is scoped to the listed checks. [Open decisions and GAP-01 through GAP-20](../sprints/sprint-00/BLOCKERS.md#prioritized-readiness-checklist) track dependencies for the single launch.
+
 | Task | Governing source | Evidence |
 |---|---|---|
 | S0-01 | §§3–6, M30/M31, Appendix L | Repository guides, diagrams, module map, risks and ADR-0001 |

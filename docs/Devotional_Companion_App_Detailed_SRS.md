@@ -7,6 +7,8 @@
 **Platforms:** web/PWA, Android and iPhone/iOS in one complete public launch.
 **Status:** Requirements specification, not an approved implementation or a certification of legal compliance.
 
+Owner clarification, 2 December 2026. The complete public launch is scheduled for **14 January 2027**. Complete implementation and release acceptance before that date. Mobile calculations run on the ASTRO server. The ephemeris library and numerical data stay on ASTRO infrastructure; mobile users receive calculated results. Separate customers receive user access to the ASTRO service only.
+
 ## Contents
 
 1. Document control and requirement interpretation

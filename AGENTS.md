@@ -9,7 +9,7 @@
 ASTRO is a **personalised devotional companion**, not a fortune-telling app. It serves human-verified traditional prayers/stotras/suktams/mantras and approved, sourced recommendations; astronomical and Vimshottari Dasha information is displayed only as neutral, reproducible calculated data.
 
 **Priority order:**
-1. `docs/project/Devotional_Companion_App_Final_Project_Plan.md` — *Devotional Companion App: Final Project Plan*, **v1.3, 2 December 2026**, authoritative baseline including R1–R8, M01–M35, FR/BR/AC IDs and appendices.
+1. `docs/project/Devotional_Companion_App_Final_Project_Plan.md` — *Devotional Companion App: Final Project Plan*, **v1.3, 2 December 2026**, authoritative baseline, elaborated by [SRS v1.1](docs/Devotional_Companion_App_Detailed_SRS.md) including R1–R8, M01–M35, FR/BR/AC IDs and appendices.
 2. Approved, dated entries in `docs/decisions/DECISION_REGISTER.md` and architecture decision records (ADRs), **only where they do not silently override the plan**.
 3. `docs/project/ASTRO_Corrected_Project_Understanding_Report.md` — corrected explanation/working interpretation; not a replacement for the plan.
 4. `docs/sprints/sprint-00/SPRINT_0_PROMPT.md` and sprint task files — execution instructions, constrained by items above.
@@ -35,7 +35,7 @@ If a named source file is absent, report that fact. Do not invent its content or
 
 - Python + FastAPI modular monolith, PostgreSQL, Redis, S3-compatible storage; React/Next.js installable PWA and React Native + Expo + TypeScript Android/iOS apps for the same launch.
 - Preserve separation among ephemeris adapter, pure calculation domain, prayer/content workflow, approved recommendation rules, API, persistence and UI.
-- Proposed implementation tools (not original plan decisions): TypeScript, SQLAlchemy/Alembic, Pydantic, Pytest, Ruff, mypy, Vitest, Playwright, Docker Compose, GitHub Actions. Check existing repo and compatibility before adopting; record ADRs for significant choices.
+- Other proposed implementation tools: SQLAlchemy/Alembic, Pydantic, Pytest, Ruff, mypy, Vitest, Playwright, Docker Compose, GitHub Actions. Check existing repo and compatibility before adopting; record ADRs for significant choices.
 - Prefer small, testable, reversible changes over broad scaffolding. Do not generate all 35 module implementations now. The directory blueprint is in `docs/architecture/DIRECTORY_STRUCTURE.md`.
 - Use versioned migrations and explicit configuration; no secret values in source control. Use `.env.example` with dummy placeholders only. Do not run destructive commands or rewrite existing work silently.
 - Cache Panchang **day results** as the plan allows; do **not** cache ephemeris positions in coarse time bins (M03 FR-03.14).
@@ -44,7 +44,7 @@ If a named source file is absent, report that fact. Do not invent its content or
 
 - Longitude domain: integer **milli-arc-seconds (mas)**, normalize to `[0, 1_296_000_000)`; full circle `1_296_000_000`, sign `108_000_000`, Nakshatra `48_000_000`, Pada `12_000_000` mas. Convert ephemeris values with **round-half-up**, then use integer division; display **truncate** arc-seconds, never round into the next sign (M03/M06).
 - Janma Raasi and Nakshatra use the **birth Moon**, distinct from the daily Moon. Exact start-boundary belongs to the segment beginning there. Include wraparound and ±1 mas cases, not just approximate decimal-degree boundaries.
-- D-01 Lahiri, D-03 outer-planet handling, D-04 orbs, D-06 unknown-time **day range**, D-07 display/calendar-year arithmetic, D-10 Drik one-region initial convention, D-19 web/PWA + Android/iOS together and D-21 neutral wording are **resolved defaults**, subject to stipulated confirmation/sign-off; do not reopen casually.
+- D-01 Lahiri, D-03 outer-planet handling, D-04 orbs, D-06 unknown-time **day range**, D-07 display/calendar-year arithmetic, D-10 Drik Tamil baseline with specified regional conventions validated before launch, D-19 web/PWA + Android/iOS together and D-21 neutral wording are **resolved defaults**, subject to stipulated confirmation/sign-off; do not reopen casually.
 - **D-02 mean/true node is OPEN** pending tests and tradition-advisor decision. Ephemeris licence/provider choice is OPEN. An unlicensed or unvalidated provider is not production-ready.
 - **TC-REF-01** lacks confirmed time/place/ayanamsha. Its inferred ~31 March 2003 date is **not a verified test input**. Do not mark astronomical accuracy green with it. Collect at least 20 trusted reference profiles as specified in Appendix D.6; do not invent them.
 - **TC-DASHA-01:** Moon 28°13′08″ Aquarius = 1,181,588 arcseconds = 1,181,588,000 mas; Purvabhadra Pada 3, initial Jupiter balance approximately 6y 1m 19–20d, subject to unresolved balance conversion/rounding (±1 day interim). **20 May 2009 is first Mahadasha END**, followed by 20 May 2028, 2045, 2052, 2072, 2078, 2088, 2095 and 2113. D-07's whole-calendar-year stepping for full periods does **not** settle initial-balance rounding. Do not infer the original birth instant as confirmed. Mark date-dependent exact-case tests blocked/pending where source inputs are insufficient; test the independently knowable integer and duration mathematics.

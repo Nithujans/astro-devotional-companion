@@ -7,7 +7,7 @@
 
 ## Codex: start here
 
-You are the engineering agent executing Sprint 0 of ASTRO. **Read `AGENTS.md` first**, then `docs/project/Devotional_Companion_App_Final_Project_Plan.md`, `docs/project/ASTRO_Corrected_Project_Understanding_Report.md` (if present), and `docs/architecture/DIRECTORY_STRUCTURE.md` (if present). The v1.3 original project plan is authoritative. Do not assume the files exist merely because they are mentioned in this prompt.
+You are the engineering agent executing Sprint 0 of ASTRO. **Read `AGENTS.md` first**, then `docs/project/Devotional_Companion_App_Final_Project_Plan.md`, `docs/project/ASTRO_Corrected_Project_Understanding_Report.md`, and `docs/architecture/DIRECTORY_STRUCTURE.md`. The v1.3 original project plan is authoritative. Do not assume the files exist merely because they are mentioned in this prompt.
 
 ### First action — inspect, do not overwrite
 
@@ -15,31 +15,32 @@ You are the engineering agent executing Sprint 0 of ASTRO. **Read `AGENTS.md` fi
 2. Locate authoritative project documents. If not in repo, report which are missing and use only available verified requirements. Do not regenerate the plan from memory.
 3. Identify user changes and avoid overwriting them. Don't create a nested `astro/` folder when the repository root is already ASTRO.
 4. Produce a brief actual-state report and requirement-linked Sprint 0 execution order.
-5. Then implement **Batch A: repository/docs/development foundation**, keeping changes small and reviewable. You are authorised to proceed with safe, reversible tasks and run tests; require explicit approval for destructive operations, changes to remote/production infrastructure, paid services, external publication or material unresolved decisions.
+5. For an authorized implementation task, use the current board and existing foundation, keeping changes small and reviewable. You are authorised to proceed with safe, reversible tasks and run tests; require explicit approval for destructive operations, changes to remote/production infrastructure, paid services, external publication or material unresolved decisions.
 
 ## Sprint 0 scope, sequencing and deliverables
 
-| Work item | Deliverable | Requirement/evidence | Completion condition |
-|---|---|---|---|
-| S0-01 | Repo inventory, requirements traceability, issue/decision/blocker registers, architecture overview, README and developer instructions | Plan §§3–6, M30–M31, Appendix L | Existing work preserved; traceable Sprint 0 board and ADRs |
-| S0-02 | Monorepo foundation, development `.env.example`, `.gitignore`, local setup instructions, initial containers | M31; §3.3 | Repeatable developer setup; no secrets committed |
-| S0-03 | Minimal FastAPI app, API v1 mounting, structured errors/logs, liveness and readiness checks | §3.3, M26/M31 | Backend starts and health/readiness tests prove dependencies |
-| S0-04 | Minimal Next.js/TypeScript app and PWA-ready foundation; accessible neutral placeholder | D-19, §3.3, M32 | Frontend starts and builds; foundation shells only; feature implementation follows prerequisites |
-| S0-05 | PostgreSQL/Redis local infrastructure, ORM and reversible migrations foundation | §3.3, M31 | Database and Redis connections tested; migration run verified |
-| S0-06 | Pure sign/Nakshatra/Pada core and Dasha maths, independent of HTTP/DB/ephemeris | M03 FR-03.15, M05–M06, Appendix A.6/D.2/D.4 | Golden and boundary tests green where expected values are independent of unavailable reference inputs |
-| S0-07 | Ephemeris adapter interface and independent validation plan; provider/licence decision record | M03, D-02, Appendix D.1/D.5/D.6 | Interface and investigation recorded; never claim source chart validated without confirmed inputs/licence |
-| S0-08 | Golden/reference fixture format; collect and document TC-REF-01 input gaps + 19 additional profiles worklist | Appendix D | Test harness executable; missing profiles marked blocked, not fabricated |
-| S0-09 | Source/reviewer catalogue schemas/templates, rights workflow and initial research intake checklist | R1/R2/R5/R7, M09–M11, Appendix G/L | No canonical AI-generated text; source records/reviewer assignments tracked honestly |
-| S0-10 | GitHub CI, lint/type-check/test commands, dependency/secret scanning, basic threat model | M25/M26/M30/M31 | Checks actually run locally and/or remotely; results reported |
-| S0-11 | Sprint review, test evidence, unresolved decisions and go/no-go before the complete launch | §6, Appendix L | Written completion report distinguishing engineering-ready from stakeholder-blocked |
+Use the [current Sprint 0 board](TASKS.md) and [master prompt](MASTER_PROMPT.md) for S0-01 through S0-12, sequencing and acceptance. Earlier prompt revisions assigned different IDs. Preserve those identifiers in dated evidence.
 
-**Execution order:** S0-01 → S0-02 → (S0-03, S0-04, S0-05) → (S0-06, S0-07, S0-08) → S0-10 → S0-11. Start S0-09 in parallel; content verification and rights clearance are a longer critical path. Do not implement all tasks in a single monolithic edit; complete batches, test, then continue.
+| Current task | Governing references and foundation scope |
+|---|---|
+| S0-01 | M30, M31 and Appendix L documentation and traceability |
+| S0-02 | M31 reproducible local environment |
+| S0-03 | M26, M31 versioned backend and health checks |
+| S0-04 | D-19, M32 web foundation and accessibility |
+| S0-05 | M31 database and migrations |
+| S0-06 | M03 FR-03.15, M05, M06 and Appendix A.6 pure calculations and provider boundary |
+| S0-07 | Appendix D.1/D.2/D.4/D.5/D.6 golden cases and independent reference intake |
+| S0-08 | R1/R2/R5/R7, M09–M11 and Appendix G/L content sources and review |
+| S0-09 | M25, M26, M30 quality checks and regression evidence |
+| S0-10 | M26/M30/M31 automated CI workflows |
+| S0-11 | M25/M26/M31 security and privacy |
+| S0-12 | Plan §4, Appendix L and SRS §14 decisions and blockers |
 
 ## Architecture and folder requirements
 
 Follow `DIRECTORY_STRUCTURE.md`: root `.github`, `apps/backend`, `apps/web`, future `apps/mobile`, `packages`, `data`, `content`, `infrastructure`, `docs`, `scripts` and `tests`. M01–M35 have mapped homes, but **create only Sprint 0 directories** and source files needed now; avoid mass-generating empty services. App modules must not import one another through accidental circular dependencies. Keep the core calculations in a pure domain package and any ephemeris library behind an adapter.
 
-Baseline technologies **fixed by plan**: FastAPI/Python modular monolith, Next.js/React PWA plus React Native/Expo mobile, PostgreSQL, Redis, S3-compatible later storage. Reasonable choices **proposed for this sprint**, to confirm against existing lockfiles: TypeScript, SQLAlchemy/Alembic, Pydantic, Pytest, Ruff, mypy, Vitest, Playwright, GitHub Actions, Docker Compose. Prefer supported, compatible stable versions. Record decisions and avoid needless complexity.
+Baseline technologies **fixed by plan**: FastAPI/Python modular monolith, Next.js/React PWA plus React Native + Expo + TypeScript mobile, PostgreSQL, Redis, S3-compatible later storage. Reasonable choices **proposed for this sprint**, to confirm against existing lockfiles: SQLAlchemy/Alembic, Pydantic, Pytest, Ruff, mypy, Vitest, Playwright, GitHub Actions, Docker Compose. Prefer supported, compatible stable versions. Record decisions and avoid needless complexity.
 
 ## Mathematical and validation specification — must implement faithfully
 
@@ -68,7 +69,7 @@ Prepare a private-source metadata template including title, author/compiler, edi
 
 ## Decision register and non-code blockers
 
-Carry forward *resolved* D-01 Lahiri; D-03 advanced outer planets; D-04 versioned combustion table; D-06 day-range unknown birth time; D-07 whole-calendar-year full Dasha periods; D-10 Drik one region; D-19 web/PWA + Android/iOS together; D-21 neutral Dasha positioning (advisor wording sign-off). D-08 is closed. Confirm baseline/owner acceptance in Sprint 0 where plan says so, without treating resolved defaults as newly open.
+Carry forward *resolved* D-01 Lahiri; D-03 advanced outer planets; D-04 versioned combustion table; D-06 day-range unknown birth time; D-07 whole-calendar-year full Dasha periods; D-10 Drik Tamil baseline plus regional validation; D-19 web/PWA + Android/iOS together; D-21 neutral Dasha positioning (advisor wording sign-off). D-08 is closed. Confirm baseline/owner acceptance in Sprint 0 where plan says so, without treating resolved defaults as newly open.
 
 Track open D-02, D-05, D-09, D-11, D-12, D-13, D-14, D-15, D-16, D-17, D-18, D-20 and D-22 with owners and deadlines per plan Section 4. Prioritize **D-02 and ephemeris licence** for M03; **D-15** before infrastructure location; **D-14** before user signup; **D-09** before language feature; **D-16** before publishing; **D-22** before complete launch sunrise. Resolve each decision before its dependent implementation and all launch blockers before release. Legal obligations require appropriate counsel review, not invented confirmation.
 
@@ -104,4 +105,4 @@ Track each item as `NOT_STARTED`, `IN_PROGRESS`, `DONE` or `BLOCKED` with eviden
 5. **Decisions and risks:** pending approvals and their affected tasks.
 6. **Next:** one small safe development batch, and an optional suggested commit message.
 
-**Start now with repository inspection, S0-01 and the minimal reversible S0-02 foundation.** Do not run `git reset --hard`, destructive migration, `git push --force`, deploy, publish content or charge money. If remote/terminal filesystem access is absent, state it, provide reviewable patches instead, and never claim they were applied.
+**Inspect the repository and current board before selecting an authorized increment.** Do not run `git reset --hard`, destructive migration, `git push --force`, deploy, publish content or charge money. If remote/terminal filesystem access is absent, state it, provide reviewable patches instead, and never claim they were applied.

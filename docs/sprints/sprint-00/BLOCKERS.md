@@ -2,12 +2,33 @@
 
 | Item | Dependency and evidence needed | Responsible role | Impact |
 |---|---|---|---|
-| B01 | Supply the corrected PROJECT_UNDERSTANDING.md or identify its location. The v1.2 plan is available. | Project owner | Secondary-document reconciliation |
+| B01 | RESOLVED 2 December 2026. Verified the [corrected report](../../project/ASTRO_Corrected_Project_Understanding_Report.md) against the v1.3 delivery baseline. | Project owner | Document availability closed; substantive SRS issues tracked below |
 | B02 | Confirm TC-REF-01 time, place and conventions with source; collect 19 further trusted profiles. | Astronomy lead and tradition advisor | Independent validation, D-02 |
 | B03 | Record licensed provider route or validate the alternative; confirm applicable conventions. | Engineering, owner and advisor | S0-06/07 and sprint sign-off |
 | B04 | Pin initial balance rounding and confirm birth inputs before date-dependent TC-DASHA-01 assertions. | Astronomy lead and advisor | Exact golden dates |
 | B05 | Verify reviewer qualifications, source permissions and assignments; record Appendix L approvals. | Content lead and owner | Content readiness and sprint review |
 | B06 | RESOLVED. Local Docker engine started; PostgreSQL and Redis passed live checks. | Local development | Live SQL/Redis smoke checks |
+
+## Prioritized readiness checklist
+
+Read top to bottom for dependency priority. Rows can proceed in parallel where the last column permits. [SRS v1.1 §14](../../Devotional_Companion_App_Detailed_SRS.md) retains the underlying proposals and acceptance gates. B01 closed only the missing-document issue. Substantive differences such as stored-angle quantization and publication states still need decisions.
+
+| Priority and item | Evidence or answer needed | Accountable role | Blocks | Independent work |
+|---|---|---|---|---|
+| P0 · B03, M03, D-19, GAP-18 | Confirm authority/title evidence and route-specific rights for hosted calculations and the distributed mobile client. Engineering documents server and client artifacts. Customers receive user access only. Obtain approved licensing route. | Owner for scope/procurement, counsel for rights, engineering for artifact inventory | Provider integration, hosted production use and purchasing | Provider-neutral contracts, synthetic tests |
+| P0 · B02, D-02, GAP-13, M30 | Permitted original TC-REF-01 inputs/settings and reviewer, 19 further independent profiles, node decision and D.5 residuals | Astronomy lead and tradition advisor | Verified chart results and downstream accuracy claims | Golden-manifest integrity and exact-input checks |
+| P0 · B05, R1/R2/R5, D-09/D-16/D-17, GAP-05/GAP-06/GAP-17 | Qualified reviewers, precise editions, rights, language schema, publication/withdrawal and offline policy (D-20); approved parihara gates | Content lead, language reviewers, tradition advisor and rights lead | Canonical schema freeze, publication, audio/offline distribution and restricted content | Empty schemas, synthetic workflow and access tests |
+| P1 · B04, D-01/D-05/D-07, GAP-01/GAP-02/GAP-04/GAP-10/GAP-14/GAP-20 | Approve angle quantization, derived date range, initial/fractional balance and leap-day rules, thresholds, house system and per-varga/extended Dasha specs. Antardasha delivery is settled; arithmetic and entitlement evidence are due. | Astronomy lead, tradition advisor and product | Exact date assertions, chart and advanced calculations | Pure integer boundary and known duration tests |
+| P1 · D-10/D-22, GAP-07/GAP-08/GAP-15 | Specify each required regional convention, location and sunrise standard; verify festival rules and occurrences, dashboard states and inputs | Tradition advisor, content lead and QA | Regional calendar, festival reminders and validated dashboard | Synthetic loading/empty/error states |
+| P1 · D-11/D-12/D-13/D-14, GAP-03/GAP-11/GAP-12/GAP-18/GAP-20 | Approve consent, family limits/downgrade, grace/refunds/deletion, ad copy, billing/store contracts and entitlement transitions | Product, finance and privacy/legal | Account and commerce policies, native billing | Synthetic entitlement/state-machine cases |
+| P1 · GAP-09/GAP-16, M08/M15 | Approve quiet hours, DST/zone policy, fallback language, dispatch metric and deterministic ranking/empty states | Product, notification engineering and content lead | Reminder dispatch and recommendation acceptance | Transport fakes and scheduling test vectors |
+| P2 · D-15/D-18, GAP-19, M25/M31/M33, QA-03 | Residency, support access, retention, recovery/load targets, hosted CI, production restore/security evidence and platform-specific accessibility, signing and store evidence | Security, operations, QA and legal | Production operations and joint launch | Local checks and synthetic recovery rehearsals |
+
+**Smallest independent task:** the [S0-07 manifest check](TASKS.md#proposed-independent-engineering-work--s0-07) can use existing repository fixtures. Passing it supplies integrity evidence only.
+
+## Historical blocker updates through 1 December 2026
+
+Earlier B01 and release references below describe those checkpoints.
 
 S0-03 increment 1 verification completed using the container Python runtime. B01 (missing secondary report) remains open and does not block backend engineering. The test client emitted one upstream HTTPX deprecation warning; revisit the client dependency during S0-09.
 

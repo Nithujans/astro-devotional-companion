@@ -1,5 +1,13 @@
 # ASTRO project status
 
+## Current status · 2 December 2026
+
+One public launch covers M01–M35 and all specified capabilities on web/PWA, Android and iOS together. Internal milestones sequence implementation only. Web uses React/Next.js, mobile uses React Native + Expo + TypeScript, and the backend uses Python/FastAPI. Owner clarification, 2 December 2026. The complete public launch is scheduled for **14 January 2027**. Complete implementation and release acceptance before that date. Mobile calculations run on the ASTRO server. The ephemeris library and numerical data stay on ASTRO infrastructure; mobile users receive calculated results. Separate customers receive user access to the ASTRO service only. Sprint 0 remains in progress. The schedule has no verified completion forecast. Historical web/backend checks cover their recorded scope only. Mobile readiness, provider rights, independent accuracy, reviewer/content approvals and complete release evidence remain outstanding. B01 is closed for receipt of the corrected report. Use the [prioritized readiness checklist](sprints/sprint-00/BLOCKERS.md#prioritized-readiness-checklist) and [current decision register](decisions/DECISION_REGISTER.md).
+
+## Historical progress through 1 December 2026
+
+Release labels and missing-document observations below describe the earlier baseline.
+
 30 November 2026 · Sprint 0 IN_PROGRESS · Phase 1A awaiting sprint completion and owner approval.
 
 Batch A established the repository inventory, decisions, traceability, source intake and local service configuration. The engineering foundation still requires application startup, migration, calculations, fixtures and CI evidence.

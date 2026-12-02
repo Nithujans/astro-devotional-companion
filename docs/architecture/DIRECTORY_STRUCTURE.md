@@ -151,8 +151,8 @@ astro/                               # Existing Git repository root; do not nest
 ├── docs/
 │   ├── PROJECT_STATUS.md
 │   ├── project/
-│   │   ├── PROJECT_PLAN.md            # Current v1.3 specification
-│   │   └── PROJECT_UNDERSTANDING.md   # Corrected report, secondary
+│   │   ├── Devotional_Companion_App_Final_Project_Plan.md # Current v1.3 specification
+│   │   └── ASTRO_Corrected_Project_Understanding_Report.md # Corrected report, secondary
 │   ├── architecture/
 │   │   ├── DIRECTORY_STRUCTURE.md
 │   │   └── ARCHITECTURE.md

@@ -1,5 +1,7 @@
 # ADR-0001 · Local development dependencies
 
+**2 December 2026 applicability.** The local development decision below remains historical evidence. D-19 now fixes the mobile stack and simultaneous release; native calculation packaging remains open.
+
 30 November 2026 · Adopted for Batch A local development · §3.3, M31
 
 Run PostgreSQL 16 and Redis 7 with Docker Compose. Bind ports to loopback, use service health checks and keep PostgreSQL data in a named volume. An ignored .env supplies local configuration. Major-version image tags permit patch updates; exact image digests can be selected when CI is established.

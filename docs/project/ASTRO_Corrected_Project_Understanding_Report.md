@@ -3,7 +3,7 @@
 **Delivery baseline v1.3 — 2 December 2026.** One complete public launch of all 35 modules (M01–M35), including all specified advanced features, on web/PWA, Android and iPhone/iOS. Mobile uses React Native + Expo + TypeScript; web uses React/Next.js; backend uses Python/FastAPI. Internal milestones organize development only. Research-marked details require approved specifications and validation before launch. A separate macOS desktop app is not included.
 
 **Audit baseline:** Devotional Companion App: Final Project Plan v1.3\
-**Baseline date:** 29 November 2026\
+**Baseline date:** 2 December 2026\
 **Purpose:** Replace the earlier ASTRO Project Understanding Report with
 a source-faithful version. This document is an understanding and
 implementation guardrail, not approval of unresolved decisions.
@@ -54,9 +54,7 @@ data. It is not a prediction or fortune-telling product.
 
 ### In scope
 
-Prayer library; personalised recommendations; Raasi and Nakshatra;
-planetary positions; Vimshottari Dasha viewer; Panchang basics; admin
-content pipeline; accounts; payments at the complete launch.
+One public launch covers M01–M35 and all specified capabilities on web/PWA, Android and iOS together. Internal milestones sequence implementation only. Web uses React/Next.js, mobile uses React Native + Expo + TypeScript, and the backend uses Python/FastAPI.
 
 ### Out of scope at launch
 
@@ -338,8 +336,7 @@ implementing. It does not replace each module's complete FR/BR/AC text.
 -   M04: distinguish sign relation from dignity; status flags; outer
     planets hidden by default; timestamp and conventions; no predictive
     copy.
--   M05: Mahadasha list in launch; Antardasha detail paid at launch (unless
-    pre-launch specification decision); use D-07 calendar-year arithmetic for full
+-   M05: Mahadasha list in launch; Antardasha detail at launch under the approved entitlement rules; use D-07 calendar-year arithmetic for full
     periods, but keep the balance-conversion tolerance/rounding issue
     separate.
 -   M06: Janma Raasi/Nakshatra/Pada from birth Moon; Sanskrit, Tamil and
@@ -425,7 +422,7 @@ implementing. It does not replace each module's complete FR/BR/AC text.
     rate limits, validation and administrative controls; preserve
     complete FR/ACs.
 -   M27: support/help desk complete launch.
--   M28: settings/preferences minimal at launch; convention and preference
+-   M28: all specified settings/preferences at launch; convention and preference
     controls per detailed module.
 -   M29: analytics/monitoring complete launch, with error monitoring already
     needed in launch.
@@ -536,9 +533,7 @@ and acceptance test before the affected feature is built.
 ### Genuine detail gaps or incompletely specified areas
 
 -   Social login decision and exact scope.
--   Central API error envelope, error taxonomy and user-facing
-    error-message standards are not clearly defined as a unified
-    contract.
+-   SRS INT-02 specifies the minimum error envelope. Reconcile endpoint-specific codes and safe field errors against the implemented backend contract.
 -   Load/performance test workload, traffic profile and remediation
     thresholds are not fully specified, although M33 gives
     performance/availability targets.
@@ -632,7 +627,7 @@ create a new version through review.
 -   Dasha: show calculated balance and start/end Mahadasha dates;
     neutral labels; Antardasha entitlement as specified.
 -   Panchang: Tithi, Vara, Nakshatra, Yoga, Karana and boundary times;
-    one Drik convention/region at launch; sunrise standard D-22 remains
+    Drik Tamil baseline and specified regional conventions validated before launch; sunrise standard D-22 remains
     open.
 -   Content: approved source-backed canonical records and separately
     approved translations/transliterations.

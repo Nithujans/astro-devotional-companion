@@ -1,6 +1,6 @@
 # Sprint 0 board
 
-The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 plan governs product requirements. Earlier records used S0-07 for the ephemeris contract (now 06), S0-08 for reference tests (now 07), S0-09 for content (now 08), S0-10 for quality and CI (now 09/10) and S0-11 for sprint review (now the completion report).
+The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. Plan v1.3 and SRS v1.1 govern current delivery. S0-04 evidence covers the existing web foundation. Mobile build, accessibility, signing and store evidence remain outstanding for the joint launch. Earlier records used S0-07 for the ephemeris contract (now 06), S0-08 for reference tests (now 07), S0-09 for content (now 08), S0-10 for quality and CI (now 09/10) and S0-11 for sprint review (now the completion report).
 
 | ID | Deliverable | Status | Acceptance evidence |
 |---|---|---|---|
@@ -18,6 +18,10 @@ The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. The v1.2 pl
 | S0-12 | Decisions and blockers | BLOCKED | Decision tracking is current. Licence, trusted references, reviewer appointments and applicable sign-offs require external evidence. |
 
 Start with 01/02, then develop 03/04/05. Pair 06 with 07. Run 08 and 12 alongside engineering. Introduce 09/11 controls with each implementation and automate them in 10. Review the checklist in [the completion report](COMPLETION_REPORT.md) before requesting approval.
+
+## Historical increments through 1 December 2026
+
+Earlier release labels below belong to the former baseline.
 
 ### S0-03 · Increment 2 · DONE
 
@@ -71,6 +75,10 @@ Prepare the component inventory and rights evidence for counsel across the three
 
 [Inventory and rights questions](../../decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory) recorded for all three intended targets and all three candidate routes. B03 remains open.
 
-### S0-12 · Increment 5 · Proposed
+### S0-12 · Increment 5 · IN_PROGRESS
 
-Collect owner evidence references and clarify native packaging and customer handoff for counsel. Record outstanding decisions where evidence is unavailable.
+Owner clarification received 2 December 2026. The full launch is scheduled for 14 January 2027. Native apps obtain results from the ASTRO server and separate customers receive service access only. Outstanding work covers ownership/authority references, artifact inventory and counsel review. See the [current decision register](../../decisions/DECISION_REGISTER.md).
+
+## Proposed independent engineering work · S0-07
+
+Add a repository-local, read-only golden-manifest integrity check. Existing public manifest and fixture files suffice. Validate unique case IDs and local fixture references, and verify blocked or partial records cannot be counted as independently verified without evidence. Cover valid and malformed synthetic records and run the focused regression checks. No provider, birth inputs or private scans are needed.

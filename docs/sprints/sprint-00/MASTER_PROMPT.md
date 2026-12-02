@@ -8,17 +8,17 @@ ASTRO is a production-grade personalised devotional companion web and mobile app
 
 You are now authorised to begin Sprint 0 development.
 
-You are not authorised to begin Phase 1A feature development or subsequent phases without explicit approval.
+This prompt authorizes Sprint 0 foundation work only.
 
 ## 2. Authoritative project documents
 
 Use the following documents:
 
-1. Devotional Companion App: Final Project Plan v1.2.
-2. ASTRO Corrected Project Understanding Report.
+1. Devotional Companion App: Final Project Plan v1.3.
+2. Detailed SRS v1.1 and ASTRO Corrected Project Understanding Report.
 3. Existing repository documentation and approved architectural decisions.
 
-The original Project Plan v1.2 is the authoritative source of requirements.
+The original Project Plan v1.3 is the authoritative source of requirements.
 
 If any document conflicts with the original plan, identify the conflict and follow the original plan.
 
@@ -28,9 +28,9 @@ Do not invent requirements or silently resolve pending business, legal, astronom
 
 Establish a secure, scalable, maintainable, testable and reproducible engineering foundation for ASTRO.
 
-Sprint 0 must prepare the project for Phase 1A without prematurely implementing future features.
+Sprint 0 must prepare the project for dependent internal work without prematurely implementing future features.
 
-The foundation must support all 35 project modules and their planned development phases.
+The foundation must support all 35 project modules and all specified capabilities at one public launch.
 
 ## 4. Mandatory engineering principles
 
@@ -147,7 +147,7 @@ Preserve the project plan's technology baseline:
 - PostgreSQL.
 - Redis.
 - S3-compatible storage.
-- Web/PWA first.
+- Web/PWA, Android and iOS together. React Native + Expo + TypeScript for mobile.
 - Modular monolith architecture.
 
 The following engineering tools are proposed:
@@ -269,7 +269,7 @@ Prepare an initial data-model design covering the project requirements.
 
 Distinguish between approved schemas and proposed schemas.
 
-Do not implement all future-phase tables simply because they appear in the project plan.
+Do not implement all downstream tables simply because they appear in the project plan.
 
 Ensure migrations are reproducible and reversible where safe.
 
@@ -446,7 +446,7 @@ Include other unresolved decisions from the original decision register.
 
 Do not reopen resolved defaults without a change request.
 
-Do not stop unrelated foundation tasks merely because a future-phase decision remains unresolved.
+Do not stop unrelated foundation tasks merely because a downstream decision remains unresolved.
 
 ## 9. Development execution protocol
 
@@ -514,9 +514,9 @@ Sprint 0 engineering work is complete only when:
 - No unresolved critical engineering failures are concealed.
 - All relevant project documentation is updated.
 
-Separate engineering completion from Phase 1A readiness.
+Separate engineering completion from complete-launch readiness.
 
-Any mandatory Sprint 0 reference validation, reviewer appointment, licensing or stakeholder approval that remains incomplete must be recorded before declaring Phase 1A ready.
+Any mandatory Sprint 0 reference validation, reviewer appointment, licensing or stakeholder approval that remains incomplete must be recorded before recommending further work that depends on that evidence.
 
 ## 12. First response and immediate action
 
@@ -534,7 +534,7 @@ Then begin S0-01 and S0-02 using available repository and development tools.
 
 If you do not have file-system or terminal access, provide the exact files and commands needed, in manageable batches.
 
-Do not begin Phase 1A.
+Stop at the Sprint 0 review.
 
 Do not ask for approval again for routine, reversible foundation work already authorised by this prompt.
 

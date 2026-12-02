@@ -1,6 +1,6 @@
 # Sprint 0 review · IN_PROGRESS
 
-Local engineering acceptance passed on 1 December 2026. Independent astronomical and stakeholder gates remain blocked. See [task status](TASKS.md) and [executed checks](TEST_RESULTS.md). The [blocker register](BLOCKERS.md) records missing independent references, licensing and reviewer evidence. Owner approval is pending. Phase 1A has no go-ahead.
+Local engineering acceptance passed on 1 December 2026. Independent astronomical and stakeholder gates remain blocked. See [task status](TASKS.md) and [executed checks](TEST_RESULTS.md). The [blocker register](BLOCKERS.md) records missing independent references, licensing and reviewer evidence. Owner approval is pending. The single public launch requires all three clients and SRS QA-03 evidence. Historical Sprint 0 tests do not establish delivery readiness.
 
 ## Acceptance checklist under the master prompt
 
@@ -11,8 +11,8 @@ Local engineering acceptance passed on 1 December 2026. Independent astronomical
 - [x] Complete provenance templates and the security and privacy design.
 - [x] Validate quality checks, build and CI workflows; record execution limits.
 - [ ] Review decision owners, licence, references, staffing and sign-offs with the project owner.
-- [ ] Obtain explicit owner approval before Phase 1A.
+- [ ] Obtain explicit owner review of Sprint 0 evidence and record which dependent work can proceed.
 
-### Decision · 1 December 2026
+### Historical decision · 1 December 2026
 
 Sprint 0 is PARTIALLY COMPLETED. Ten board rows are DONE, two remain BLOCKED. The software foundation passes local checks. Phase 1A is gated on the independently verified profiles, licensed and validated ephemeris route, convention evidence, advisor/reviewer appointments and documented owner decision. Hosted CI, production recovery and legal approval are unverified. See the blocker register for accountable roles and the test log for exact execution evidence.

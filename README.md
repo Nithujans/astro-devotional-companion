@@ -4,13 +4,13 @@ Astro is a devotional companion for web and mobile. It brings together source-ve
 
 ## Project documents
 
-- [Final Project Plan v1.2](docs/project/Devotional_Companion_App_Final_Project_Plan.md)
-- [Detailed Software Requirements Specification](docs/Devotional_Companion_App_Detailed_SRS.md)
+- [Final Project Plan v1.3](docs/project/Devotional_Companion_App_Final_Project_Plan.md)
+- [Detailed Software Requirements Specification v1.1](docs/Devotional_Companion_App_Detailed_SRS.md)
 - [Complete Project Workflow v3](docs/Astro_Complete_Project_Workflow_v3.pdf)
 
 ## Development starting point
 
-Start with Sprint 0 in the project plan and workflow. Set up the web-first foundation, confirm calculation conventions and licensing, and establish reference fixtures and the content-review process before feature development.
+Start with Sprint 0 in the project plan and workflow. One public launch covers M01–M35 and all specified capabilities on web/PWA, Android and iOS together. Internal milestones sequence implementation only. Web uses React/Next.js, mobile uses React Native + Expo + TypeScript, and the backend uses Python/FastAPI. Establish the shared foundation, confirm calculation conventions and licensing, and establish reference fixtures and the content-review process before feature development.
 
 ## Local development
 
