@@ -9,9 +9,9 @@
 ASTRO is a **personalised devotional companion**, not a fortune-telling app. It serves human-verified traditional prayers/stotras/suktams/mantras and approved, sourced recommendations; astronomical and Vimshottari Dasha information is displayed only as neutral, reproducible calculated data.
 
 **Priority order:**
-1. `docs/project/PROJECT_PLAN.md` — *Devotional Companion App: Final Project Plan*, **v1.3, 2 December 2026**, authoritative baseline including R1–R8, M01–M35, FR/BR/AC IDs and appendices.
+1. `docs/project/Devotional_Companion_App_Final_Project_Plan.md` — *Devotional Companion App: Final Project Plan*, **v1.3, 2 December 2026**, authoritative baseline including R1–R8, M01–M35, FR/BR/AC IDs and appendices.
 2. Approved, dated entries in `docs/decisions/DECISION_REGISTER.md` and architecture decision records (ADRs), **only where they do not silently override the plan**.
-3. `docs/project/PROJECT_UNDERSTANDING.md` — corrected explanation/working interpretation; not a replacement for the plan.
+3. `docs/project/ASTRO_Corrected_Project_Understanding_Report.md` — corrected explanation/working interpretation; not a replacement for the plan.
 4. `docs/sprints/sprint-00/SPRINT_0_PROMPT.md` and sprint task files — execution instructions, constrained by items above.
 
 If a named source file is absent, report that fact. Do not invent its content or claim it was reviewed. A conflict must be recorded with the exact source section/identifier; unresolved changes need owner approval. Do not copy a second competing copy of the plan over an existing version without verifying content.
