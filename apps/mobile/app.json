@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "ASTRO",
+    "slug": "astro-devotional-companion",
+    "version": "0.1.0",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  }
+}

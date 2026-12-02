@@ -106,3 +106,58 @@ Documentation checks resolved 77 repository-local Markdown links and their headi
 At HEAD a2212e9, `node scripts/check-golden-manifest.mjs` passed for two case records and one public SHA-256 baseline. `node --test scripts/check-golden-manifest.test.mjs` passed 9/9, including malformed dates with a matching checksum, status promotion, missing fields and unapproved paths. `docker build --target tests -t astro-s0-manifest-check apps/backend` succeeded after starting the local Docker engine. `docker run --rm --network none astro-s0-manifest-check python -m pytest -p no:cacheprovider -q` passed 65/65 in 4.88 s, including the existing golden arithmetic tests. No original inputs, independent astronomical comparisons, private artifact hashes or release signatures were used.
 
 Documentation verification passed for 67 local links with applicable anchors, both board states and the baseline checksum against the committed fixture at HEAD. git diff --check passed with line-ending notices.
+
+## Mobile foundation verification
+
+3 December 2026, Windows, main at c7c9a1a; working tree clean before audit. Plan v1.3 D-19 and the current directory blueprint govern mobile; the prior v1.2 platform timing is historical. The recorded owner decision keeps the ephemeris on the server.
+
+Commands run from the repository root:
+
+```powershell
+git status -sb
+git ls-files -- apps/mobile
+git log -1 --format='%h %s' -- apps/mobile
+Get-ChildItem -Force apps | Select-Object Name,Mode
+node -v
+npm.cmd -v
+node -e "const fs=require('node:fs'); for (const n of ['package.json','package-lock.json','yarn.lock','pnpm-lock.yaml','tsconfig.json','app.json','app.config.js','app.config.ts','node_modules/expo/package.json']) console.log(n,fs.existsSync('apps/mobile/'+n));"
+node -e "const fs=require('node:fs'); const platform=process.argv[1]; const manifest='apps/mobile/package.json'; if (!fs.existsSync(manifest)) { console.error(platform+': BLOCKED before export - mobile package manifest absent'); process.exitCode=2; }" android
+node -e "const fs=require('node:fs'); const platform=process.argv[1]; const manifest='apps/mobile/package.json'; if (!fs.existsSync(manifest)) { console.error(platform+': BLOCKED before export - mobile package manifest absent'); process.exitCode=2; }" ios
+```
+
+Git returned no tracked mobile files or reachable path history on this branch. The apps directory contained backend and web. Repository file inventory located the JS manifest, npm lockfile and TypeScript configuration under apps/web only. Node v24.21.0 and npm 11.19.0 were available. All nine mobile path probes returned false. Mobile package manager, Expo SDK, React Native/React peer compatibility, TypeScript settings and build scripts are unconfirmed. Installation/lock verification, typecheck and resolved Expo config were skipped because there is no app to run them against.
+
+| Platform | Export prerequisite | JS export | Native compilation / device |
+|---|---|---|---|
+| Android | Independent manifest probe returned BLOCKED | Skipped before Metro | Unrun. Java available; adb and gradle absent from PATH, Android SDK environment variables unset, default SDK and adb paths absent. |
+| iOS | Independent manifest probe returned BLOCKED | Skipped before Metro | Unrun. Windows host with neither xcodebuild nor xcrun on PATH. |
+
+Host checks used `Get-Command` for java, adb, gradle, xcodebuild and xcrun; checked ANDROID_HOME and ANDROID_SDK_ROOT and tested Android/Sdk and platform-tools/adb.exe under LOCALAPPDATA. Native tool limitations are separate from the missing JS project. No mobile dependencies were installed and no runtime or device test was executed.
+
+## Mobile foundation Increment 2
+
+3 December 2026, Windows, Node v24.21.0 and npm 11.19.0. The official npm template package expo-template-blank-typescript@58.0.37 supplied the compatible dependency set. The shell pins Expo 58.1.1, React 19.3.0, React Native 0.88.1, TypeScript 6.0.3 and @types/react 19.3.0. The entry point displays ASTRO. One mobile npm lockfile records the transitive graph.
+
+PowerShell commands from apps/mobile:
+
+```powershell
+npm.cmd install --package-lock-only --registry=https://registry.npmjs.org --no-fund --no-audit
+npm.cmd ci --registry=https://registry.npmjs.org --no-fund --no-audit
+npm.cmd ls --depth=0
+npm.cmd run typecheck
+$env:EXPO_NO_TELEMETRY='1'
+$env:EXPO_OFFLINE='1'
+npm.cmd run config:public
+npm.cmd run export:android
+npm.cmd run export:ios
+node -e "const fs=require('node:fs');const assert=require('node:assert/strict');for(const p of ['android','ios']){const dir='dist/'+p+'/';const m=JSON.parse(fs.readFileSync(dir+'metadata.json'));assert.deepEqual(Object.keys(m.fileMetadata),[p]);const b=m.fileMetadata[p].bundle;const n=fs.statSync(dir+b).size;assert.ok(b.endsWith('.js') && n>0);console.log(p,n,'bytes');}"
+```
+
+Clean install added 472 packages and preserved the lockfile SHA-256. Dependency listing and strict typecheck passed. Public config resolved ASTRO version 0.1.0, SDK 58.0.0 and both platforms. An initial config invocation encountered a sandbox denial writing Expo telemetry cache; the recorded offline command with telemetry disabled passed.
+
+| Platform | Development JavaScript export | Native compilation | Device / simulator |
+|---|---|---|---|
+| Android | PASS, 710 modules, one 3,900,647-byte JS bundle | Unrun | Unrun |
+| iOS | PASS, 709 modules, one 3,893,704-byte JS bundle | Unrun | Unrun |
+
+Both export commands used --dev and separate output directories. The metadata check verified the single platform key and existing nonempty JS file per export. Dependencies, local Expo state and exports are ignored by Git. No signing, production build or store operation was performed.

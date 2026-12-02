@@ -1,6 +1,6 @@
 # ADR-0001 · Local development dependencies
 
-**2 December 2026 applicability.** The local development decision below remains historical evidence. D-19 now fixes the mobile stack and simultaneous release; native calculation packaging remains open.
+**2 December 2026 applicability.** The local development decision below remains historical evidence. D-19 now fixes the mobile stack and simultaneous release; the subsequent owner clarification assigns mobile calculations to the ASTRO server. Mobile release packaging and native build evidence remain open.
 
 30 November 2026 · Adopted for Batch A local development · §3.3, M31
 

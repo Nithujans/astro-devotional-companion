@@ -72,3 +72,11 @@ S0-12 Increment 4 completed the [candidate delivery inventory](decisions/DECISIO
 ## Sprint 0 evidence checkpoint · 2 December 2026
 
 The [hosted mobile delivery evidence](decisions/DECISION_REGISTER.md#s0-12-increment-5-hosted-mobile-delivery-evidence) records owner intent, observed dependencies and UNCONFIRMED release and authority evidence. The S0-07 integrity check passes for one partial public fixture and one blocked reference case. Independent confirmations remain zero of 20. B02/B03 remain open. See [executed checks](sprints/sprint-00/TEST_RESULTS.md).
+
+### Mobile foundation · 3 December 2026
+
+Audit complete; implementation verification BLOCKED. The architecture specifies React Native + Expo + TypeScript and server-side calculations. This checkout contains only backend and web applications. The host has Node and npm; mobile dependencies, scripts, Expo config and TypeScript setup are absent. Neither platform produced a JS export, native build or device result. [Verification evidence](sprints/sprint-00/TEST_RESULTS.md#mobile-foundation-verification). Phase 1A remains gated.
+
+### S0-04 mobile foundation · Increment 2 complete
+
+The [mobile shell](../apps/mobile/index.tsx) supersedes the earlier missing-project finding. Expo SDK 58 resolves for both platforms, and separate development JavaScript exports passed. Native compilation, device testing and release readiness remain open. [Sprint evidence](sprints/sprint-00/TEST_RESULTS.md#mobile-foundation-increment-2).

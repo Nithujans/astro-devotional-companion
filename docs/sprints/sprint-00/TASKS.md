@@ -84,3 +84,13 @@ Owner clarification received 2 December 2026. The full launch is scheduled for 1
 Add a repository-local, read-only golden-manifest integrity check. Existing public manifest and fixture files suffice. Validate unique case IDs and local fixture references, and verify blocked or partial records cannot be counted as independently verified without evidence. Cover valid and malformed synthetic records and run the focused regression checks. No provider, birth inputs or private scans are needed.
 
 Integrity implementation DONE. Run the [read-only checker](../../../scripts/check-golden-manifest.mjs) and its focused Node tests. S0-07 independent reference verification remains BLOCKED. S0-12 Increment 5 repository assessment is complete; external title, publisher, signing and release evidence is UNCONFIRMED. Resume Increment 5 with those evidence references. [Results](TEST_RESULTS.md).
+
+### S0-04 mobile foundation follow-up · Increment 1 · Verification BLOCKED
+
+3 December 2026. The web foundation remains DONE. D-19 requires both mobile clients. The planned apps/mobile directory has no implementation in this checkout. Android and iOS export prerequisites failed separately. [Commands and results](TEST_RESULTS.md#mobile-foundation-verification). Sprint 0 and dependent feature work remain gated.
+
+**Proposed Increment 2:** Establish the smallest React Native + Expo + TypeScript shell under apps/mobile. Pin compatible tool and dependency versions with one lockfile, provide a neutral entry point, then verify a clean install, typecheck, resolved Expo config and separate Android/iOS JS exports in development mode. Report native compilation and device testing separately.
+
+### S0-04 mobile foundation follow-up · Increment 2 · DONE
+
+The neutral Expo shell passed a clean npm install, strict TypeScript, resolved config and separate development JS exports for Android and iOS. Native compilation and device execution remain unverified. [Commands and results](TEST_RESULTS.md#mobile-foundation-increment-2).
