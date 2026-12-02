@@ -55,3 +55,7 @@ B03 follow-up: blank form received. The project owner still owes the dated answe
 B03 update: owner identified as proposed operator, signer and claimed server/client rights holder. Owner to supply available ownership and authority evidence references for counsel. Declaration dated 14 January 2027 by the owner. Separate-customer deployments are intended. Counsel to assess title and authority; engineering to inventory components by delivery target. See the [current owner response](../../decisions/DECISION_REGISTER.md#current-owner-response). B02 remains open.
 
 B03 · Increment 4. The [delivery inventory](../../decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory) identifies missing owner title/authority references, native delivery mode and customer handoff terms. Engineering owns artifact evidence, counsel owns per-delivery rights review and the owner owns procurement. B03 and independent reference blocker B02 remain OPEN.
+
+### Current B02 and B03 checkpoint · 2 December 2026
+
+B02 remains OPEN pending confirmed TC-REF-01 inputs/settings, permissions, reviewer evidence and independent comparisons, plus 19 other profiles. The public fixture checksum establishes a baseline for change detection only. B03 remains OPEN pending the owner’s non-sensitive authority/title and publisher references, engineering’s release artifacts and counsel’s rights review. [Delivery assessment](../../decisions/DECISION_REGISTER.md#s0-12-increment-5-hosted-mobile-delivery-evidence).

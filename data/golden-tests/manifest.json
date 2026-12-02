@@ -2,6 +2,7 @@
   {
     "case_id": "TC-DASHA-01",
     "fixture": "../../apps/backend/tests/golden/cases.json",
+    "sha256": "4a740f253495723a8596c19bc91a1ff3381dbb64a3c17dc705237203e4a38bb8",
     "source": "Project Plan v1.2 D.2",
     "status": "partial",
     "reviewer": null,

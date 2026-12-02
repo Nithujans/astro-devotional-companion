@@ -68,3 +68,7 @@ The returned owner form contained no answers or evidence references. S0-12 Incre
 Current S0-12 Increment 3 status: owner statements and five deployment choices are recorded in the [current owner response](decisions/DECISION_REGISTER.md#current-owner-response). Separate-customer deployments are intended. Owner-specified declaration date is 14 January 2027. Increment 3 intake is complete. Rights evidence and counsel review remain outstanding. Provider selection, procurement and independent verification remain OPEN.
 
 S0-12 Increment 4 completed the [candidate delivery inventory](decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory) for PWA, native and customer-operated installations. The owner declaration is the available ownership reference. B03 awaits packaging details, supporting rights evidence and counsel review. Provider selection, procurement and independent TC-REF-01 validation remain OPEN.
+
+## Sprint 0 evidence checkpoint · 2 December 2026
+
+The [hosted mobile delivery evidence](decisions/DECISION_REGISTER.md#s0-12-increment-5-hosted-mobile-delivery-evidence) records owner intent, observed dependencies and UNCONFIRMED release and authority evidence. The S0-07 integrity check passes for one partial public fixture and one blocked reference case. Independent confirmations remain zero of 20. B02/B03 remain open. See [executed checks](sprints/sprint-00/TEST_RESULTS.md).

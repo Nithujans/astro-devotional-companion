@@ -100,3 +100,9 @@ S0-12 Increment 4, 1 December 2026. PowerShell resolved 13 local links and their
 ## Planning reconciliation · 2 December 2026
 
 Documentation checks resolved 77 repository-local Markdown links and their heading anchors. Compared identifier sets in each edited document with HEAD and found no lost requirement, decision or task IDs. All 20 SRS gap IDs appear in the prioritized checklist. A targeted search found no old phased or web-first delivery statements in the active contributor guides, execution prompts, architecture guides or corrected report. git diff --check passed with line-ending notices. Earlier runtime results retain their original dates; no product tests were run for this documentation change.
+
+## Golden-manifest and hosted mobile assessment · 2 December 2026
+
+At HEAD a2212e9, `node scripts/check-golden-manifest.mjs` passed for two case records and one public SHA-256 baseline. `node --test scripts/check-golden-manifest.test.mjs` passed 9/9, including malformed dates with a matching checksum, status promotion, missing fields and unapproved paths. `docker build --target tests -t astro-s0-manifest-check apps/backend` succeeded after starting the local Docker engine. `docker run --rm --network none astro-s0-manifest-check python -m pytest -p no:cacheprovider -q` passed 65/65 in 4.88 s, including the existing golden arithmetic tests. No original inputs, independent astronomical comparisons, private artifact hashes or release signatures were used.
+
+Documentation verification passed for 67 local links with applicable anchors, both board states and the baseline checksum against the committed fixture at HEAD. git diff --check passed with line-ending notices.

@@ -22,3 +22,5 @@ S0-03 Increment 3 exercises FR-26.13 response headers and supports FR-26.7 throu
 S0-12 Increment 2 maps D-19, M03 AC-03.1–3 and Appendices D.5/D.6 and L to the [deployment rights assessment](../decisions/DECISION_REGISTER.md#s0-12-increment-2-deployment-rights-assessment). Assessment complete; provider rights and independent accuracy evidence remain open.
 
 S0-12 Increment 4 links D-19, M03 and Appendix L to the [component and delivery inventory](../decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory). It records licensing dependencies for three planned deliveries. Independent M03 accuracy evidence remains open.
+
+S0-07 (M30, Appendix D.1/D.2/D.5/D.6) now checks public manifest structure, reference consistency and the partial fixture checksum. S0-12 Increment 5 maps D-19 and M03 to the [client/server evidence](../decisions/DECISION_REGISTER.md#s0-12-increment-5-hosted-mobile-delivery-evidence). Both independent validation and rights review remain open.

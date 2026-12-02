@@ -75,10 +75,12 @@ Prepare the component inventory and rights evidence for counsel across the three
 
 [Inventory and rights questions](../../decisions/DECISION_REGISTER.md#s0-12-increment-4-component-and-delivery-inventory) recorded for all three intended targets and all three candidate routes. B03 remains open.
 
-### S0-12 · Increment 5 · IN_PROGRESS
+### S0-12 · Increment 5 · BLOCKED
 
 Owner clarification received 2 December 2026. The full launch is scheduled for 14 January 2027. Native apps obtain results from the ASTRO server and separate customers receive service access only. Outstanding work covers ownership/authority references, artifact inventory and counsel review. See the [current decision register](../../decisions/DECISION_REGISTER.md).
 
 ## Proposed independent engineering work · S0-07
 
 Add a repository-local, read-only golden-manifest integrity check. Existing public manifest and fixture files suffice. Validate unique case IDs and local fixture references, and verify blocked or partial records cannot be counted as independently verified without evidence. Cover valid and malformed synthetic records and run the focused regression checks. No provider, birth inputs or private scans are needed.
+
+Integrity implementation DONE. Run the [read-only checker](../../../scripts/check-golden-manifest.mjs) and its focused Node tests. S0-07 independent reference verification remains BLOCKED. S0-12 Increment 5 repository assessment is complete; external title, publisher, signing and release evidence is UNCONFIRMED. Resume Increment 5 with those evidence references. [Results](TEST_RESULTS.md).
