@@ -97,3 +97,13 @@ Integrity implementation DONE. Run the [read-only checker](../../../scripts/chec
 ### S0-04 mobile foundation follow-up · Increment 2 · DONE
 
 The neutral Expo shell passed a clean npm install, strict TypeScript, resolved config and separate development JS exports for Android and iOS. Native compilation and device execution remain unverified. [Commands and results](TEST_RESULTS.md#mobile-foundation-increment-2).
+
+S0-12 dependency and data provenance verification · PARTIAL. Two candidate wheels matched PyPI. The [artifact manifest](../../decisions/ephemeris-candidates.json) records remaining byte checks. B03 requires full integrity, time coverage, rights and owner approval before the public case.
+
+S0-12 · 5 December retry PARTIAL. Engineering owns four outstanding byte checks; astronomy lead owes exact epoch/configuration, counsel owes per-artifact rights review and owner owes route approval. The public case has not run. [Manifest](../../decisions/ephemeris-candidates.json).
+
+### S0-12 · Public epoch proposal and targeted retry · PARTIAL
+
+5 December 2026. Proposed UTC 2025-01-01T00:00:00Z, Moon 301 from Earth geocentre 399. Four permitted artifact retries failed through curl and Node DNS resolution. Publisher digest entries, Moon/Earth interval coverage and time-table records at the proposed epoch were checked through official HTTPS pages. Local bytes, SPK frame/type, runtime compatibility and counsel/owner dispositions remain outstanding. [Evidence and role routing](../../decisions/DECISION_REGISTER.md#public-epoch-proposal-and-targeted-retry--5-december-2026).
+
+**Next S0-12 provenance follow-up:** Retrieve the four pinned artifacts when official HTTPS access is available, compare publisher digests and inspect SPK/time metadata without installation or calculation. Acceptance requires matched available digests or an explicit evidence gap, target/centre segment metadata, valid pinned time records, counsel's rights disposition and the owner's dated route approval. Keep unresolved items blocked and preserve the current server-side direction.

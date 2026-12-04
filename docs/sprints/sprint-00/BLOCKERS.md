@@ -59,3 +59,9 @@ B03 · Increment 4. The [delivery inventory](../../decisions/DECISION_REGISTER.m
 ### Current B02 and B03 checkpoint · 2 December 2026
 
 B02 remains OPEN pending confirmed TC-REF-01 inputs/settings, permissions, reviewer evidence and independent comparisons, plus 19 other profiles. The public fixture checksum establishes a baseline for change detection only. B03 remains OPEN pending the owner’s non-sensitive authority/title and publisher references, engineering’s release artifacts and counsel’s rights review. [Delivery assessment](../../decisions/DECISION_REGISTER.md#s0-12-increment-5-hosted-mobile-delivery-evidence).
+
+B03 remains OPEN. Engineering must authenticate the missing wheel/data artifacts and test the candidate graph on the intended platform. Counsel reviews per-file rights and the owner approves the route before comparison. [Inventory](../../decisions/ephemeris-candidates.json). B02 and Phase 1A remain gated.
+
+B03 · 5 December. NumPy, kernel and Earth-orientation retrieval timed out; leap-second retrieval stopped on TLS error. Exact epoch, applicable data and rights approval still block the public case. B02, M03 accuracy and dependent Phase 1A remain gated.
+
+B03 · 5 December public-proposal follow-up. Epoch/target/centre are now proposed as 2025-01-01T00:00:00Z / Moon 301 / Earth geocentre 399. Astronomy review is pending. Official publisher text supports the interval and time-record checks, while both curl and Node retrieval failed on DNS for NumPy, DE440s and the two time files. Local integrity, actual SPK metadata and platform compatibility remain unverified. Counsel owes exact-artifact and hosted-output rights dispositions; the owner owes dated artifact-route approval. [Routing record](../../decisions/DECISION_REGISTER.md#public-epoch-proposal-and-targeted-retry--5-december-2026).

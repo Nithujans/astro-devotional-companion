@@ -83,3 +83,9 @@ Audit complete; implementation verification BLOCKED. The architecture specifies 
 ### S0-04 mobile foundation · Increment 2 complete
 
 The [mobile shell](../apps/mobile/index.tsx) supersedes the earlier missing-project finding. Expo SDK 58 resolves for both platforms, and separate development JavaScript exports passed. Native compilation, device testing and release readiness remain open. [Sprint evidence](sprints/sprint-00/TEST_RESULTS.md#mobile-foundation-increment-2).
+
+S0-12 provenance checkpoint, 4 December 2026. Candidate dependency graph and bundled time-data evidence recorded. Outstanding external artifact checks and counsel/owner decisions gate the public comparison. [Evidence and responsibilities](decisions/DECISION_REGISTER.md#candidate-provenance-checkpoint).
+
+5 December 2026 · S0-12 remains PARTIAL. Five candidate wheel checksums match PyPI. NumPy, DE440s and two external time files remain UNCONFIRMED. Epoch validation is BLOCKED. [Retry evidence](decisions/ephemeris-candidates.json).
+
+5 December 2026 · S0-12 public proposal and targeted retry PARTIAL. Proposed 2025-01-01T00:00:00Z, Moon 301 from Earth geocentre 399. Publisher digests, target-pair coverage and epoch-specific time-table text checked. Curl and Node retries failed on DNS; four local artifacts and actual SPK metadata remain unverified. Counsel and owner approval responsibilities recorded; B03 remains OPEN. Calculations unrun, dependencies uninstalled, changes uncommitted. [Review record](decisions/DECISION_REGISTER.md#public-epoch-proposal-and-targeted-retry--5-december-2026).

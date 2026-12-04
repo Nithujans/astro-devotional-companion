@@ -1,0 +1,415 @@
+{
+  "review_date": "2026-12-05",
+  "status": "candidate only",
+  "target": "CPython 3.12 Linux x86_64 glibc; runtime not tested",
+  "packages": [
+    {
+      "name": "skyfield",
+      "version": "1.53",
+      "release": "https://pypi.org/pypi/skyfield/1.53/json",
+      "requires_python": null,
+      "requires_dist": [
+        "certifi>=2017.4.17",
+        "jplephem>=2.13",
+        "numpy",
+        "sgp4>=2.13"
+      ],
+      "license": "MIT",
+      "project_urls": {
+        "Homepage": "http://github.com/brandon-rhodes/python-skyfield/"
+      },
+      "filename": "skyfield-1.53-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/17/f0/c031c7a0e14b75e68c69d90ae8966d6d2383f6e33379914eea0f41bf9518/skyfield-1.53-py3-none-any.whl",
+      "bytes": 366966,
+      "index_sha256": "f2028bba5f3617ef34afab1cabac251601f72a8cd70298ca5def72c4beadce00",
+      "calculated_sha256": "f2028bba5f3617ef34afab1cabac251601f72a8cd70298ca5def72c4beadce00",
+      "license_files": [
+        "skyfield-1.53.dist-info/LICENSE"
+      ],
+      "data": [
+        {
+          "path": "skyfield/data/delta_t.npz",
+          "bytes": 1547,
+          "calculated_sha256": "2d12bd3e789543b78a1f53c8b76ed7fecffdf7e5149cfb6a0aed21a8b3db5ff6"
+        },
+        {
+          "path": "skyfield/data/iers.npz",
+          "bytes": 61804,
+          "calculated_sha256": "b263dad4a3e5c6da30f9461271abfca56218fecc0a458960a0bb2ad0d672d652",
+          "tt_jd_minus_arange.npy": "{'descr': '<f8', 'fortran_order': False, 'shape': (19416,), }; first,last=(2441684.5005113888, 2441684.500800741)",
+          "delta_t_1e7.npy": "{'descr': '<f8', 'fortran_order': False, 'shape': (19416,), }; first,last=(433755822.0, 690895180.0)",
+          "leap_dates.npy": "{'descr': '<f8', 'fortran_order': False, 'shape': (27,), }; first,last=(2441499.5, 2457754.5)",
+          "leap_offsets.npy": "{'descr': '<f8', 'fortran_order': False, 'shape': (27,), }; first,last=(11.0, 37.0)"
+        },
+        {
+          "path": "skyfield/data/morrison_stephenson_deltat.npy",
+          "bytes": 528,
+          "calculated_sha256": "439e05269890df41dd75820f3f2ef467539e36eb36753e8ee8b4b78d29baad52"
+        }
+      ]
+    },
+    {
+      "name": "jplephem",
+      "version": "2.23",
+      "release": "https://pypi.org/pypi/jplephem/2.23/json",
+      "requires_python": null,
+      "requires_dist": [
+        "numpy"
+      ],
+      "license": "MIT",
+      "project_urls": {
+        "Homepage": "https://github.com/brandon-rhodes/python-jplephem/"
+      },
+      "filename": "jplephem-2.23-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/da/e0/b215df7cae3be61a0a293346723f5b068e359a3430dcadb32ef90ae3398c/jplephem-2.23-py3-none-any.whl",
+      "bytes": 49368,
+      "index_sha256": "66110814810b0b30213bdd058a85a41bedbc030bb8a365c85088674fe02546cf",
+      "retry": {
+        "date": "2026-12-05",
+        "status": "MATCHED_INDEX_SHA256",
+        "attempts": 1,
+        "notice_evidence": [
+          {
+            "path": "jplephem-2.23.dist-info/licenses/LICENSE.txt",
+            "sha256": "31bbf940baa5da362ef4e16ccda663cf09a096673b9eac30413f899c1055981d",
+            "markers": [
+              "Permission is hereby granted"
+            ]
+          }
+        ]
+      },
+      "license_files": [
+        "jplephem-2.23.dist-info/licenses/LICENSE.txt"
+      ],
+      "calculated_sha256": "66110814810b0b30213bdd058a85a41bedbc030bb8a365c85088674fe02546cf"
+    },
+    {
+      "name": "sgp4",
+      "version": "2.25",
+      "release": "https://pypi.org/pypi/sgp4/2.25/json",
+      "requires_python": null,
+      "requires_dist": [],
+      "license": "MIT",
+      "project_urls": {
+        "Homepage": "https://github.com/brandon-rhodes/python-sgp4"
+      },
+      "filename": "sgp4-2.25-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/fc/40/50ecdc518edd3a85ad74bda7a2196b53d5901256e3d7ab34225c96e8edc8/sgp4-2.25-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 235729,
+      "index_sha256": "911460477f1c52dcda2b3eb20538435b89b0a43668bcb5edd1e7700b7a1a0225",
+      "calculated_sha256": "911460477f1c52dcda2b3eb20538435b89b0a43668bcb5edd1e7700b7a1a0225",
+      "license_files": [
+        "sgp4-2.25.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5",
+      "release": "https://pypi.org/pypi/numpy/2.3.5/json",
+      "unresolved": "DNS resolution failed; complete local artifact unavailable",
+      "filename": "numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "index_sha256": "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28",
+      "license": "BSD-3-Clause plus bundled notices; exact archive review pending",
+      "release_page": "https://pypi.org/project/numpy/2.3.5/",
+      "url": "https://files.pythonhosted.org/packages/b6/23/2a1b231b8ff672b4c450dac27164a8b2ca7d9b7144f9c02d2396518352eb/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "retry": {
+        "date": "2026-12-05",
+        "status": "UNCONFIRMED",
+        "attempts": 2,
+        "curl_exit": 28,
+        "curl_error": "curl: (28) Resolving timed out after 10001 milliseconds",
+        "node_error": "Error: getaddrinfo ENOTFOUND files.pythonhosted.org",
+        "local_bytes_verified": false,
+        "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+      },
+      "retry_history": [
+        {
+          "date": "2026-12-05",
+          "status": "UNCONFIRMED",
+          "attempts": 2,
+          "curl_exit": 28
+        }
+      ],
+      "publisher_digest_review": {
+        "date": "2026-12-05",
+        "source": "https://pypi.org/project/numpy/2.3.5/",
+        "status": "PUBLISHER_SHA256_RECONFIRMED",
+        "matches_recorded_index_sha256": true,
+        "artifact_sha256_comparison": "BLOCKED_MISSING_BYTES",
+        "attestation": "PyPI displays Trusted Publishing provenance; attestation not independently verified.",
+        "archive_notice_review": "BLOCKED_MISSING_WHEEL"
+      }
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "release": "https://pypi.org/pypi/certifi/2026.11.20/json",
+      "requires_python": ">=3.7",
+      "requires_dist": [],
+      "license": "MPL-2.0",
+      "project_urls": {
+        "Homepage": "https://github.com/certifi/python-certifi",
+        "Source": "https://github.com/certifi/python-certifi"
+      },
+      "filename": "certifi-2026.11.20-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+      "bytes": 127913,
+      "index_sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "retry": {
+        "date": "2026-12-05",
+        "status": "MATCHED_INDEX_SHA256",
+        "attempts": 1,
+        "notice_evidence": [
+          {
+            "path": "certifi-2026.11.20.dist-info/licenses/LICENSE",
+            "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+            "markers": [
+              "Mozilla Public License"
+            ]
+          }
+        ]
+      },
+      "license_files": [
+        "certifi-2026.11.20.dist-info/licenses/LICENSE"
+      ],
+      "calculated_sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+    },
+    {
+      "name": "tzdata",
+      "version": "2025.2",
+      "release": "https://pypi.org/pypi/tzdata/2025.2/json",
+      "requires_python": ">=2",
+      "requires_dist": [],
+      "license": "Apache-2.0",
+      "project_urls": {
+        "Bug Reports": "https://github.com/python/tzdata/issues",
+        "Documentation": "https://tzdata.readthedocs.io",
+        "Homepage": "https://github.com/python/tzdata",
+        "Source": "https://github.com/python/tzdata"
+      },
+      "filename": "tzdata-2025.2-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5c/23/c7abc0ca0a1526a0774eca151daeb8de62ec457e77262b66b359c3c7679e/tzdata-2025.2-py2.py3-none-any.whl",
+      "bytes": 347839,
+      "index_sha256": "1a403fada01ff9221ca8044d701868fa132215d84beb92242d9acd2147f667a8",
+      "retry": {
+        "date": "2026-12-05",
+        "status": "MATCHED_INDEX_SHA256",
+        "attempts": 1,
+        "notice_evidence": [
+          {
+            "path": "tzdata-2025.2.dist-info/licenses/LICENSE",
+            "sha256": "33e8e5002d3512d3fcc2282b995e6bad9d334781b9c5ac31843f404900e1f3b4",
+            "markers": [
+              "Apache License"
+            ]
+          },
+          {
+            "path": "tzdata-2025.2.dist-info/licenses/licenses/LICENSE_APACHE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "markers": [
+              "Apache License"
+            ]
+          }
+        ]
+      },
+      "license_files": [
+        "tzdata-2025.2.dist-info/licenses/LICENSE",
+        "tzdata-2025.2.dist-info/licenses/licenses/LICENSE_APACHE"
+      ],
+      "calculated_sha256": "1a403fada01ff9221ca8044d701868fa132215d84beb92242d9acd2147f667a8"
+    }
+  ],
+  "kernel": {
+    "name": "DE440s",
+    "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
+    "coverage": "Publisher summary includes Moon 301 and Earth 399 relative to Earth-Moon barycenter 3; ET 1849-12-26T00:00:00 to 2150-01-22T00:00:00. Local SPK metadata unread.",
+    "publisher_sha256": null,
+    "unresolved": "DNS resolution failed; complete local artifact unavailable",
+    "expected_bytes": 32726016,
+    "publisher_md5": "3917ee56769db332790c751e2168843d",
+    "checksum_source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/aa_checksums.txt",
+    "retry": {
+      "date": "2026-12-05",
+      "status": "UNCONFIRMED",
+      "attempts": 2,
+      "curl_exit": 28,
+      "curl_error": "curl: (28) Resolving timed out after 10004 milliseconds",
+      "node_error": "Error: getaddrinfo ENOTFOUND naif.jpl.nasa.gov",
+      "local_bytes_verified": false,
+      "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+    },
+    "publisher_coverage": {
+      "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/aa_summaries.txt",
+      "start": "1849-12-26",
+      "end": "2150-01-22",
+      "local_segment_check": "BLOCKED_MISSING_SPK",
+      "review_date": "2026-12-05",
+      "time_scale": "ET",
+      "target_center_pairs": [
+        [
+          301,
+          3
+        ],
+        [
+          399,
+          3
+        ]
+      ],
+      "proposed_epoch_within_published_interval": true,
+      "local_frame_and_segment_type": "UNCONFIRMED"
+    },
+    "retry_history": [
+      {
+        "date": "2026-12-05",
+        "status": "UNCONFIRMED",
+        "attempts": 2,
+        "curl_exit": 28
+      }
+    ],
+    "publisher_digest_review": {
+      "date": "2026-12-05",
+      "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/aa_checksums.txt",
+      "status": "PUBLISHER_MD5_RECONFIRMED",
+      "artifact_md5_comparison": "BLOCKED_MISSING_BYTES",
+      "publisher_sha256": "Not established from the consulted publisher sources"
+    }
+  },
+  "external_time_sources": [
+    {
+      "name": "finals2000A.all",
+      "url": "https://maia.usno.navy.mil/ser7/finals2000A.all",
+      "coverage": "1973 onward; latest measured and predicted endpoints unverified",
+      "update": "Refresh before prediction expiry. Pin dated snapshot and flags.",
+      "bytes": null,
+      "calculated_sha256": null,
+      "publisher_sha256": null,
+      "retry": {
+        "date": "2026-12-05",
+        "status": "UNCONFIRMED",
+        "attempts": 2,
+        "curl_exit": 28,
+        "curl_error": "curl: (28) Resolving timed out after 10004 milliseconds",
+        "node_error": "Error: getaddrinfo ENOTFOUND maia.usno.navy.mil",
+        "local_bytes_verified": false,
+        "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+      },
+      "retry_history": [
+        {
+          "date": "2026-12-05",
+          "status": "UNCONFIRMED",
+          "attempts": 2,
+          "curl_exit": 28
+        }
+      ],
+      "unresolved": "DNS resolution failed; complete local artifact unavailable",
+      "publisher_checksum_review": {
+        "status": "NO_CHECKSUM_ESTABLISHED_FROM_CONSULTED_SOURCE",
+        "calculated_sha256": null,
+        "source": "https://maia.usno.navy.mil/ser7/finals2000A.all"
+      },
+      "epoch_validity_review": {
+        "date": "2026-12-05",
+        "basis": "Publisher text viewed through web tool; complete local bytes unavailable",
+        "utc_epoch": "2025-01-01T00:00:00Z",
+        "mjd_utc": 60676.0,
+        "bulletin_a_polar_motion_flag": "I",
+        "bulletin_a_ut1_flag": "I",
+        "bulletin_a_ut1_minus_utc_seconds": 0.0462673,
+        "bulletin_b_ut1_minus_utc_seconds": 0.0463221,
+        "next_day_mjd_utc": 60677.0,
+        "format_source": "https://maia.usno.navy.mil/ser7/readme.finals2000A",
+        "conclusion": "Epoch record and next-day record present; A flags are IERS values rather than predictions. B final columns populated.",
+        "local_snapshot_validity": "BLOCKED_MISSING_BYTES"
+      }
+    },
+    {
+      "name": "Leap_Second.dat",
+      "url": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat",
+      "coverage": "1972 onward; Bulletin 72 July 2026; expires 2027-06-28",
+      "update": "Review Bulletin C and expiry.",
+      "bytes": null,
+      "calculated_sha256": null,
+      "publisher_sha256": null,
+      "retry": {
+        "date": "2026-12-05",
+        "status": "UNCONFIRMED",
+        "attempts": 2,
+        "curl_exit": 28,
+        "curl_error": "curl: (28) Resolving timed out after 10005 milliseconds",
+        "node_error": "Error: getaddrinfo ENOTFOUND hpiers.obspm.fr",
+        "local_bytes_verified": false,
+        "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+      },
+      "retry_history": [
+        {
+          "date": "2026-12-05",
+          "status": "UNCONFIRMED",
+          "attempts": 1,
+          "curl_exit": 35
+        }
+      ],
+      "unresolved": "DNS resolution failed; complete local artifact unavailable",
+      "publisher_checksum_review": {
+        "status": "NO_CHECKSUM_ESTABLISHED_FROM_CONSULTED_SOURCE",
+        "calculated_sha256": null,
+        "source": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat"
+      },
+      "epoch_validity_review": {
+        "date": "2026-12-05",
+        "basis": "Publisher text viewed through web tool; complete local bytes unavailable",
+        "updated_through": "IERS Bulletin 72, July 2026",
+        "expires": "2027-06-28",
+        "tai_minus_utc_seconds_at_proposed_epoch": 37,
+        "effective_from": "2017-01-01",
+        "covers_proposed_epoch": true,
+        "local_snapshot_validity": "BLOCKED_MISSING_BYTES"
+      }
+    }
+  ],
+  "public_epoch_check": {
+    "status": "BLOCKED",
+    "proposal_status": "PROPOSED_AWAITING_REVIEW",
+    "proposal_date": "2026-12-05",
+    "utc_epoch": "2025-01-01T00:00:00Z",
+    "target": {
+      "name": "Moon centre",
+      "naif_id": 301
+    },
+    "observing_centre": {
+      "name": "Earth geocentre",
+      "naif_id": 399,
+      "horizons_centre": "500@399"
+    },
+    "observable": "Geometric geocentric tropical ecliptic longitude in the fixed J2000 ecliptic, derived from same-epoch Moon-minus-Earth vector",
+    "reference_frame": "ICRF vector rotated to Horizons IAU76/80 J2000 ecliptic with fixed obliquity 84381.448 arcseconds",
+    "corrections": "Geometric; light-time, stellar aberration, atmospheric refraction and surface-site corrections excluded by proposal",
+    "epoch_handling": "UTC to TAI/TT/TDB conversion to be reviewed and performed only after approvals; kernel independent variable is TDB",
+    "earth_orientation": "UT1 and polar-motion values inventoried for provenance; proposed inertial geocentric observable does not use a rotating surface observer",
+    "sidereal_output": "Outside this initial proposed public case",
+    "horizons_request_status": "NOT_SUBMITTED; exact request and UTC/TDB input semantics await astronomy review",
+    "horizons_settings_proposed": {
+      "COMMAND": "301",
+      "CENTER": "500@399",
+      "EPHEM_TYPE": "VECTORS",
+      "REF_SYSTEM": "ICRF",
+      "REF_PLANE": "ECLIPTIC",
+      "VEC_CORR": "NONE",
+      "OUT_UNITS": "KM-S"
+    },
+    "tolerances_degrees": {
+      "engine_to_underlying_ephemeris": 0.001,
+      "horizons_residual_initial": 0.01
+    },
+    "calculation_executed": false,
+    "reason": "Public proposal recorded. Four local artifacts, SPK segment/frame verification, platform compatibility, counsel disposition and owner artifact-route approval remain outstanding.",
+    "review_owners": {
+      "configuration": "Astronomy lead",
+      "artifact_integrity": "Engineering lead",
+      "rights": "Legal counsel",
+      "route_approval": "Project owner"
+    },
+    "counsel_status": "PENDING",
+    "owner_route_approval": "PENDING",
+    "owner_direction": "Skyfield/JPL server direction recorded on 4 December; artifact-specific approval pending"
+  }
+}
