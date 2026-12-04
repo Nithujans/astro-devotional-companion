@@ -1,5 +1,20 @@
 # Decision register
 
+## S0-12 server-side ephemeris decision
+
+**4 December 2026 · Project owner decision.** Exclude Swiss Ephemeris, its bindings, ports and numerical files from the product. Pursue Skyfield with JPL data on the ASTRO backend. Clients receive calculated results. Earlier licensing assessments below are historical. The implementation direction is decided; exact artifacts, permitted use and astronomical acceptance are still unverified.
+
+| Evidence needed before a comparison | Accountable role |
+|---|---|
+| Record exact Python, Skyfield, jplephem, NumPy and resolved dependency versions; identify official release sources, distribution filenames and SHA-256 hashes. Verify compatibility and dependency licences for the pinned artifacts. | Engineering lead |
+| Select the exact JPL SPK filename and release (DE440s is a candidate). Verify body and date coverage, originator, official download URL, retrieval date and SHA-256. Compare with a trusted upstream digest when available and record how provenance was established otherwise. Inventory leap-second and Earth-orientation/time inputs the same way. | Astronomy and engineering leads |
+| Record dated terms and notices separately for each software distribution, kernel, auxiliary table and reference output. Confirm commercial hosted calculations, calculated-result delivery, internal storage and deployment-image copying. Record unresolved rights questions and reviewer disposition before use. | Counsel and project owner |
+
+**Acceptance criteria for one public case.** After artifact and use review, predeclare one non-personal UTC instant and body (for example, the geocentric Moon). Save the reproducible Horizons query, response provenance, time scales, observer centre, apparent/geometric corrections, ecliptic frame and precision. Match these settings on both sides. For sidereal output, record the versioned Lahiri convention and apply the same conversion to the reference. An unmatched setting leaves the case blocked.
+
+Record both longitudes before display rounding and their shortest circular angular difference. Apply the Appendix D.5 engine-to-underlying-ephemeris limit of 0.001° to a separately identified baseline; report the Horizons residual separately against the predeclared per-program tolerance (initial target 0.01°). Record actual values, pass/fail, discrepancies and a repeat run with identical inputs and hashes. Disclose shared JPL data lineage. One passing case supplies preliminary evidence only. M03 multi-program checks, the 20-profile requirement and independent TC-REF-01 validation remain open. [Project plan, M03 and Appendix D.5](../project/Devotional_Companion_App_Final_Project_Plan.md)
+
+
 **Current delivery and rights, 2 December 2026.** One public launch covers M01–M35 and all specified capabilities on web/PWA, Android and iOS together. Internal milestones sequence implementation only. Web uses React/Next.js, mobile uses React Native + Expo + TypeScript, and the backend uses Python/FastAPI. The owner confirmed the complete public launch date of **14 January 2027** and requires completion beforehand. Mobile calls the ASTRO backend for results. The ephemeris library and data stay on ASTRO infrastructure. Separate customers receive user access only. Customer-operated deployments and transfers of backend images, source and ephemeris files are outside the clarified delivery model. Hosted multi-tenant service and third-party business API access remain excluded. This clarification supersedes the earlier customer-deployment interpretation in the [owner intake](#current-owner-response). The January date refers to launch. An executed ownership declaration date, title references and signing authority remain unverified. Counsel must assess the hosted service and distributed mobile client; provider approval and procurement remain open.
 
 Current decisions reconciled 2 December 2026. Plan §4 governs the decision, accountable role and milestone. Named assignees and intermediate milestone dates await confirmation. [Source](../project/Devotional_Companion_App_Final_Project_Plan.md)

@@ -1,5 +1,8 @@
 # Sprint 0 board
 
+**S0-12 · 4 December 2026.** Product direction recorded: exclude Swiss Ephemeris and pursue Skyfield/JPL on the server. B03 remains open for artifact and rights evidence. Next, document exact releases, kernel provenance, checksums and permitted use. The public case and TC-REF-01 remain unexecuted for independent comparison. [Acceptance criteria](../../decisions/DECISION_REGISTER.md#s0-12-server-side-ephemeris-decision)
+
+
 The [master prompt](MASTER_PROMPT.md) supplies the current task IDs. Plan v1.3 and SRS v1.1 govern current delivery. S0-04 evidence covers the existing web foundation. Mobile build, accessibility, signing and store evidence remain outstanding for the joint launch. Earlier records used S0-07 for the ephemeris contract (now 06), S0-08 for reference tests (now 07), S0-09 for content (now 08), S0-10 for quality and CI (now 09/10) and S0-11 for sprint review (now the completion report).
 
 | ID | Deliverable | Status | Acceptance evidence |
