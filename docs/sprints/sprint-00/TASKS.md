@@ -133,3 +133,5 @@ S0-04 mobile Increment 4, 5 December 2026. PARTIALLY COMPLETED. English/Tamil co
 S0-04 mobile Increment 4 remains open after the [Android accessibility recheck](TEST_RESULTS.md#s0-04-android-accessibility-recheck). Await actual device observations before closing or fixing a defect.
 
 5 December 2026, S0-04 mobile Increment 4. PARTIALLY COMPLETED. Android launch, bilingual headings, large-text reachability and layout, and TalkBack control and selection announcements passed on the owner's phone. Logical focus order remains unverified; hardware keyboard results and maximum-font confirmation are outstanding. iOS VoiceOver remains unverified. [Device evidence](TEST_RESULTS.md#s0-04-android-device-results-reported-by-owner).
+
+5 December 2026. S0-04 mobile Increment 4 remains PARTIALLY COMPLETED. Android selection verified for both languages. Expo Go provides a Tools button; Image attribution, reverse traversal and post-switch focus await device observation. Prior Android passes stand. iOS VoiceOver unverified. [TalkBack evidence](TEST_RESULTS.md#s0-04-android-talkback-selection-and-overlay).

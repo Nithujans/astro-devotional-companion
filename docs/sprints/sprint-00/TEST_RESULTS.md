@@ -227,3 +227,11 @@ From apps/mobile, npm.cmd run typecheck and npm.cmd run config:public passed (SD
 ### S0-04 Android device results reported by owner
 
 5 December 2026. Physical Android phone, Expo Go. Owner-reported PASS for app launch, English heading, Tamil heading after switching, both buttons reachable at the tested large system text size, TalkBack announcing both controls and the selected language, and absence of clipping, overlap or inaccessible controls. The exact font setting and spoken wording were not supplied. Logical focus order is explicitly NOT VERIFIED. Physical keyboard testing was not reported. iOS VoiceOver remains UNVERIFIED. Documentation-only intake; no application change or automated suite rerun.
+
+### S0-04 Android TalkBack selection and overlay
+
+5 December 2026. Owner-verified on physical Android in Expo Go. Selecting Tamil spoke "Selected Tamil" (PASS). Selecting English spoke "English" (label PASS); the owner separately confirmed English selection. All seven earlier Android passes stand. Forward traversal included "Tools" and "Image"; the complete sequence, reverse order and focus immediately after activation are unverified.
+
+The earlier device recording shows Expo Go's developer menu with its "Tools button" toggle enabled at about 9 seconds. This identifies an Expo control corresponding to Tools. The specific native node that spoke Image is unresolved. The ASTRO home screen renders text and two language buttons and declares no image or Tools label. No app defect reproduced. To isolate the extra stops, disable Tools button in that menu, dismiss it and repeat the same traversal. Record the highlighted element for Image if it persists, the focus location immediately after switching, and the reverse sequence. iOS VoiceOver remains UNVERIFIED.
+
+From apps/mobile, npm.cmd run typecheck passed. A one-off node - smoke check transpiled index.tsx, stubbed native primitives and React state, and checked en/ta/en transitions, button roles, names, exclusive selection and absence of Tools/Image in the app component tree. Native speech and focus observations come from the device tester only.
