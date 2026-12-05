@@ -113,3 +113,11 @@ S0-04 mobile Increment 4, 5 December 2026. PARTIALLY COMPLETED. English/Tamil co
 5 December 2026, S0-04 mobile Increment 4. PARTIALLY COMPLETED. Android launch, bilingual headings, large-text reachability and layout, and TalkBack control and selection announcements passed on the owner's phone. Logical focus order remains unverified; hardware keyboard results and maximum-font confirmation are outstanding. iOS VoiceOver remains unverified. [Device evidence](sprints/sprint-00/TEST_RESULTS.md#s0-04-android-device-results-reported-by-owner).
 
 5 December 2026. S0-04 mobile Increment 4 remains PARTIALLY COMPLETED. Android selection verified for both languages. Expo Go provides a Tools button; Image attribution, reverse traversal and post-switch focus await device observation. Prior Android passes stand. iOS VoiceOver unverified. [TalkBack evidence](sprints/sprint-00/TEST_RESULTS.md#s0-04-android-talkback-selection-and-overlay).
+
+S0-04 Increment 4. Tools-disabled TalkBack observation recorded; swipe navigation remains unverified. [Device evidence](sprints/sprint-00/TEST_RESULTS.md#s0-04-android-talkback-selection-and-overlay).
+
+S0-04 Increment 4. Android tester reached Tamil and selected English by TalkBack swipe with Tools disabled. Exact traversal order and focus after activation remain open. [Device evidence](sprints/sprint-00/TEST_RESULTS.md#s0-04-android-talkback-selection-and-overlay).
+
+S0-04 Increment 4, Android TalkBack (Tools disabled). User-verified PASS: immediately after selecting Tamil, focus stayed on the Tamil button. Exact reverse traversal order remains unverified. Earlier passes stand; iOS VoiceOver remains unverified.
+
+S0-04 mobile Increment 4. Android reverse traversal passed for both tested left swipes from selected Tamil through English to the Tamil heading. Post-switch focus retention was previously verified. Exact maximum-font setting and hardware keyboard testing remain unconfirmed; iOS VoiceOver remains unverified.
