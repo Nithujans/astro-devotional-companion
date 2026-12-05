@@ -205,3 +205,25 @@ The [candidate manifest](../../decisions/ephemeris-candidates.json) records exac
 5 December 2026. S0-12. Static JSON checks verified case identity, leap-table epoch offset and expiry, four AI dispositions, thresholds, unresolved remote ID and execution/approval gates. No request submitted or numerical case run. [Reviewer evidence](../../decisions/DECISION_REGISTER.md#s0-12-dated-ai-technical-review).
 
 5 December 2026, S0-04 mobile Increment 3. From apps/mobile: npm.cmd run typecheck and npm.cmd run config:public passed. With EXPO_OFFLINE=1 and EXPO_NO_TELEMETRY=1, npm.cmd run export:android bundled 710 modules and npm.cmd run export:ios bundled 709. A Node component-logic smoke check transpiled the actual entry point with TypeScript, stubbed native components and state, invoked both buttons and verified headings and selected states for English to Tamil to English. No native compilation, device execution or assistive-technology test was performed.
+
+### S0-04 mobile Increment 4 accessibility verification
+
+5 December 2026. FR-12.1, FR-32.2 and FR-32.4, current plan v1.3. Commands run from apps/mobile using existing dependencies.
+
+- npm.cmd run start -- --go --lan --port 8081 started Metro on the host Wi-Fi address in Expo Go mode. Expo network lookup and telemetry were disabled. Host LAN GET /status returned packager-status:running. GET / with expo-platform: android and Accept: application/expo+json returned an SDK 58 manifest; GET of launchAsset.url returned HTTP 200 (3,903,288 bytes).
+- npm.cmd run typecheck, npm.cmd run typecheck -- --noUnusedLocals --noUnusedParameters --noImplicitReturns, and npm.cmd run config:public passed. npm.cmd pkg get scripts.lint returned an empty object. Mobile has no configured lint task.
+- One-off node - component smoke check transpiled index.tsx, stubbed native components and React state, invoked both controls and checked English/Tamil headings against web resources, visible and accessible names, button roles, unique selected state and 48-unit minimum height. All assertions passed. Native layout, speech and focus require observation.
+- Android physical phone: USER VERIFICATION REQUIRED. On the same Wi-Fi, scan the Metro QR in Expo Go. Record Android and Expo Go versions, switching both ways, button reachability and Tamil clipping at largest system font size, TalkBack swipe order, exact announcements and activation. Record hardware keyboard focus and activation if available, otherwise mark untested.
+- iOS: UNVERIFIED. No iOS native execution, enlarged-text observation or VoiceOver evidence supplied. No native build or deployment in this increment.
+
+**Android physical-device evidence, 5 December 2026.** Reviewed 12 timestamped frames from the owner's 12.99-second Expo Go recording. At 0.5 s the heading is Devotional companion and English is highlighted. At 1.6 s the heading is பக்தித் துணை and தமிழ் is highlighted. At 3.7 s the English heading and highlight return. Both labels fit at the demonstrated size. The developer menu shows project SDK 58.0.0. Android OS and Expo Go client versions were not established. The decoded PCM audio yielded 191,983 samples with peak amplitude zero. TalkBack speech, keyboard navigation and the system's maximum font setting require separate observations. iOS VoiceOver remains UNVERIFIED. No reproducible application defect identified. No source changes or application test rerun for this evidence update.
+
+### S0-04 Android accessibility recheck
+
+5 December 2026. The submitted form contained answer choices only. No additional phone result, keyboard availability or defect was reported. The earlier recording confirms both language transitions and button visibility at the recorded size. Maximum-font Tamil readability and button reachability, spoken names and selected state for both buttons, focus after switching and hardware keyboard behavior remain unverified. iOS VoiceOver remains UNVERIFIED.
+
+From apps/mobile, npm.cmd run typecheck and npm.cmd run config:public passed (SDK 58). Offline npm.cmd run export:android succeeded (710 modules). A one-off node - component check exercised en/ta/en with stubbed native controls and state. It verified both translated headings, explicit names, button roles, exclusive selection, heading/English/Tamil component order, ScrollView, wrapping buttons, minimum 48-unit height and text scaling without line limits. Native traversal, speech and maximum-font rendering still require device evidence. No application change was made in this recheck.
+
+### S0-04 Android device results reported by owner
+
+5 December 2026. Physical Android phone, Expo Go. Owner-reported PASS for app launch, English heading, Tamil heading after switching, both buttons reachable at the tested large system text size, TalkBack announcing both controls and the selected language, and absence of clipping, overlap or inaccessible controls. The exact font setting and spoken wording were not supplied. Logical focus order is explicitly NOT VERIFIED. Physical keyboard testing was not reported. iOS VoiceOver remains UNVERIFIED. Documentation-only intake; no application change or automated suite rerun.

@@ -103,3 +103,11 @@ S0-12 provenance checkpoint, 4 December 2026. Candidate dependency graph and bun
 5 December 2026. S0-12. Dated AI dispositions recorded: time REVISE, frame and tolerance ACCEPT, remote solution UNRESOLVED. B03 remains open for accountable adoption, runtime evidence, counsel and owner route approval. [Reviewer evidence](decisions/DECISION_REGISTER.md#s0-12-dated-ai-technical-review).
 
 5 December 2026. S0-04 mobile follow-up Increment 3 completed. The Android/iOS home screen switches between English and Tamil using the existing web titles. The selected language lasts for the current session. Next proposed Increment 4 is device accessibility verification of this screen with large text and a screen reader.
+
+S0-04 mobile Increment 4, 5 December 2026. PARTIALLY COMPLETED. English/Tamil controls have explicit accessible names. Android Expo Go development server and component checks passed on the host. Physical Android interaction, large text, focus and TalkBack: USER VERIFICATION REQUIRED. iOS device and VoiceOver: UNVERIFIED. Phase 1A remains gated.
+
+5 December 2026. S0-04 mobile Increment 4 remains PARTIALLY COMPLETED. Android owner recording confirms Expo Go displayed ASTRO and switched English to Tamil and back. Both buttons remained visible at the recorded font setting. Maximum-font reachability, TalkBack and keyboard focus remain unverified; iOS VoiceOver remains unverified.
+
+5 December 2026. S0-04 mobile Increment 4 remains PARTIALLY COMPLETED. Android component and bundle recheck passed; outstanding device observations are listed in the [test record](sprints/sprint-00/TEST_RESULTS.md#s0-04-android-accessibility-recheck). Phase 1A remains gated.
+
+5 December 2026, S0-04 mobile Increment 4. PARTIALLY COMPLETED. Android launch, bilingual headings, large-text reachability and layout, and TalkBack control and selection announcements passed on the owner's phone. Logical focus order remains unverified; hardware keyboard results and maximum-font confirmation are outstanding. iOS VoiceOver remains unverified. [Device evidence](sprints/sprint-00/TEST_RESULTS.md#s0-04-android-device-results-reported-by-owner).

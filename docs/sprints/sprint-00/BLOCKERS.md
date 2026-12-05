@@ -77,3 +77,7 @@ B03 · 5 December public-proposal follow-up. Epoch/target/centre are now propose
 5 December 2026. S0-12. Dated AI dispositions recorded: time REVISE, frame and tolerance ACCEPT, remote solution UNRESOLVED. B03 remains open for accountable adoption, runtime evidence, counsel and owner route approval. [Reviewer evidence](../../decisions/DECISION_REGISTER.md#s0-12-dated-ai-technical-review).
 
 5 December 2026. Owner directed application development to proceed independently of astronomer verification. S0-12 sign-off is deferred. Public-case execution, provider/licensing approval, TC-REF-01 validation and Phase 1A approval remain open.
+
+5 December 2026, S0-04 mobile Increment 4. Device tester to report largest-font layout, TalkBack speech/selection/focus and hardware keyboard result or availability. No new observation supplied. iOS VoiceOver requires a separate device or simulator check. [Test record](TEST_RESULTS.md#s0-04-android-accessibility-recheck).
+
+5 December 2026, S0-04 mobile Increment 4. PARTIALLY COMPLETED. Android launch, bilingual headings, large-text reachability and layout, and TalkBack control and selection announcements passed on the owner's phone. Logical focus order remains unverified; hardware keyboard results and maximum-font confirmation are outstanding. iOS VoiceOver remains unverified. [Device evidence](TEST_RESULTS.md#s0-04-android-device-results-reported-by-owner).

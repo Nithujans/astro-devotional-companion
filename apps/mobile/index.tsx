@@ -24,6 +24,7 @@ function App() {
               <Pressable
                 key={option.id}
                 accessibilityRole="button"
+                accessibilityLabel={option.label}
                 accessibilityLanguage={option.id}
                 accessibilityState={{ selected }}
                 onPress={() => setLanguage(option)}
