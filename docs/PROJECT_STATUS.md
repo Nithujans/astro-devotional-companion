@@ -1,5 +1,7 @@
 # ASTRO project status
 
+**Current public-case checkpoint, 5 December 2026.** The four outstanding public-case artifacts were retrieved and coverage metadata verified. Six candidate wheels now match PyPI digests. The proposed public case remains unexecuted. [Manifest](decisions/ephemeris-candidates.json).
+
 **4 December 2026.** The owner excluded Swiss Ephemeris from the product and directed server-side Skyfield/JPL work. Artifact versions, hashes, rights and the first public comparison remain pending. [Decision and comparison criteria](decisions/DECISION_REGISTER.md#s0-12-server-side-ephemeris-decision)
 
 
@@ -89,3 +91,15 @@ S0-12 provenance checkpoint, 4 December 2026. Candidate dependency graph and bun
 5 December 2026 · S0-12 remains PARTIAL. Five candidate wheel checksums match PyPI. NumPy, DE440s and two external time files remain UNCONFIRMED. Epoch validation is BLOCKED. [Retry evidence](decisions/ephemeris-candidates.json).
 
 5 December 2026 · S0-12 public proposal and targeted retry PARTIAL. Proposed 2025-01-01T00:00:00Z, Moon 301 from Earth geocentre 399. Publisher digests, target-pair coverage and epoch-specific time-table text checked. Curl and Node retries failed on DNS; four local artifacts and actual SPK metadata remain unverified. Counsel and owner approval responsibilities recorded; B03 remains OPEN. Calculations unrun, dependencies uninstalled, changes uncommitted. [Review record](decisions/DECISION_REGISTER.md#public-epoch-proposal-and-targeted-retry--5-december-2026).
+
+5 December 2026 · S0-07 synthetic M03 comparison harness completed. All 23 focused cases and 88 backend tests passed. S0-07 independent profiles, S0-12 rights and provider approval, TC-REF-01 validation and Phase 1A remain gated. [Verification](sprints/sprint-00/TEST_RESULTS.md#m03-synthetic-comparison-verification).
+
+5 December 2026, S0-12 provenance recheck. Fresh official downloads reproduced all four pinned byte counts and local SHA-256 values. NumPy matched the recorded PyPI SHA-256 and DE440s matched the recorded NAIF MD5. Publisher checksums for the time tables remain unconfirmed. The kernel segments and both time tables cover the proposed epoch. B03 remains OPEN for runtime compatibility, astronomy review, counsel disposition and dated owner route approval. [Verification](sprints/sprint-00/TEST_RESULTS.md#s0-12-four-artifact-provenance-recheck).
+
+5 December 2026. S0-12 public-case configuration desk review complete. B03 remains OPEN. Astronomy lead to sign off time conversion, fixed-frame geometry and diagnostic tolerance; runtime evidence, counsel and owner dispositions remain pending. [Review and acceptance evidence](decisions/DECISION_REGISTER.md#s0-12-public-case-configuration-review).
+
+5 December 2026, S0-12. B03 open. All four astronomy-lead dispositions await a dated evidence reference. Runtime, licensing and owner approval remain open. [Disposition intake](decisions/DECISION_REGISTER.md#s0-12-astronomy-lead-disposition-intake).
+
+5 December 2026. S0-12. Dated AI dispositions recorded: time REVISE, frame and tolerance ACCEPT, remote solution UNRESOLVED. B03 remains open for accountable adoption, runtime evidence, counsel and owner route approval. [Reviewer evidence](decisions/DECISION_REGISTER.md#s0-12-dated-ai-technical-review).
+
+5 December 2026. S0-04 mobile follow-up Increment 3 completed. The Android/iOS home screen switches between English and Tamil using the existing web titles. The selected language lasts for the current session. Next proposed Increment 4 is device accessibility verification of this screen with large text and a screen reader.

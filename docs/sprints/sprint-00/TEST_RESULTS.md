@@ -1,5 +1,7 @@
 # Batch A verification · 30 November 2026
 
+**Current public-case checkpoint, 5 December 2026.** Ran curl.exe --proto =https --fail --silent --show-error --connect-timeout 10 --max-time 65 URL against each of four manifest URLs. All returned exit 0 on attempt one. Used Python hashlib, zipfile and struct in memory to inspect sizes, digests, notice files and SPK summary descriptors. Checked IERS epoch rows and bulletin text. No artifact was installed or retained. All four outstanding files were retrieved on 5 December 2026. NumPy 2.3.5 matches PyPI SHA-256. DE440s matches NAIF MD5; its SHA-256 is local. Both time-table SHA-256 values are local only. The Moon (301) and Earth (399) type-2 J2000 segments relative to barycentre 3 cover 2025-01-01. UT1 records for MJD 60676 and 60677 and the effective leap offset of 37 seconds cover the proposed instant. The inertial geocentric case uses no rotating surface observer.
+
 Tested with Docker Compose v5.0.1 on Windows against the development example.
 
 | Check | Result |
@@ -171,3 +173,35 @@ Both export commands used --dev and separate output directories. The metadata ch
 Artifact check used curl.exe with HTTPS-only redirects, --fail, --connect-timeout 10 and --max-time 55 for the four permitted artifacts and their publisher metadata. All four artifact requests returned exit 28 with DNS-resolution timeout. A separate Node fetch attempt with a 15-second abort deadline returned getaddrinfo ENOTFOUND for all four hosts. No complete artifact bytes were available to hash or inspect. The first automatic approval review timed out before execution; the permitted approval retry launched the curl checks.
 
 Official pages were separately inspected for the exact NumPy SHA-256, DE440s MD5 and Moon/Earth published intervals, EOP MJD 60676.00 and 60677.00 records and flags, and leap-table offset/expiry. Publisher-text checks passed for the proposed epoch. Local byte checks, SPK metadata checks and runtime compatibility remain BLOCKED/UNTESTED as recorded in the manifest. No provider, Horizons query or dependency installation ran. Pre-apply checks passed for manifest JSON, epoch/target/centre/status invariants, the four selected retry records, preservation of the other five wheel records, seven staged file hashes, append-only Markdown, link syntax, whitespace and unchanged dependency manifest/lock hashes. Post-apply Git and hash checks are required before reporting completion.
+
+### M03 synthetic comparison verification
+
+5 December 2026. Used the existing local Docker image with networking disabled, a read-only backend mount and no dependency installation. From the repository root, the following PowerShell commands reproduce the checks.
+
+```powershell
+$backend = (Resolve-Path apps/backend).Path
+$runner = @('run','--rm','--pull','never','--network','none','--mount',"type=bind,source=$backend,target=/work,readonly",'-w','/work','astro-s0-manifest-check')
+docker @runner python -m pytest -p no:cacheprovider -q tests/golden/test_synthetic_comparison.py
+docker @runner python -m pytest -p no:cacheprovider -q tests/golden
+docker @runner python -m pytest -p no:cacheprovider -q
+docker @runner ruff check --no-cache tests/golden
+docker @runner ruff format --no-cache --check tests/golden/synthetic_comparison.py tests/golden/test_synthetic_comparison.py
+docker @runner mypy --cache-dir /tmp/mypy tests/golden/synthetic_comparison.py
+git diff --check
+```
+
+Executed the six container commands sequentially in one offline container. Pytest passed 23 focused, 27 golden (including four existing regressions), and 88 backend tests. Ruff lint passed, both new files passed formatting, and mypy passed for the harness. Synthetic fixtures exercise wraparound, inclusive boundaries, values just outside each limit, invalid longitudes, UTC and convention mismatches, configurable limits and repeatability under reduced decimal precision. These checks establish comparison behaviour only. Independent astronomical accuracy remains unverified.
+
+### S0-12 four-artifact provenance recheck
+
+5 December 2026. For each pinned URL the local verifier ran `curl.exe --proto =https --fail --silent --show-error --connect-timeout 8 --max-time 75 --retry 1 --retry-max-time 85 --output <temporary-file> <official-url>`. All four returned 0. Python standard-library checks counted and hashed complete bytes, parsed the little-endian DAF/SPK summaries and inspected fixed-width EOP and leap-table rows. The initial sandbox Python invocation failed before retrieval because its standard library was unavailable. The approved host run completed and temporary artifact directories were removed.
+
+The [candidate manifest](../../decisions/ephemeris-candidates.json) records exact digests, sources and sizes in the artifact entries and provenance recheck. All four size/hash pairs matched their previous snapshots. Moon 301 and Earth 399 each use centre 3, J2000 frame 1 and SPK type 2, with ET interval -4734072000 to 4735368000 seconds from J2000. This spans the proposed 2025-01-01 UTC epoch. At MJD 60676 and 60677 both Bulletin A polar motion and UT1 flags were I and the Bulletin B UT1 values were populated. The effective leap row gives TAI minus UTC of 37 seconds; Bulletin 72 expires 2027-06-28. Time data have no independently established publisher digests. Manifest assertions checked sizes, digests, epoch evidence and open execution/owner gates. The review inspected metadata only. No dependency was installed or public case executed.
+
+5 December 2026. S0-12 configuration desk review. Python standard-library JSON assertions passed for the draft request parameters, single UTC epoch, both SPK descriptors, two tolerances and all five manifest gate values. Case BLOCKED, proposal awaiting review, calculation unexecuted, counsel and owner pending. No numerical comparison performed. [Detailed review](../../decisions/DECISION_REGISTER.md#s0-12-public-case-configuration-review).
+
+5 December 2026, S0-12. PowerShell ConvertFrom-Json assertions passed for blocked case, proposed configuration, unexecuted calculation, unsubmitted request, runtime limitation and pending counsel/owner dispositions. [Disposition intake](../../decisions/DECISION_REGISTER.md#s0-12-astronomy-lead-disposition-intake).
+
+5 December 2026. S0-12. Static JSON checks verified case identity, leap-table epoch offset and expiry, four AI dispositions, thresholds, unresolved remote ID and execution/approval gates. No request submitted or numerical case run. [Reviewer evidence](../../decisions/DECISION_REGISTER.md#s0-12-dated-ai-technical-review).
+
+5 December 2026, S0-04 mobile Increment 3. From apps/mobile: npm.cmd run typecheck and npm.cmd run config:public passed. With EXPO_OFFLINE=1 and EXPO_NO_TELEMETRY=1, npm.cmd run export:android bundled 710 modules and npm.cmd run export:ios bundled 709. A Node component-logic smoke check transpiled the actual entry point with TypeScript, stubbed native components and state, invoked both buttons and verified headings and selected states for English to Tamil to English. No native compilation, device execution or assistive-technology test was performed.

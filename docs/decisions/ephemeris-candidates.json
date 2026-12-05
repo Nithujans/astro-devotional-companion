@@ -106,7 +106,6 @@
       "name": "numpy",
       "version": "2.3.5",
       "release": "https://pypi.org/pypi/numpy/2.3.5/json",
-      "unresolved": "DNS resolution failed; complete local artifact unavailable",
       "filename": "numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
       "index_sha256": "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28",
       "license": "BSD-3-Clause plus bundled notices; exact archive review pending",
@@ -114,13 +113,17 @@
       "url": "https://files.pythonhosted.org/packages/b6/23/2a1b231b8ff672b4c450dac27164a8b2ca7d9b7144f9c02d2396518352eb/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
       "retry": {
         "date": "2026-12-05",
-        "status": "UNCONFIRMED",
-        "attempts": 2,
-        "curl_exit": 28,
-        "curl_error": "curl: (28) Resolving timed out after 10001 milliseconds",
-        "node_error": "Error: getaddrinfo ENOTFOUND files.pythonhosted.org",
-        "local_bytes_verified": false,
-        "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+        "status": "MATCHED_INDEX_SHA256",
+        "attempts": 1,
+        "curl_exit": 0,
+        "received_bytes": 16606086,
+        "received_sha256": "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28",
+        "notice_files": {
+          "numpy/_core/include/numpy/random/LICENSE.txt": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+          "numpy/ma/LICENSE": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+          "numpy/random/LICENSE.md": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+          "numpy-2.3.5.dist-info/LICENSE.txt": "2046a3130e50b11c01659b3a0d963e6ae0b7436ff8e89cbcfd9e87bc6112d595"
+        }
       },
       "retry_history": [
         {
@@ -128,6 +131,16 @@
           "status": "UNCONFIRMED",
           "attempts": 2,
           "curl_exit": 28
+        },
+        {
+          "date": "2026-12-05",
+          "status": "UNCONFIRMED",
+          "attempts": 2,
+          "curl_exit": 28,
+          "curl_error": "curl: (28) Resolving timed out after 10001 milliseconds",
+          "node_error": "Error: getaddrinfo ENOTFOUND files.pythonhosted.org",
+          "local_bytes_verified": false,
+          "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
         }
       ],
       "publisher_digest_review": {
@@ -135,10 +148,12 @@
         "source": "https://pypi.org/project/numpy/2.3.5/",
         "status": "PUBLISHER_SHA256_RECONFIRMED",
         "matches_recorded_index_sha256": true,
-        "artifact_sha256_comparison": "BLOCKED_MISSING_BYTES",
+        "artifact_sha256_comparison": "MATCHED",
         "attestation": "PyPI displays Trusted Publishing provenance; attestation not independently verified.",
-        "archive_notice_review": "BLOCKED_MISSING_WHEEL"
-      }
+        "archive_notice_review": "Four notice members identified and hashed; legal disposition pending"
+      },
+      "bytes": 16606086,
+      "calculated_sha256": "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28"
     },
     {
       "name": "certifi",
@@ -222,27 +237,42 @@
   "kernel": {
     "name": "DE440s",
     "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
-    "coverage": "Publisher summary includes Moon 301 and Earth 399 relative to Earth-Moon barycenter 3; ET 1849-12-26T00:00:00 to 2150-01-22T00:00:00. Local SPK metadata unread.",
+    "coverage": "Publisher summary includes Moon 301 and Earth 399 relative to Earth-Moon barycenter 3; ET 1849-12-26T00:00:00 to 2150-01-22T00:00:00. Local summary records confirm both segments.",
     "publisher_sha256": null,
-    "unresolved": "DNS resolution failed; complete local artifact unavailable",
     "expected_bytes": 32726016,
     "publisher_md5": "3917ee56769db332790c751e2168843d",
     "checksum_source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/aa_checksums.txt",
     "retry": {
       "date": "2026-12-05",
-      "status": "UNCONFIRMED",
-      "attempts": 2,
-      "curl_exit": 28,
-      "curl_error": "curl: (28) Resolving timed out after 10004 milliseconds",
-      "node_error": "Error: getaddrinfo ENOTFOUND naif.jpl.nasa.gov",
-      "local_bytes_verified": false,
-      "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+      "status": "MATCHED_PUBLISHER_MD5",
+      "attempts": 1,
+      "curl_exit": 0,
+      "received_bytes": 32726016,
+      "received_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+      "segments_ET_seconds_J2000": [
+        [
+          -4734072000,
+          4735368000,
+          301,
+          3,
+          1,
+          2
+        ],
+        [
+          -4734072000,
+          4735368000,
+          399,
+          3,
+          1,
+          2
+        ]
+      ]
     },
     "publisher_coverage": {
       "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/aa_summaries.txt",
       "start": "1849-12-26",
       "end": "2150-01-22",
-      "local_segment_check": "BLOCKED_MISSING_SPK",
+      "local_segment_check": "VERIFIED_METADATA_ONLY",
       "review_date": "2026-12-05",
       "time_scale": "ET",
       "target_center_pairs": [
@@ -256,7 +286,7 @@
         ]
       ],
       "proposed_epoch_within_published_interval": true,
-      "local_frame_and_segment_type": "UNCONFIRMED"
+      "local_frame_and_segment_type": "J2000 (1), SPK type 2"
     },
     "retry_history": [
       {
@@ -264,15 +294,28 @@
         "status": "UNCONFIRMED",
         "attempts": 2,
         "curl_exit": 28
+      },
+      {
+        "date": "2026-12-05",
+        "status": "UNCONFIRMED",
+        "attempts": 2,
+        "curl_exit": 28,
+        "curl_error": "curl: (28) Resolving timed out after 10004 milliseconds",
+        "node_error": "Error: getaddrinfo ENOTFOUND naif.jpl.nasa.gov",
+        "local_bytes_verified": false,
+        "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
       }
     ],
     "publisher_digest_review": {
       "date": "2026-12-05",
       "source": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/aa_checksums.txt",
       "status": "PUBLISHER_MD5_RECONFIRMED",
-      "artifact_md5_comparison": "BLOCKED_MISSING_BYTES",
+      "artifact_md5_comparison": "MATCHED",
       "publisher_sha256": "Not established from the consulted publisher sources"
-    }
+    },
+    "bytes": 32726016,
+    "calculated_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+    "calculated_md5": "3917ee56769db332790c751e2168843d"
   },
   "external_time_sources": [
     {
@@ -280,18 +323,20 @@
       "url": "https://maia.usno.navy.mil/ser7/finals2000A.all",
       "coverage": "1973 onward; latest measured and predicted endpoints unverified",
       "update": "Refresh before prediction expiry. Pin dated snapshot and flags.",
-      "bytes": null,
-      "calculated_sha256": null,
+      "bytes": 3781808,
+      "calculated_sha256": "e39100e6c73bfac1c56ec81cf08152f39bad973947b320a21edaa6ae38a7c4cb",
       "publisher_sha256": null,
       "retry": {
         "date": "2026-12-05",
-        "status": "UNCONFIRMED",
-        "attempts": 2,
-        "curl_exit": 28,
-        "curl_error": "curl: (28) Resolving timed out after 10004 milliseconds",
-        "node_error": "Error: getaddrinfo ENOTFOUND maia.usno.navy.mil",
-        "local_bytes_verified": false,
-        "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+        "status": "LOCAL_HASH_ONLY",
+        "attempts": 1,
+        "curl_exit": 0,
+        "received_bytes": 3781808,
+        "received_sha256": "e39100e6c73bfac1c56ec81cf08152f39bad973947b320a21edaa6ae38a7c4cb",
+        "epoch_rows_mjd": [
+          60676,
+          60677
+        ]
       },
       "retry_history": [
         {
@@ -299,27 +344,36 @@
           "status": "UNCONFIRMED",
           "attempts": 2,
           "curl_exit": 28
+        },
+        {
+          "date": "2026-12-05",
+          "status": "UNCONFIRMED",
+          "attempts": 2,
+          "curl_exit": 28,
+          "curl_error": "curl: (28) Resolving timed out after 10004 milliseconds",
+          "node_error": "Error: getaddrinfo ENOTFOUND maia.usno.navy.mil",
+          "local_bytes_verified": false,
+          "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
         }
       ],
-      "unresolved": "DNS resolution failed; complete local artifact unavailable",
       "publisher_checksum_review": {
         "status": "NO_CHECKSUM_ESTABLISHED_FROM_CONSULTED_SOURCE",
-        "calculated_sha256": null,
+        "calculated_sha256": "e39100e6c73bfac1c56ec81cf08152f39bad973947b320a21edaa6ae38a7c4cb",
         "source": "https://maia.usno.navy.mil/ser7/finals2000A.all"
       },
       "epoch_validity_review": {
         "date": "2026-12-05",
-        "basis": "Publisher text viewed through web tool; complete local bytes unavailable",
+        "basis": "Publisher text and fresh official HTTPS snapshot inspected at the proposed epoch",
         "utc_epoch": "2025-01-01T00:00:00Z",
-        "mjd_utc": 60676.0,
+        "mjd_utc": 60676,
         "bulletin_a_polar_motion_flag": "I",
         "bulletin_a_ut1_flag": "I",
         "bulletin_a_ut1_minus_utc_seconds": 0.0462673,
         "bulletin_b_ut1_minus_utc_seconds": 0.0463221,
-        "next_day_mjd_utc": 60677.0,
+        "next_day_mjd_utc": 60677,
         "format_source": "https://maia.usno.navy.mil/ser7/readme.finals2000A",
         "conclusion": "Epoch record and next-day record present; A flags are IERS values rather than predictions. B final columns populated.",
-        "local_snapshot_validity": "BLOCKED_MISSING_BYTES"
+        "local_snapshot_validity": "EPOCH_METADATA_VERIFIED"
       }
     },
     {
@@ -327,18 +381,21 @@
       "url": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat",
       "coverage": "1972 onward; Bulletin 72 July 2026; expires 2027-06-28",
       "update": "Review Bulletin C and expiry.",
-      "bytes": null,
-      "calculated_sha256": null,
+      "bytes": 1352,
+      "calculated_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
       "publisher_sha256": null,
       "retry": {
         "date": "2026-12-05",
-        "status": "UNCONFIRMED",
-        "attempts": 2,
-        "curl_exit": 28,
-        "curl_error": "curl: (28) Resolving timed out after 10005 milliseconds",
-        "node_error": "Error: getaddrinfo ENOTFOUND hpiers.obspm.fr",
-        "local_bytes_verified": false,
-        "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
+        "status": "LOCAL_HASH_ONLY",
+        "attempts": 1,
+        "curl_exit": 0,
+        "received_bytes": 1352,
+        "received_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+        "epoch_evidence": [
+          "#  Updated through IERS Bulletin 72 issued in July 2026",
+          "#  File expires on 28 June 2027",
+          "57754.0    1  1 2017       37"
+        ]
       },
       "retry_history": [
         {
@@ -346,26 +403,109 @@
           "status": "UNCONFIRMED",
           "attempts": 1,
           "curl_exit": 35
+        },
+        {
+          "date": "2026-12-05",
+          "status": "UNCONFIRMED",
+          "attempts": 2,
+          "curl_exit": 28,
+          "curl_error": "curl: (28) Resolving timed out after 10005 milliseconds",
+          "node_error": "Error: getaddrinfo ENOTFOUND hpiers.obspm.fr",
+          "local_bytes_verified": false,
+          "evidence": "Official HTTPS retrieval through curl and Node fetch; DNS failures. Publisher text reviewed separately through web tool."
         }
       ],
-      "unresolved": "DNS resolution failed; complete local artifact unavailable",
       "publisher_checksum_review": {
         "status": "NO_CHECKSUM_ESTABLISHED_FROM_CONSULTED_SOURCE",
-        "calculated_sha256": null,
+        "calculated_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
         "source": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat"
       },
       "epoch_validity_review": {
         "date": "2026-12-05",
-        "basis": "Publisher text viewed through web tool; complete local bytes unavailable",
+        "basis": "Publisher text and fresh official HTTPS snapshot inspected at the proposed epoch",
         "updated_through": "IERS Bulletin 72, July 2026",
         "expires": "2027-06-28",
         "tai_minus_utc_seconds_at_proposed_epoch": 37,
         "effective_from": "2017-01-01",
         "covers_proposed_epoch": true,
-        "local_snapshot_validity": "BLOCKED_MISSING_BYTES"
+        "local_snapshot_validity": "EPOCH_METADATA_VERIFIED"
       }
     }
   ],
+  "provenance_recheck": {
+    "date": "2026-12-05",
+    "method": "Fresh official HTTPS bytes, one retry maximum. Publisher digest comparisons use the independently sourced values already recorded above. Time-file hashes identify local snapshots only.",
+    "artifacts": {
+      "numpy": {
+        "bytes": 16606086,
+        "local_sha256": "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28",
+        "matches_previous_snapshot": true,
+        "matches_pypi_sha256": true
+      },
+      "DE440s": {
+        "bytes": 32726016,
+        "local_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+        "matches_previous_snapshot": true,
+        "local_md5": "3917ee56769db332790c751e2168843d",
+        "matches_naif_md5": true,
+        "segments_ET_seconds_J2000": [
+          [
+            -4734072000.0,
+            4735368000.0,
+            301,
+            3,
+            1,
+            2
+          ],
+          [
+            -4734072000.0,
+            4735368000.0,
+            399,
+            3,
+            1,
+            2
+          ]
+        ]
+      },
+      "finals2000A.all": {
+        "bytes": 3781808,
+        "local_sha256": "e39100e6c73bfac1c56ec81cf08152f39bad973947b320a21edaa6ae38a7c4cb",
+        "matches_previous_snapshot": true,
+        "epoch_rows": [
+          [
+            60676,
+            "I",
+            "I",
+            0.0462673,
+            0.0463221
+          ],
+          [
+            60677,
+            "I",
+            "I",
+            0.046404,
+            0.0464717
+          ]
+        ]
+      },
+      "Leap_Second.dat": {
+        "bytes": 1352,
+        "local_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+        "matches_previous_snapshot": true,
+        "bulletin_expiry": [
+          "#  Updated through IERS Bulletin 72 issued in July 2026",
+          "#  File expires on 28 June 2027"
+        ],
+        "effective_row_at_mjd_60676": [
+          "57754.0",
+          "1",
+          "1",
+          "2017",
+          "37"
+        ]
+      }
+    }
+  },
   "public_epoch_check": {
     "status": "BLOCKED",
     "proposal_status": "PROPOSED_AWAITING_REVIEW",
@@ -383,10 +523,10 @@
     "observable": "Geometric geocentric tropical ecliptic longitude in the fixed J2000 ecliptic, derived from same-epoch Moon-minus-Earth vector",
     "reference_frame": "ICRF vector rotated to Horizons IAU76/80 J2000 ecliptic with fixed obliquity 84381.448 arcseconds",
     "corrections": "Geometric; light-time, stellar aberration, atmospheric refraction and surface-site corrections excluded by proposal",
-    "epoch_handling": "UTC to TAI/TT/TDB conversion to be reviewed and performed only after approvals; kernel independent variable is TDB",
+    "epoch_handling": "Proposed revised profile: pinned IERS leap table, TAI + 32.184 s to TT, Skyfield 1.53 timelib.tdb_minus_tt with two-part Julian date to DE440s. Actual outputs await an authorized run.",
     "earth_orientation": "UT1 and polar-motion values inventoried for provenance; proposed inertial geocentric observable does not use a rotating surface observer",
     "sidereal_output": "Outside this initial proposed public case",
-    "horizons_request_status": "NOT_SUBMITTED; exact request and UTC/TDB input semantics await astronomy review",
+    "horizons_request_status": "Draft single-epoch vector request, not submitted. Verify returned timescale and target/centre/frame headers before comparing.",
     "horizons_settings_proposed": {
       "COMMAND": "301",
       "CENTER": "500@399",
@@ -394,14 +534,21 @@
       "REF_SYSTEM": "ICRF",
       "REF_PLANE": "ECLIPTIC",
       "VEC_CORR": "NONE",
-      "OUT_UNITS": "KM-S"
+      "OUT_UNITS": "KM-S",
+      "TIME_TYPE": "UT",
+      "TLIST": "2025-01-01 00:00:00",
+      "TLIST_TYPE": "CAL",
+      "VEC_TABLE": "2",
+      "CSV_FORMAT": "YES",
+      "OBJ_DATA": "NO",
+      "MAKE_EPHEM": "YES"
     },
     "tolerances_degrees": {
       "engine_to_underlying_ephemeris": 0.001,
       "horizons_residual_initial": 0.01
     },
     "calculation_executed": false,
-    "reason": "Public proposal recorded. Four local artifacts, SPK segment/frame verification, platform compatibility, counsel disposition and owner artifact-route approval remain outstanding.",
+    "reason": "Required segments and time-table rows verified for proposed epoch. Runtime compatibility, astronomy configuration review, legal disposition and owner artifact-route approval remain pending.",
     "review_owners": {
       "configuration": "Astronomy lead",
       "artifact_integrity": "Engineering lead",
@@ -410,6 +557,18 @@
     },
     "counsel_status": "PENDING",
     "owner_route_approval": "PENDING",
-    "owner_direction": "Skyfield/JPL server direction recorded on 4 December; artifact-specific approval pending"
+    "owner_direction": "Skyfield/JPL server direction recorded on 4 December; artifact-specific approval pending",
+    "technical_review": {
+      "date": "2026-12-05",
+      "role": "ASTRO technical astronomy reviewer (AI)",
+      "dispositions": {
+        "time_conversion": "REVISE",
+        "frame": "ACCEPT",
+        "diagnostic_tolerance": "ACCEPT",
+        "ephemeris_version": "UNRESOLVED"
+      },
+      "evidence": "DECISION_REGISTER.md#s0-12-dated-ai-technical-review",
+      "remote_solution_id": null
+    }
   }
 }

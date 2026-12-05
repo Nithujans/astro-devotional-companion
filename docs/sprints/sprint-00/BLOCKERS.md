@@ -1,5 +1,7 @@
 # Sprint 0 blockers
 
+**Current public-case checkpoint, 5 December 2026.** B03 update: byte retrieval resolved. External SHA-256 evidence remains unconfirmed for DE440s and both time files. Runtime compatibility, astronomy review, counsel and owner approval remain outstanding. B02, M03 accuracy and Phase 1A remain gated.
+
 | Item | Dependency and evidence needed | Responsible role | Impact |
 |---|---|---|---|
 | B01 | RESOLVED 2 December 2026. Verified the [corrected report](../../project/ASTRO_Corrected_Project_Understanding_Report.md) against the v1.3 delivery baseline. | Project owner | Document availability closed; substantive SRS issues tracked below |
@@ -65,3 +67,13 @@ B03 remains OPEN. Engineering must authenticate the missing wheel/data artifacts
 B03 · 5 December. NumPy, kernel and Earth-orientation retrieval timed out; leap-second retrieval stopped on TLS error. Exact epoch, applicable data and rights approval still block the public case. B02, M03 accuracy and dependent Phase 1A remain gated.
 
 B03 · 5 December public-proposal follow-up. Epoch/target/centre are now proposed as 2025-01-01T00:00:00Z / Moon 301 / Earth geocentre 399. Astronomy review is pending. Official publisher text supports the interval and time-record checks, while both curl and Node retrieval failed on DNS for NumPy, DE440s and the two time files. Local integrity, actual SPK metadata and platform compatibility remain unverified. Counsel owes exact-artifact and hosted-output rights dispositions; the owner owes dated artifact-route approval. [Routing record](../../decisions/DECISION_REGISTER.md#public-epoch-proposal-and-targeted-retry--5-december-2026).
+
+5 December 2026, S0-12 provenance recheck. Fresh official downloads reproduced all four pinned byte counts and local SHA-256 values. NumPy matched the recorded PyPI SHA-256 and DE440s matched the recorded NAIF MD5. Publisher checksums for the time tables remain unconfirmed. The kernel segments and both time tables cover the proposed epoch. B03 remains OPEN for runtime compatibility, astronomy review, counsel disposition and dated owner route approval. [Verification](TEST_RESULTS.md#s0-12-four-artifact-provenance-recheck).
+
+5 December 2026. S0-12 public-case configuration desk review complete. B03 remains OPEN. Astronomy lead to sign off time conversion, fixed-frame geometry and diagnostic tolerance; runtime evidence, counsel and owner dispositions remain pending. [Review and acceptance evidence](../../decisions/DECISION_REGISTER.md#s0-12-public-case-configuration-review).
+
+5 December 2026, S0-12. B03 open. All four astronomy-lead dispositions await a dated evidence reference. Runtime, licensing and owner approval remain open. [Disposition intake](../../decisions/DECISION_REGISTER.md#s0-12-astronomy-lead-disposition-intake).
+
+5 December 2026. S0-12. Dated AI dispositions recorded: time REVISE, frame and tolerance ACCEPT, remote solution UNRESOLVED. B03 remains open for accountable adoption, runtime evidence, counsel and owner route approval. [Reviewer evidence](../../decisions/DECISION_REGISTER.md#s0-12-dated-ai-technical-review).
+
+5 December 2026. Owner directed application development to proceed independently of astronomer verification. S0-12 sign-off is deferred. Public-case execution, provider/licensing approval, TC-REF-01 validation and Phase 1A approval remain open.

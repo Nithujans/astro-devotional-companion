@@ -1,5 +1,7 @@
 # Sprint 0 board
 
+**Current public-case checkpoint, 5 December 2026.** Public case specification PROPOSED. Four outstanding artifact checks completed; acceptance and execution remain gated. [Evidence](../../decisions/ephemeris-candidates.json).
+
 **S0-12 · 4 December 2026.** Product direction recorded: exclude Swiss Ephemeris and pursue Skyfield/JPL on the server. B03 remains open for artifact and rights evidence. Next, document exact releases, kernel provenance, checksums and permitted use. The public case and TC-REF-01 remain unexecuted for independent comparison. [Acceptance criteria](../../decisions/DECISION_REGISTER.md#s0-12-server-side-ephemeris-decision)
 
 
@@ -107,3 +109,19 @@ S0-12 · 5 December retry PARTIAL. Engineering owns four outstanding byte checks
 5 December 2026. Proposed UTC 2025-01-01T00:00:00Z, Moon 301 from Earth geocentre 399. Four permitted artifact retries failed through curl and Node DNS resolution. Publisher digest entries, Moon/Earth interval coverage and time-table records at the proposed epoch were checked through official HTTPS pages. Local bytes, SPK frame/type, runtime compatibility and counsel/owner dispositions remain outstanding. [Evidence and role routing](../../decisions/DECISION_REGISTER.md#public-epoch-proposal-and-targeted-retry--5-december-2026).
 
 **Next S0-12 provenance follow-up:** Retrieve the four pinned artifacts when official HTTPS access is available, compare publisher digests and inspect SPK/time metadata without installation or calculation. Acceptance requires matched available digests or an explicit evidence gap, target/centre segment metadata, valid pinned time records, counsel's rights disposition and the owner's dated route approval. Keep unresolved items blocked and preserve the current server-side direction.
+
+5 December 2026: owner requested that independent engineering proceed while licensing review is deferred. Prepared and structurally checked an unsubmitted single-epoch Horizons vector request against the manifest. Public comparison, release rights and production approval remain pending. [Horizons API parameters](https://ssd-api.jpl.nasa.gov/doc/horizons.html).
+
+### S0-07 · M03 synthetic comparison harness · 5 December 2026
+
+COMPLETED for synthetic comparisons. Exact circular longitude differences use inclusive configurable D.5 limits. Incomplete or incompatible metadata yields a field-level failure before arithmetic. All 23 focused cases and 88 backend tests passed. Independent profile collection, TC-REF-01, S0-12 rights and provider approval, and Phase 1A remain gated. See [test evidence](TEST_RESULTS.md#m03-synthetic-comparison-verification).
+
+5 December 2026, S0-12 provenance recheck. Fresh official downloads reproduced all four pinned byte counts and local SHA-256 values. NumPy matched the recorded PyPI SHA-256 and DE440s matched the recorded NAIF MD5. Publisher checksums for the time tables remain unconfirmed. The kernel segments and both time tables cover the proposed epoch. B03 remains OPEN for runtime compatibility, astronomy review, counsel disposition and dated owner route approval. [Verification](TEST_RESULTS.md#s0-12-four-artifact-provenance-recheck).
+
+5 December 2026. S0-12 public-case configuration desk review complete. B03 remains OPEN. Astronomy lead to sign off time conversion, fixed-frame geometry and diagnostic tolerance; runtime evidence, counsel and owner dispositions remain pending. [Review and acceptance evidence](../../decisions/DECISION_REGISTER.md#s0-12-public-case-configuration-review).
+
+5 December 2026, S0-12. B03 open. All four astronomy-lead dispositions await a dated evidence reference. Runtime, licensing and owner approval remain open. [Disposition intake](../../decisions/DECISION_REGISTER.md#s0-12-astronomy-lead-disposition-intake).
+
+5 December 2026. S0-12. Dated AI dispositions recorded: time REVISE, frame and tolerance ACCEPT, remote solution UNRESOLVED. B03 remains open for accountable adoption, runtime evidence, counsel and owner route approval. [Reviewer evidence](../../decisions/DECISION_REGISTER.md#s0-12-dated-ai-technical-review).
+
+5 December 2026. S0-04 mobile follow-up Increment 3 completed. The Android/iOS home screen switches between English and Tamil using the existing web titles. The selected language lasts for the current session. Next proposed Increment 4 is device accessibility verification of this screen with large text and a screen reader.

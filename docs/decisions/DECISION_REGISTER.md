@@ -1,5 +1,7 @@
 # Decision register
 
+**Current public-case checkpoint, 5 December 2026.** All four outstanding files were retrieved on 5 December 2026. NumPy 2.3.5 matches PyPI SHA-256. DE440s matches NAIF MD5; its SHA-256 is local. Both time-table SHA-256 values are local only. The Moon (301) and Earth (399) type-2 J2000 segments relative to barycentre 3 cover 2025-01-01. UT1 records for MJD 60676 and 60677 and the effective leap offset of 37 seconds cover the proposed instant. The inertial geocentric case uses no rotating surface observer. The existing proposal remains geometric Moon from Earth at 2025-01-01T00:00:00Z, fixed Horizons J2000 ecliptic, using TDB for the kernel. No Horizons request or numerical comparison ran. Engineering owns runtime compatibility; astronomy lead owns configuration acceptance. Counsel reviews the four hashed NumPy notices, bundled-library conditions, kernel/time-data and reference-output rights for hosted commercial use and image copying. Mobile receives results only. Owner retains provider selection and procurement. [Artifact evidence](ephemeris-candidates.json).
+
 ## S0-12 server-side ephemeris decision
 
 **4 December 2026 · Project owner decision.** Exclude Swiss Ephemeris, its bindings, ports and numerical files from the product. Pursue Skyfield with JPL data on the ASTRO backend. Clients receive calculated results. Earlier licensing assessments below are historical. The implementation direction is decided; exact artifacts, permitted use and astronomical acceptance are still unverified.
@@ -301,3 +303,49 @@ The viewed leap table cites Bulletin 72 (July 2026), expires 28 June 2027, and s
 NumPy's published BSD terms impose notice conditions for binary redistribution. NAIF permits commercial SPICE use and redistribution of unmodified kernels distributed by NAIF, subject to its published rules; counsel must assess applicability to the actual file and proposed delivery. The IERS/USNO files' specific rights and reference-output reuse remain questions for counsel. This record assigns review responsibility without recording a legal conclusion or stakeholder approval. [NumPy terms](https://numpy.org/doc/2.3/license.html) · [NAIF rules](https://naif.jpl.nasa.gov/naif/rules.html) · [JPL ephemeris description](https://ssd.jpl.nasa.gov/planets/eph_export.html)
 
 S0-12 remains PARTIAL and B03 OPEN. Dependencies were left uninstalled, calculations unrun and changes uncommitted. The next S0-12 provenance follow-up resumes the four artifact checks when official HTTPS retrieval works, then obtains astronomy, counsel and owner dispositions before any authorised public comparison.
+
+5 December 2026: owner requested that independent engineering proceed while licensing review is deferred. Prepared and structurally checked an unsubmitted single-epoch Horizons vector request against the manifest. Public comparison, release rights and production approval remain pending. [Horizons API parameters](https://ssd-api.jpl.nasa.gov/doc/horizons.html).
+
+5 December 2026, S0-12 provenance recheck. Fresh official downloads reproduced all four pinned byte counts and local SHA-256 values. NumPy matched the recorded PyPI SHA-256 and DE440s matched the recorded NAIF MD5. Publisher checksums for the time tables remain unconfirmed. The kernel segments and both time tables cover the proposed epoch. B03 remains OPEN for runtime compatibility, astronomy review, counsel disposition and dated owner route approval. [Verification](../sprints/sprint-00/TEST_RESULTS.md#s0-12-four-artifact-provenance-recheck).
+
+### S0-12 public case configuration review
+
+5 December 2026. Engineering reviewed the proposed single-epoch comparison against M03 AC-03.1, Appendix D.5 and the [candidate manifest](ephemeris-candidates.json). Astronomy-lead sign-off is pending.
+
+| Setting | Engineering finding | Evidence required before accepting a result |
+|---|---|---|
+| Epoch and time scale | Agrees. The calendar TLIST selects 2025-01-01 at midnight. TIME_TYPE=UT requests UT input and output, interpreted as UTC at this modern epoch. DE440s uses TDB internally. | Lead to approve the versioned UTC to TAI to TT to TDB implementation. Record the returned epoch and time-scale label and reject a missing or conflicting label. |
+| Target and centre | Agrees. COMMAND=301 and CENTER=500@399 specify the Moon from Earth's centre. Local type-2 segments 301/3 and 399/3 cover the epoch in frame 1. Subtract Earth from Moon at the same instant. | Record both body IDs and the ephemeris solution identifiers from the eventual response. The remote solution version remains unknown. |
+| Frame and rotation | Agrees. ICRF with ECLIPTIC requests the fixed J2000 ecliptic. On the local equatorial vector use x'=x and y'=cos(epsilon)y+sin(epsilon)z with epsilon=84381.448 arcseconds; derive longitude with atan2(y',x'). Horizons already returns ecliptic components. | Lead to confirm axis sign, fixed epoch and use of unrounded components. Check the returned plane before computing a residual. |
+| Corrections | Agrees. VECTORS with VEC_CORR=NONE requests geometric components in KM-S. Geocentric inertial geometry requires no surface location, refraction or polar-motion adjustment. | Require geometric output and matching units in the eventual response. |
+| Tolerance and claim | Appendix D.5 sets 0.001 degrees against the underlying ephemeris and initially 0.01 degrees per independent program. The draft proposes the latter for a Horizons tropical diagnostic. Use the absolute shortest angular difference and inclusive thresholds. | Lead to confirm the diagnostic limit and how differing DE solutions will be documented. Full AC-03.1 also requires the ayanamsha conversion and at least two independent Kundli programs. One tropical case cannot close that requirement. |
+
+Sources reviewed 5 December 2026. [JPL Horizons API parameter definitions](https://ssd-api.jpl.nasa.gov/doc/horizons.html) and [JPL Horizons manual, reference frames and time scales](https://ssd.jpl.nasa.gov/horizons/manual.html). The request remains unsubmitted. Runtime compatibility, licensing and owner route approval remain open.
+
+### S0-12 astronomy lead disposition intake
+
+5 December 2026 is the intake check date. No attributable, dated astronomy-lead review was supplied or found in the available project records. The [engineering assessment](#s0-12-public-case-configuration-review) is the available technical evidence. Lead review date and evidence reference remain unconfirmed.
+
+| Setting | Lead disposition | Answer still needed from astronomy lead |
+|---|---|---|
+| UTC to TDB | PENDING | Accept or revise the conversion method, version and time inputs for the proposed instant. |
+| Fixed J2000 ecliptic | PENDING | Confirm the local rotation direction and fixed obliquity, and the use of the already-ecliptic Horizons vector. |
+| 0.01 degree diagnostic limit | PENDING | Accept or revise the proposed inclusive limit for the single tropical comparison. The underlying-engine limit remains 0.001 degree. |
+| Differing ephemeris versions | PENDING | Specify whether to accept with documented differences, investigate or reject a different solution, and how to handle an unidentified solution. |
+
+A dated review with a non-sensitive reference and a decision for each setting can resolve this intake. The [manifest](ephemeris-candidates.json) retains the proposed configuration.
+
+### S0-12 dated AI technical review
+
+The owner supplied a review dated 5 December 2026 from the ASTRO technical astronomy reviewer (AI) for Moon 301 from Earth 399 at 2025-01-01 00:00:00 UTC. These dispositions document the reviewer's technical recommendations. Accountable astronomy-lead adoption remains pending.
+
+| Setting | AI disposition | Proposed procedure for a future authorized run |
+|---|---|---|
+| UTC to TDB | REVISE | Use the manifest-pinned IERS Bulletin 72 leap snapshot (expires 28 June 2027). UTC + 37 s gives TAI; TAI + 32.184 s gives expected TT 00:01:09.184. Apply Skyfield 1.53 timelib.tdb_minus_tt (USNO Circular 179 eq. 2.6) and retain both Julian-date parts through DE440s evaluation. Record actual conversion outputs. UT1 and polar motion concern Earth rotation. |
+| Fixed J2000 ecliptic | ACCEPT | Convert 84381.448 arcseconds to radians. Rotate the local ICRF vector once: x'=x, y'=y cos(e)+z sin(e), z'=-y sin(e)+z cos(e). Normalize atan2(y',x') in degrees to [0,360). Verify the Horizons frame and plane labels and use its ecliptic x,y directly. |
+| Diagnostic tolerance | ACCEPT | Use the shortest absolute circular separation of unrounded longitudes. Include equality at 0.01 degrees (36 arcseconds) for this tropical case and retain 0.001 degrees for the separate underlying-ephemeris check. |
+| Remote solution | UNRESOLVED | Archive the exact request, complete response, retrieval timestamp, response SHA-256 and target/centre source identifiers. An identified differing solution permits a labelled cross-solution diagnostic with the same limit. Investigate any exceedance before acceptance. Preserve an unidentified response and leave acceptance unresolved. The manual lists DE441 for both bodies; the actual solution requires response evidence. |
+
+Evidence consulted: [pinned manifest](ephemeris-candidates.json), [Skyfield 1.53 implementation](https://raw.githubusercontent.com/skyfielders/python-skyfield/1.53/skyfield/timelib.py), [IERS leap table](https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat), [Horizons manual](https://ssd.jpl.nasa.gov/horizons/manual.html) and the reviewer's [Horizons API v1.3 reference](https://ssd-api.jpl.nasa.gov/doc/horizons.html).
+
+5 December 2026. Owner directed application development to proceed independently of astronomer verification. S0-12 sign-off is deferred. Public-case execution, provider/licensing approval, TC-REF-01 validation and Phase 1A approval remain open.
