@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "config:public": "expo config --type public",
     "export:android": "expo export --dev --platform android --output-dir dist/android",
-    "export:ios": "expo export --dev --platform ios --output-dir dist/ios"
+    "export:ios": "expo export --dev --platform ios --output-dir dist/ios",
+    "test": "node --test language-switch.test.cjs"
   },
   "dependencies": {
     "expo": "58.1.1",

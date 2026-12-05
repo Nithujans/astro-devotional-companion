@@ -121,3 +121,7 @@ S0-04 Increment 4. Android tester reached Tamil and selected English by TalkBack
 S0-04 Increment 4, Android TalkBack (Tools disabled). User-verified PASS: immediately after selecting Tamil, focus stayed on the Tamil button. Exact reverse traversal order remains unverified. Earlier passes stand; iOS VoiceOver remains unverified.
 
 S0-04 mobile Increment 4. Android reverse traversal passed for both tested left swipes from selected Tamil through English to the Tamil heading. Post-switch focus retention was previously verified. Exact maximum-font setting and hardware keyboard testing remain unconfirmed; iOS VoiceOver remains unverified.
+
+5 December 2026. S0-09 mobile language-switch regression completed. From apps/mobile, npm.cmd test passed (1 test, 0 failures) and npm.cmd run typecheck passed. The owner reports Android font/display and physical-keyboard passes. Prior TalkBack observations stand. iOS VoiceOver remains UNVERIFIED.
+
+S0-10 mobile CI integration completed locally. The independent Node 24 mobile job uses apps/mobile/package-lock.json and runs npm ci, npm test and npm run typecheck. Hosted GitHub Actions remains UNVERIFIED. Phase 1A remains gated.

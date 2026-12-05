@@ -243,3 +243,13 @@ From apps/mobile, npm.cmd run typecheck passed. A one-off node - smoke check tra
 S0-04 Increment 4, Android TalkBack (Tools disabled). User-verified PASS: immediately after selecting Tamil, focus stayed on the Tamil button. Exact reverse traversal order remains unverified. Earlier passes stand; iOS VoiceOver remains unverified.
 
 **Android reverse traversal, user-verified PASS.** With the Expo Go Tools button disabled and focus on selected Tamil, the first left swipe reached English with an activation hint (reported as "english doubt tap to select"). The next left swipe reached the Tamil heading (reported as "bakthi thunai heading"). Observed sequence: Tamil button, English button, பக்தித் துணை heading. This verifies the two tested transitions. Earlier device passes stand.
+
+### S0-09 mobile language-switch regression
+
+S0-09 mobile language-switch regression completed. From apps/mobile, npm.cmd test passed (1 test, 0 failures) and npm.cmd run typecheck passed. The owner reports Android font/display and physical-keyboard passes. Prior TalkBack observations stand. iOS VoiceOver remains UNVERIFIED.
+
+The Node component test exercises the registered home screen with stubbed native components and state. It invokes both actual press handlers and checks the heading, both accessible button names, and exclusive selection in all three states. Physical evidence: Android phone running Expo Go, project SDK 58.0.0. The earlier owner recording shows English at 0.5 s, Tamil at 1.6 s and English again at 3.7 s. No separate screenshot attachment or reference, phone model, Android OS version, Expo Go client version, exact font/display values or keyboard sequence accompanied this follow-up. The keyboard and font/display passes are owner reports; the recording establishes only the visible states at its recorded size.
+
+### S0-10 mobile CI integration
+
+Local Windows verification used Node v24.21.0 and npm 11.19.0 in a fresh temporary copy of the mobile files, including the working-tree test and package script. npm.cmd ci passed (472 packages added; npm reported three moderate vulnerabilities). npm.cmd test passed (1 test, 0 failures). npm.cmd run typecheck passed. Offline actionlint 1.7.7 passed on .github/workflows/foundation.yml. YAML assertions compared existing jobs, triggers and permissions with HEAD and confirmed the independent mobile job, Node version, working directory, lockfile path, command order and normal failure propagation. git diff --check passed. Hosted Linux execution is UNVERIFIED. Publication requires the mobile package script and regression test alongside the workflow.
