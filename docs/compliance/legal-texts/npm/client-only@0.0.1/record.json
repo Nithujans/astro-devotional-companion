@@ -1,0 +1,27 @@
+{
+  "package": "client-only",
+  "version": "0.0.1",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-IV3Ou0jSMzZrd3pZ48nLkT9DA7Ag1pnPzaiQhpW7c3RbcqqzvzzVu+L8gfqMp/8IM2MQtSiqaCxrrcfu8I8rMA==",
+  "archive": "https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz",
+  "requests": [
+    "https://registry.npmjs.org/client-only/0.0.1",
+    "https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz"
+  ],
+  "classification": "NOT AVAILABLE",
+  "collected": [],
+  "matches": [],
+  "registry_license": "MIT",
+  "repository": null,
+  "homepage": "https://reactjs.org/",
+  "gitHead": null,
+  "package_license": "MIT",
+  "archive_checked": true,
+  "reason": "No registry-named GitHub repository",
+  "proposed_exception": {
+    "approver": "",
+    "date": "2026-12-06",
+    "checked": "See requests and archive metadata"
+  }
+}

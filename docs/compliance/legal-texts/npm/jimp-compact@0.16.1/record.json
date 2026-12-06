@@ -1,0 +1,30 @@
+{
+  "package": "jimp-compact",
+  "version": "0.16.1",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-dZ6Ra7u1G8c4Letq/B5EzAxj4tLFHL+cGtdpR+PVm4yzPDj+lCk+AbivWt1eOM+ikzkowtyV7qSqX6qr3t71Ww==",
+  "archive": "https://registry.npmjs.org/jimp-compact/-/jimp-compact-0.16.1.tgz",
+  "requests": [
+    "https://registry.npmjs.org/jimp-compact/0.16.1",
+    "https://registry.npmjs.org/jimp-compact/-/jimp-compact-0.16.1.tgz",
+    "https://api.github.com/repos/nuxt-community/jimp-compact/git/trees/c4cdbe12832de484d83d38aa0c14d7709f5ca657?recursive=1",
+    "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/package.json",
+    "https://api.github.com/repos/nuxt-community/jimp-compact/git/trees/v0.16.1?recursive=1",
+    "https://api.github.com/repos/nuxt-community/jimp-compact/git/trees/0.16.1?recursive=1",
+    "https://api.github.com/repos/nuxt-community/jimp-compact/git/trees/jimp-compact%400.16.1?recursive=1"
+  ],
+  "classification": "UNVERIFIED",
+  "collected": [],
+  "matches": [],
+  "registry_license": "MIT",
+  "repository": {
+    "url": "git+https://github.com/nuxt-community/jimp-compact.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/nuxt-community/jimp-compact#readme",
+  "gitHead": "c4cdbe12832de484d83d38aa0c14d7709f5ca657",
+  "package_license": "MIT",
+  "archive_checked": true,
+  "reason": "No exact package manifest and package-scoped licence pair verified at attempted revisions"
+}

@@ -1,0 +1,31 @@
+{
+  "package": "natural-compare",
+  "version": "1.4.0",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==",
+  "archive": "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz",
+  "requests": [
+    "https://registry.npmjs.org/natural-compare/1.4.0",
+    "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz",
+    "https://api.github.com/repos/litejs/natural-compare-lite/git/trees/eec83eee67cfac84d6db30cdd65363f155673770?recursive=1",
+    "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/package.json",
+    "https://api.github.com/repos/litejs/natural-compare-lite/git/trees/v1.4.0?recursive=1",
+    "https://raw.githubusercontent.com/litejs/natural-compare-lite/v1.4.0/package.json",
+    "https://api.github.com/repos/litejs/natural-compare-lite/git/trees/1.4.0?recursive=1",
+    "https://api.github.com/repos/litejs/natural-compare-lite/git/trees/natural-compare%401.4.0?recursive=1"
+  ],
+  "classification": "UNVERIFIED",
+  "collected": [],
+  "matches": [],
+  "registry_license": "MIT",
+  "repository": {
+    "url": "git://github.com/litejs/natural-compare-lite.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/litejs/natural-compare-lite#readme",
+  "gitHead": "eec83eee67cfac84d6db30cdd65363f155673770",
+  "package_license": "MIT",
+  "archive_checked": true,
+  "reason": "No exact package manifest and package-scoped licence pair verified at attempted revisions"
+}

@@ -1,0 +1,32 @@
+{
+  "package": "esrecurse",
+  "version": "4.3.0",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==",
+  "archive": "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz",
+  "requests": [
+    "https://registry.npmjs.org/esrecurse/4.3.0",
+    "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz"
+  ],
+  "classification": "COLLECTED FROM ARCHIVE",
+  "collected": [
+    {
+      "source": "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz",
+      "revision": "4.3.0",
+      "path": "package/esrecurse.js (opening comment)",
+      "retrieved": "2026-12-06",
+      "sha256": "93a2af4d556efacc486b1b5863376a874463de44ae6f7e3e3d3d454a0589a374"
+    }
+  ],
+  "matches": [],
+  "registry_license": "BSD-2-Clause",
+  "repository": {
+    "url": "git+https://github.com/estools/esrecurse.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/estools/esrecurse",
+  "gitHead": "8ceb63797813d9ac69572a671b95cf58ffdf35b6",
+  "package_license": "BSD-2-Clause",
+  "archive_checked": true
+}

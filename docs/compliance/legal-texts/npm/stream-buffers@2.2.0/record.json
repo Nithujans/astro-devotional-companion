@@ -1,0 +1,34 @@
+{
+  "package": "stream-buffers",
+  "version": "2.2.0",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-uyQK/mx5QjHun80FLJTfaWE7JtwfRMKBLkMne6udYOmvH0CawotVa7TfgYHzAnpphn4+TweIx1QKMnRIbipmUg==",
+  "archive": "https://registry.npmjs.org/stream-buffers/-/stream-buffers-2.2.0.tgz",
+  "requests": [
+    "https://registry.npmjs.org/stream-buffers/2.2.0",
+    "https://registry.npmjs.org/stream-buffers/-/stream-buffers-2.2.0.tgz"
+  ],
+  "classification": "COLLECTED FROM ARCHIVE",
+  "collected": [
+    {
+      "source": "https://registry.npmjs.org/stream-buffers/-/stream-buffers-2.2.0.tgz",
+      "revision": "2.2.0",
+      "path": "package/UNLICENSE",
+      "retrieved": "2026-12-06",
+      "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+    }
+  ],
+  "matches": [
+    "package/UNLICENSE"
+  ],
+  "registry_license": "Unlicense",
+  "repository": {
+    "url": "git+https://github.com/samcday/node-stream-buffer.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/samcday/node-stream-buffer#readme",
+  "gitHead": "17024f70e0107175ede0ebcfbe9de7102d8be25f",
+  "package_license": "Unlicense",
+  "archive_checked": true
+}

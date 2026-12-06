@@ -49,12 +49,12 @@ For an evidence refresh, run collect.py, upstream.py, recover_missing.py, servic
 
 The empty release-review.json is intentional. Any future entry is keyed to an inventory review_key and must specify reviewer, date, evidence, obligations, modifications and APPROVED or EXCLUDED_FROM_RELEASE. Supply verified_spdx when establishing previously missing terms. Record exact release scope and additional final-artifact approvals separately. Automation checks completeness and integrity; it cannot authenticate legal authority. Follow the [release checklist](RELEASE_CHECKLIST.md). Phase 1A and commercial launch remain gated.
 
-6 December 2026. [client-only 0.0.1 trace](CLIENT_ONLY.md): publisher-declared MIT, two exact archive files in the standalone image, no identifiable marker in 19 browser JS files. Exact attribution and final browser scope remain open.
+6 December 2026. [client-only 0.0.1 trace](CLIENT_ONLY.md): publisher-declared MIT, two exact archive files in the standalone image, no identifiable marker in 19 browser JS files. The publisher omits attribution. Final browser scope remains open.
 
 ### Focused offline verification, 6 December 2026
 
 Regenerated the [notice index](THIRD_PARTY_NOTICES.md) from the saved evidence using `python -B scripts/compliance/audit.py --write`. The read-only verifier passed for 1,292 inventory rows and 685 archives. The npm SBOM check passed for 176 web and 467 mobile components. No DE440s file was present for a fresh checksum comparison. The release gate returned exit 1 with 536 NOASSERTION rows and 15 archives missing legal texts. Hosted execution remains unverified. The [release checklist](RELEASE_CHECKLIST.md) tracks delivery of reviewed notices separately for web, Android and iOS.
-See the [owner disposition](CLIENT_ONLY.md#owner-disposition-6-december-2026) for hosted-only scope, transitive retention and factual notice approval. Counsel and final browser tracing remain open.
+See the [owner disposition](CLIENT_ONLY.md#owner-disposition-6-december-2026) for hosted-only scope, transitive retention and factual notice approval. The [dated counsel disposition](CLIENT_ONLY.md#counsel-disposition) covers hosted use and conditional browser delivery. Final browser tracing remains open.
 
 ### Gitleaks finding dispositions, 6 December 2026
 

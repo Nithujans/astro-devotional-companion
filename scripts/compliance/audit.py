@@ -180,6 +180,8 @@ def main():
         if name in {"@next/env","client-only"}:
             scope="1. Cached standalone web server, package and version observed"
             question="Does the exact package carry the upstream grant and what notices accompany a server copy? Separately trace any browser chunk."
+            if name == "client-only" and r["version"] == "0.0.1":
+                question="Counsel reviewed hosted use and conditional browser notice. Browser inclusion remains unverified. See [dated disposition](CLIENT_ONLY.md#counsel-disposition)."
         elif name.startswith("@next/swc-"):
             scope="2. Optional platform-specific web compiler input"
             question="If the platform binary is included in a delivered image, which linked Rust/SWC notices and source obligations apply?"
@@ -207,7 +209,7 @@ def main():
     for r in evidence:
         notices.extend([f"### {r['component']} {r['version']}", "", f"[Source archive]({r['source']})", ""])
         if (r["component"], r["version"]) == ("client-only", "0.0.1"):
-            notices.extend(["client-only 0.0.1, declared MIT in the npm registry record and package.json. The publisher supplied no copyright holder or licence text. [Registry record](https://registry.npmjs.org/client-only/0.0.1) and [artifact findings](CLIENT_ONLY.md).", ""])
+            notices.extend(["client-only 0.0.1, declared MIT, no copyright holder stated by the publisher. [Registry record](https://registry.npmjs.org/client-only/0.0.1) and [artifact findings](CLIENT_ONLY.md).", ""])
         notices.extend(f"- [{n}](texts/{key})" for n, key in r["texts"].items())
         for member,key in upstream.get(r["source"],{}).items():
             notices.append(f"- [Matched source text](texts/{key}) ([origin]({member}))")

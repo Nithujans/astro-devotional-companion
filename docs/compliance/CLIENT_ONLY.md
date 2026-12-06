@@ -20,3 +20,11 @@ Retain client-only as a transitive dependency of styled-jsx 5.1.6. Application s
 
 Nithujan owns the delivery declaration, dependency decision, notice approval and counsel follow-up. As developer, Nithujan owns the notice implementation and final browser trace. Browser inclusion remains UNVERIFIED. Counsel is PENDING with no decision, date, name or written evidence. The following owner-approved factual wording changes only if required by written counsel disposition.
 > client-only 0.0.1, declared MIT in the npm registry record and package.json. The publisher supplied no copyright holder or licence text.
+
+## Counsel disposition
+
+6 December 2026. Evidence supplied by the owner: email reply from Tamizharasu concerning client-only 0.0.1. This supersedes the pending counsel status above. Counsel sees no restriction on the described hosted use and recommends the following notice without adding a copyright line:
+
+> client-only 0.0.1, declared MIT, no copyright holder stated by the publisher
+
+Counsel considers the same entry sufficient if the package reaches the browser and requests the trace if it reveals anything unexpected. Browser inclusion remains UNVERIFIED. The owner must return to counsel for review before delivering server images or source to customers. The missing publisher text remains an archive fact. This disposition covers this package and the supplied facts only.

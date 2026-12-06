@@ -1,0 +1,30 @@
+{
+  "package": "structured-headers",
+  "version": "0.4.1",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-0MP/Cxx5SzeeZ10p/bZI0S6MpgD+yxAhi1BOQ34jgnMXsCq3j1t6tQnZu+KdlL7dvJTLT3g9xN8tl10TqgFMcg==",
+  "archive": "https://registry.npmjs.org/structured-headers/-/structured-headers-0.4.1.tgz",
+  "requests": [
+    "https://registry.npmjs.org/structured-headers/0.4.1",
+    "https://registry.npmjs.org/structured-headers/-/structured-headers-0.4.1.tgz",
+    "https://api.github.com/repos/evert/structured-header/git/trees/f83b278e51d6b6cf565908342e0ca3f57f5b7bd1?recursive=1",
+    "https://raw.githubusercontent.com/evert/structured-header/f83b278e51d6b6cf565908342e0ca3f57f5b7bd1/package.json"
+  ],
+  "classification": "UNVERIFIED",
+  "collected": [],
+  "matches": [],
+  "registry_license": "MIT",
+  "repository": {
+    "url": "git+ssh://git@github.com/evert/structured-header.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/evert/structured-header#readme",
+  "gitHead": "f83b278e51d6b6cf565908342e0ca3f57f5b7bd1",
+  "package_license": "MIT",
+  "archive_checked": true,
+  "verified_ref": "f83b278e51d6b6cf565908342e0ca3f57f5b7bd1",
+  "identity_path": "package.json",
+  "upstream_declaration": "MIT",
+  "reason": "No exact package manifest and package-scoped licence pair verified at attempted revisions"
+}

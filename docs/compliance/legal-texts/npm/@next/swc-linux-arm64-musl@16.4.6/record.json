@@ -1,0 +1,31 @@
+{
+  "package": "@next/swc-linux-arm64-musl",
+  "version": "16.4.6",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-7/qPhTxDp2ScluOJOhLuhWmlA17o1yZ0SIgpISBCpBxXgtnK4+KGywBpFkfLPiU1rnSM1faFGzYkH6i7JdTrqA==",
+  "archive": "https://registry.npmjs.org/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.4.6.tgz",
+  "requests": [
+    "https://registry.npmjs.org/%40next%2Fswc-linux-arm64-musl/16.4.6",
+    "https://registry.npmjs.org/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.4.6.tgz",
+    "https://api.github.com/repos/vercel/next.js/git/trees/v16.4.6?recursive=1",
+    "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/crates/next-napi-bindings/npm/linux-arm64-musl/package.json",
+    "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/package.json",
+    "https://api.github.com/repos/vercel/next.js/git/trees/16.4.6?recursive=1",
+    "https://api.github.com/repos/vercel/next.js/git/trees/%40next%2Fswc-linux-arm64-musl%4016.4.6?recursive=1"
+  ],
+  "classification": "UNVERIFIED",
+  "collected": [],
+  "matches": [],
+  "registry_license": "MIT",
+  "repository": {
+    "url": "git+https://github.com/vercel/next.js.git",
+    "type": "git",
+    "directory": "crates/next-napi-bindings/npm/linux-arm64-musl"
+  },
+  "homepage": "https://github.com/vercel/next.js#readme",
+  "gitHead": null,
+  "package_license": "MIT",
+  "archive_checked": true,
+  "reason": "No exact package manifest and package-scoped licence pair verified at attempted revisions"
+}

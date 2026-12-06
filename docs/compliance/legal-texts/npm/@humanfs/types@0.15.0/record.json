@@ -1,0 +1,31 @@
+{
+  "package": "@humanfs/types",
+  "version": "0.15.0",
+  "ecosystem": "npm",
+  "date": "2026-12-06",
+  "integrity": "sha512-ZZ1w0aoQkwuUuC7Yf+7sdeaNfqQiiLcSRbfI08oAxqLtpXQr9AIVX7Ay7HLDuiLYAaFPu8oBYNq/QIi9URHJ3Q==",
+  "archive": "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz",
+  "requests": [
+    "https://registry.npmjs.org/%40humanfs%2Ftypes/0.15.0",
+    "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz",
+    "https://api.github.com/repos/humanwhocodes/humanfs/git/trees/85069f193cbacc371c3beb649ce746f8c5a493be?recursive=1",
+    "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/package.json",
+    "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/packages/types/package.json"
+  ],
+  "classification": "UNVERIFIED",
+  "collected": [],
+  "matches": [],
+  "registry_license": "Apache-2.0",
+  "repository": {
+    "url": "git+https://github.com/humanwhocodes/humanfs.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/humanwhocodes/humanfs#readme",
+  "gitHead": "85069f193cbacc371c3beb649ce746f8c5a493be",
+  "package_license": "Apache-2.0",
+  "archive_checked": true,
+  "verified_ref": "85069f193cbacc371c3beb649ce746f8c5a493be",
+  "identity_path": "packages/types/package.json",
+  "upstream_declaration": "Apache-2.0",
+  "reason": "No exact package manifest and package-scoped licence pair verified at attempted revisions"
+}

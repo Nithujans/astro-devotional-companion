@@ -2121,7 +2121,7 @@ Legal text collection pending: NO_MATCHING_TEXT
 
 [Source archive](https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz)
 
-client-only 0.0.1, declared MIT in the npm registry record and package.json. The publisher supplied no copyright holder or licence text. [Registry record](https://registry.npmjs.org/client-only/0.0.1) and [artifact findings](CLIENT_ONLY.md).
+client-only 0.0.1, declared MIT, no copyright holder stated by the publisher. [Registry record](https://registry.npmjs.org/client-only/0.0.1) and [artifact findings](CLIENT_ONLY.md).
 
 Legal text collection pending: NO_MATCHING_TEXT
 
