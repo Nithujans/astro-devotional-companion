@@ -1,0 +1,371 @@
+{
+  "package": "natural-compare",
+  "version": "1.4.0",
+  "date": "2026-12-06",
+  "requests": [
+    [
+      "https://registry.npmjs.org/natural-compare/1.4.0",
+      200,
+      "https://registry.npmjs.org/natural-compare/1.4.0"
+    ],
+    [
+      "https://api.github.com/repos/litejs/natural-compare-lite",
+      200,
+      "https://api.github.com/repos/litejs/natural-compare-lite"
+    ],
+    [
+      "https://api.github.com/repos/litejs/natural-compare-lite/git/trees/eec83eee67cfac84d6db30cdd65363f155673770?recursive=1",
+      200,
+      "https://api.github.com/repos/litejs/natural-compare-lite/git/trees/eec83eee67cfac84d6db30cdd65363f155673770?recursive=1"
+    ],
+    [
+      "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/package.json",
+      200,
+      "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/package.json"
+    ],
+    [
+      "https://registry.npmjs.org/natural-compare",
+      200,
+      "https://registry.npmjs.org/natural-compare"
+    ],
+    [
+      "https://registry.npmjs.org/natural-compare-lite",
+      200,
+      "https://registry.npmjs.org/natural-compare-lite"
+    ],
+    [
+      "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/README.md",
+      200,
+      "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/README.md"
+    ],
+    [
+      "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/LICENSE",
+      "HTTP Error 404: Not Found"
+    ]
+  ],
+  "texts": [],
+  "registry_repo": "git://github.com/litejs/natural-compare-lite.git",
+  "revision": "eec83eee67cfac84d6db30cdd65363f155673770",
+  "declared": "MIT",
+  "author": {
+    "url": "https://github.com/litejs/natural-compare-lite",
+    "name": "Lauri Rooden"
+  },
+  "canonical": "litejs/natural-compare-lite",
+  "github_fork": false,
+  "named_texts": [],
+  "source_manifest": {
+    "name": "natural-compare-lite",
+    "version": "1.4.0",
+    "author": "Lauri Rooden (https://github.com/litejs/natural-compare-lite)",
+    "license": "MIT",
+    "repository": "git://github.com/litejs/natural-compare-lite.git"
+  },
+  "histories": {
+    "natural-compare": {
+      "1.2.2": [
+        "1e0e6650d31f87577a2452f59b379cd1eb226b22",
+        {
+          "name": "Graeme Yeates",
+          "url": "https://github.com/megawac/natural-compare"
+        },
+        {
+          "type": "git",
+          "url": "git://github.com/litejs/natural-compare.git"
+        }
+      ],
+      "1.4.0": [
+        "eec83eee67cfac84d6db30cdd65363f155673770",
+        {
+          "name": "Lauri Rooden",
+          "url": "https://github.com/litejs/natural-compare-lite"
+        },
+        {
+          "type": "git",
+          "url": "git://github.com/litejs/natural-compare-lite.git"
+        }
+      ]
+    },
+    "natural-compare-lite": {
+      "0.0.1": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.1.0": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.2.0": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.3.0": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.3.1": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.3.2": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.3.3": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.0": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.1": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.2": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.3": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.4": [
+        null,
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.5": [
+        null,
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.6": [
+        null,
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "0.4.7": [
+        null,
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.0.0": [
+        null,
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.1.0": [
+        "ce6f6464a138144fb8e489ee462a6d469b7a11be",
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.2.0": [
+        "77e8d0b4d00dbf87454b09e54384ee1595a2f9a2",
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.2.2": [
+        "c30099d72ebf6b283f30d29a57857338e2e9a41a",
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.3.0": [
+        "d47d8b2a54c87a4a0302bc6242b88967daf68a55",
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.3.1": [
+        "415792efdc51f3debc1ddeffa6834cd0b4e58e78",
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.4.0": [
+        "eec83eee67cfac84d6db30cdd65363f155673770",
+        {
+          "url": "https://github.com/litejs/natural-compare-lite",
+          "name": "Lauri Rooden"
+        },
+        {
+          "url": "git://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ],
+      "1.4.1": [
+        "a8e1e32c85713ba7d079445207a808ce6f4852f9",
+        {
+          "name": "Lauri Rooden",
+          "email": "lauri@rooden.ee"
+        },
+        {
+          "url": "git+https://github.com/litejs/natural-compare-lite.git",
+          "type": "git"
+        }
+      ]
+    }
+  },
+  "readme_evidence": [
+    "[Build]:    http://img.shields.io/travis/litejs/natural-compare-lite.png",
+    "[Coverage]: http://img.shields.io/coveralls/litejs/natural-compare-lite.png",
+    "[1]: https://travis-ci.org/litejs/natural-compare-lite",
+    "[2]: https://coveralls.io/r/litejs/natural-compare-lite",
+    "[npm package]: https://npmjs.org/package/natural-compare-lite",
+    "[GitHub repo]: https://github.com/litejs/natural-compare-lite",
+    "Use it with builtin sort() function.",
+    "- In node.js: `npm install natural-compare-lite`",
+    "require(\"natural-compare-lite\")",
+    "Copyright (c) 2012-2015 Lauri Rooden &lt;lauri@rooden.ee&gt;  ",
+    "[The MIT License](http://lauri.rooden.ee/mit-license.txt)"
+  ],
+  "snapshot": "https://codeload.github.com/litejs/natural-compare-lite/tar.gz/eec83eee67cfac84d6db30cdd65363f155673770",
+  "snapshot_named_licences": [],
+  "publish_evidence": {},
+  "linked_text": {
+    "url": "https://lauri.rooden.ee/mit-license.txt",
+    "sha256": "353fe762ba595bf1ffe786acf0f5984bb164205901d74f258af195fc8228c67d",
+    "copyright": [
+      "Copyright (c) Lauri Rooden <lauri@rooden.ee>",
+      "The above copyright notice and this permission notice shall be included in"
+    ],
+    "scope": "Author-linked URL is unversioned"
+  },
+  "classification": "COLLECTED FROM UPSTREAM"
+}

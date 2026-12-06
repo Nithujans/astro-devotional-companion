@@ -1,0 +1,102 @@
+{
+  "package": "structured-headers",
+  "version": "0.4.1",
+  "date": "2026-12-06",
+  "requests": [
+    [
+      "https://registry.npmjs.org/structured-headers/0.4.1",
+      200,
+      "https://registry.npmjs.org/structured-headers/0.4.1"
+    ],
+    [
+      "https://api.github.com/repos/evert/structured-header",
+      200,
+      "https://api.github.com/repositories/126923075"
+    ],
+    [
+      "https://api.github.com/repos/evert/structured-header/git/trees/f83b278e51d6b6cf565908342e0ca3f57f5b7bd1?recursive=1",
+      "HTTP Error 403: rate limit exceeded"
+    ],
+    [
+      "https://raw.githubusercontent.com/evert/structured-header/f83b278e51d6b6cf565908342e0ca3f57f5b7bd1/package.json",
+      200,
+      "https://raw.githubusercontent.com/evert/structured-header/f83b278e51d6b6cf565908342e0ca3f57f5b7bd1/package.json"
+    ],
+    [
+      "https://raw.githubusercontent.com/evert/structured-header/v0.4.1/package.json",
+      200,
+      "https://raw.githubusercontent.com/evert/structured-header/v0.4.1/package.json"
+    ],
+    [
+      "https://raw.githubusercontent.com/evert/structured-header/v0.4.1/LICENSE",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "https://raw.githubusercontent.com/badgateway/structured-headers/v0.4.1/package.json",
+      200,
+      "https://raw.githubusercontent.com/badgateway/structured-headers/v0.4.1/package.json"
+    ],
+    [
+      "https://raw.githubusercontent.com/badgateway/structured-headers/v0.4.1/LICENSE",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "https://raw.githubusercontent.com/evert/structured-headers/v0.4.1/package.json",
+      200,
+      "https://raw.githubusercontent.com/evert/structured-headers/v0.4.1/package.json"
+    ],
+    [
+      "https://raw.githubusercontent.com/evert/structured-headers/v0.4.1/LICENSE",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "https://raw.githubusercontent.com/evert/structured-header/f83b278e51d6b6cf565908342e0ca3f57f5b7bd1/LICENSE",
+      "HTTP Error 404: Not Found"
+    ]
+  ],
+  "texts": [],
+  "registry_repo": "git+ssh://git@github.com/evert/structured-header.git",
+  "revision": "f83b278e51d6b6cf565908342e0ca3f57f5b7bd1",
+  "declared": "MIT",
+  "author": {
+    "name": "Evert Pot",
+    "email": "me@evertpot.com"
+  },
+  "canonical": "evert/structured-headers",
+  "github_fork": false,
+  "named_texts": [],
+  "source_manifest": {
+    "name": "structured-headers",
+    "version": "0.4.1",
+    "author": "Evert Pot <me@evertpot.com>",
+    "license": "MIT",
+    "repository": {
+      "type": "git",
+      "url": "git+ssh://git@github.com/evert/structured-header.git"
+    }
+  },
+  "tag_manifests": {
+    "evert/structured-header": {
+      "name": "structured-headers",
+      "author": "Evert Pot <me@evertpot.com>",
+      "version": "0.4.1",
+      "license": "MIT"
+    },
+    "badgateway/structured-headers": {
+      "name": "structured-headers",
+      "author": "Evert Pot <me@evertpot.com>",
+      "version": "0.4.1",
+      "license": "MIT"
+    },
+    "evert/structured-headers": {
+      "name": "structured-headers",
+      "author": "Evert Pot <me@evertpot.com>",
+      "version": "0.4.1",
+      "license": "MIT"
+    }
+  },
+  "snapshot": "https://codeload.github.com/evert/structured-header/tar.gz/v0.4.1",
+  "snapshot_named_licences": [],
+  "publish_evidence": {},
+  "classification": "NOT AVAILABLE"
+}

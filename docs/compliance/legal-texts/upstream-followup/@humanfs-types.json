@@ -1,0 +1,60 @@
+{
+  "package": "@humanfs/types",
+  "version": "0.15.0",
+  "date": "2026-12-06",
+  "requests": [
+    [
+      "https://registry.npmjs.org/%40humanfs%2Ftypes/0.15.0",
+      200,
+      "https://registry.npmjs.org/%40humanfs%2Ftypes/0.15.0"
+    ],
+    [
+      "https://api.github.com/repos/humanwhocodes/humanfs",
+      200,
+      "https://api.github.com/repos/humanwhocodes/humanfs"
+    ],
+    [
+      "https://api.github.com/repos/humanwhocodes/humanfs/git/trees/85069f193cbacc371c3beb649ce746f8c5a493be?recursive=1",
+      200,
+      "https://api.github.com/repos/humanwhocodes/humanfs/git/trees/85069f193cbacc371c3beb649ce746f8c5a493be?recursive=1"
+    ],
+    [
+      "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/packages/types/package.json",
+      200,
+      "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/packages/types/package.json"
+    ],
+    [
+      "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/LICENSE",
+      "HTTP Error 404: Not Found"
+    ]
+  ],
+  "texts": [],
+  "registry_repo": "git+https://github.com/humanwhocodes/humanfs.git",
+  "revision": "85069f193cbacc371c3beb649ce746f8c5a493be",
+  "declared": "Apache-2.0",
+  "author": {
+    "name": "Nicholas C. Zakas"
+  },
+  "canonical": "humanwhocodes/humanfs",
+  "github_fork": false,
+  "named_texts": [
+    "packages/box/LICENSE",
+    "packages/core/LICENSE",
+    "packages/deno/LICENSE",
+    "packages/memory/LICENSE",
+    "packages/node/LICENSE",
+    "packages/test/LICENSE",
+    "packages/web/LICENSE"
+  ],
+  "source_manifest": {
+    "name": "@humanfs/types",
+    "version": "0.15.0",
+    "author": "Nicholas C. Zakas",
+    "license": "Apache-2.0",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/humanwhocodes/humanfs.git"
+    }
+  },
+  "classification": "NOT AVAILABLE"
+}

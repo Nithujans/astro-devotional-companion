@@ -1,0 +1,59 @@
+{
+  "package": "jimp-compact",
+  "version": "0.16.1",
+  "date": "2026-12-06",
+  "requests": [
+    [
+      "https://registry.npmjs.org/jimp-compact/0.16.1",
+      200,
+      "https://registry.npmjs.org/jimp-compact/0.16.1"
+    ],
+    [
+      "https://api.github.com/repos/nuxt-community/jimp-compact",
+      "HTTP Error 403: rate limit exceeded"
+    ],
+    [
+      "https://api.github.com/repos/nuxt-community/jimp-compact/git/trees/c4cdbe12832de484d83d38aa0c14d7709f5ca657?recursive=1",
+      "HTTP Error 403: rate limit exceeded"
+    ],
+    [
+      "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/package.json",
+      200,
+      "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/package.json"
+    ],
+    [
+      "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/README.md",
+      200,
+      "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/README.md"
+    ],
+    [
+      "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/LICENSE",
+      "HTTP Error 404: Not Found"
+    ]
+  ],
+  "texts": [],
+  "registry_repo": "git+https://github.com/nuxt-community/jimp-compact.git",
+  "revision": "c4cdbe12832de484d83d38aa0c14d7709f5ca657",
+  "declared": "MIT",
+  "author": null,
+  "canonical": null,
+  "github_fork": null,
+  "named_texts": [],
+  "source_manifest": {
+    "name": "jimp-compact",
+    "version": "0.0.0",
+    "author": null,
+    "license": "MIT",
+    "repository": "nuxt-community/jimp-compact"
+  },
+  "readme_evidence": [
+    "## License",
+    "MIT - Based on [Jimp](https://github.com/oliver-moran/jimp/blob/master/LICENSE)"
+  ],
+  "snapshot": "https://codeload.github.com/nuxt-community/jimp-compact/tar.gz/c4cdbe12832de484d83d38aa0c14d7709f5ca657",
+  "snapshot_named_licences": [],
+  "publish_evidence": {},
+  "repository_page": "https://github.com/unjs-archive/jimp-compact",
+  "repository_page_fork_flag": "false",
+  "classification": "NOT AVAILABLE"
+}
