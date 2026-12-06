@@ -1,0 +1,341 @@
+[
+  {
+    "component": "pip-requirements-parser",
+    "version": "32.0.1",
+    "source": "https://files.pythonhosted.org/packages/54/d0/d04f1d1e064ac901439699ee097f58688caadea42498ec9c4b4ad2ef84ab/pip_requirements_parser-32.0.1-py3-none-any.whl",
+    "texts": {
+      "https://files.pythonhosted.org/packages/5e/2a/63b574101850e7f7b306ddbdb02cb294380d37948140eecd468fae392b54/pip-requirements-parser-32.0.1.tar.gz#pip-requirements-parser-32.0.1/LICENSE": "18081c2c82771ca09d99d08cdac405924309e09fd19b16f1eea59cbc6ab809ed"
+    },
+    "context": {},
+    "attempts": [
+      "Exact PyPI sdist, SHA-256 checked"
+    ]
+  },
+  {
+    "component": "packageurl-python",
+    "version": "0.17.6",
+    "source": "https://files.pythonhosted.org/packages/b1/2f/c7277b7615a93f51b5fbc1eacfc1b75e8103370e786fd8ce2abf6e5c04ab/packageurl_python-0.17.6-py3-none-any.whl",
+    "texts": {
+      "https://files.pythonhosted.org/packages/f5/d6/3b5a4e3cfaef7a53869a26ceb034d1ff5e5c27c814ce77260a96d50ab7bb/packageurl_python-0.17.6.tar.gz#packageurl_python-0.17.6/mit.LICENSE": "8e442c79545ac0c0a1a2cf0cf213312a45826acd6cdc6af223447dd5f708ee5d"
+    },
+    "context": {},
+    "attempts": [
+      "Exact PyPI sdist, SHA-256 checked"
+    ]
+  },
+  {
+    "component": "@humanfs/types",
+    "version": "0.15.0",
+    "source": "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz",
+    "texts": {},
+    "context": {},
+    "attempts": [
+      "humanwhocodes/humanfs@85069f193cbacc371c3beb649ce746f8c5a493be: identity matched",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/env",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/env/-/env-16.4.6.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "context": {},
+    "attempts": [
+      "vercel/next.js@v16.4.6: identity matched"
+    ]
+  },
+  {
+    "component": "@next/eslint-plugin-next",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-16.4.6.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "context": {},
+    "attempts": [
+      "vercel/next.js@v16.4.6: identity matched"
+    ]
+  },
+  {
+    "component": "@next/swc-darwin-arm64",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/swc-darwin-x64",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-darwin-x64/-/swc-darwin-x64-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/swc-linux-arm64-gnu",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/swc-linux-arm64-musl",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/swc-linux-x64-gnu",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/swc-linux-x64-musl",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/swc-win32-arm64-msvc",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "@next/swc-win32-x64-msvc",
+    "version": "16.4.6",
+    "source": "https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.4.6.tgz",
+    "texts": {},
+    "context": {
+      "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    "attempts": [
+      "vercel/next.js@v16.4.6: package identity unconfirmed",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "bplist-parser",
+    "version": "0.3.1",
+    "source": "https://registry.npmjs.org/bplist-parser/-/bplist-parser-0.3.1.tgz",
+    "texts": {
+      "https://registry.npmjs.org/bplist-parser/-/bplist-parser-0.3.1.tgz#package/README.md": "72ffd2a3acfe4b26ccdc1be1e33b834040a14aba5f96f891cd91ea7bcdd7de33"
+    },
+    "context": {},
+    "attempts": [
+      "nearinfinity/node-bplist-parser@3113315a9bdd8fa83e369d29af8cabfc3eee8f43: identity matched",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "client-only",
+    "version": "0.0.1",
+    "source": "https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz",
+    "texts": {},
+    "context": {},
+    "attempts": [
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "esrecurse",
+    "version": "4.3.0",
+    "source": "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz",
+    "texts": {},
+    "context": {},
+    "attempts": [
+      "estools/esrecurse@8ceb63797813d9ac69572a671b95cf58ffdf35b6: identity matched",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "fb-dotslash",
+    "version": "0.5.8",
+    "source": "https://registry.npmjs.org/fb-dotslash/-/fb-dotslash-0.5.8.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/dotslash/8060e2dec764bceba5809cf6a15906644aad0078/LICENSE-MIT": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "https://raw.githubusercontent.com/facebook/dotslash/8060e2dec764bceba5809cf6a15906644aad0078/LICENSE-APACHE": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
+    },
+    "context": {},
+    "attempts": [
+      "facebook/dotslash@8060e2dec764bceba5809cf6a15906644aad0078: identity matched"
+    ]
+  },
+  {
+    "component": "flow-estree",
+    "version": "0.327.0",
+    "source": "https://registry.npmjs.org/flow-estree/-/flow-estree-0.327.0.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/flow/v0.327.0/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "context": {},
+    "attempts": [
+      "facebook/flow@v0.327.0: identity matched"
+    ]
+  },
+  {
+    "component": "flow-estree",
+    "version": "0.336.0",
+    "source": "https://registry.npmjs.org/flow-estree/-/flow-estree-0.336.0.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/flow/v0.336.0/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "context": {},
+    "attempts": [
+      "facebook/flow@v0.336.0: identity matched"
+    ]
+  },
+  {
+    "component": "flow-estree",
+    "version": "0.340.0",
+    "source": "https://registry.npmjs.org/flow-estree/-/flow-estree-0.340.0.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/meta/flow/v0.340.0/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "context": {},
+    "attempts": [
+      "meta/flow@v0.340.0: identity matched"
+    ]
+  },
+  {
+    "component": "flow-parser",
+    "version": "0.327.0",
+    "source": "https://registry.npmjs.org/flow-parser/-/flow-parser-0.327.0.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/flow/v0.327.0/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "context": {},
+    "attempts": [
+      "facebook/flow@v0.327.0: identity matched"
+    ]
+  },
+  {
+    "component": "flow-parser",
+    "version": "0.336.0",
+    "source": "https://registry.npmjs.org/flow-parser/-/flow-parser-0.336.0.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/flow/v0.336.0/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "context": {},
+    "attempts": [
+      "facebook/flow@v0.336.0: identity matched"
+    ]
+  },
+  {
+    "component": "flow-parser",
+    "version": "0.340.0",
+    "source": "https://registry.npmjs.org/flow-parser/-/flow-parser-0.340.0.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/meta/flow/v0.340.0/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "context": {},
+    "attempts": [
+      "meta/flow@v0.340.0: identity matched"
+    ]
+  },
+  {
+    "component": "imurmurhash",
+    "version": "0.1.4",
+    "source": "https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz",
+    "texts": {
+      "https://raw.githubusercontent.com/jensyt/imurmurhash-js/0.1.4/LICENSE": "fa0943ddcaa857d901a9eb92254d89876297ecdfbc884d294a927df08ebcbbe8"
+    },
+    "context": {},
+    "attempts": [
+      "jensyt/imurmurhash-js@v0.1.4: package identity unconfirmed",
+      "jensyt/imurmurhash-js@0.1.4: identity matched"
+    ]
+  },
+  {
+    "component": "jimp-compact",
+    "version": "0.16.1",
+    "source": "https://registry.npmjs.org/jimp-compact/-/jimp-compact-0.16.1.tgz",
+    "texts": {},
+    "context": {},
+    "attempts": [
+      "nuxt-community/jimp-compact@c4cdbe12832de484d83d38aa0c14d7709f5ca657: identity matched",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "natural-compare",
+    "version": "1.4.0",
+    "source": "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz",
+    "texts": {},
+    "context": {},
+    "attempts": [
+      "litejs/natural-compare-lite@eec83eee67cfac84d6db30cdd65363f155673770: identity matched",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "stream-buffers",
+    "version": "2.2.0",
+    "source": "https://registry.npmjs.org/stream-buffers/-/stream-buffers-2.2.0.tgz",
+    "texts": {},
+    "context": {},
+    "attempts": [
+      "samcday/node-stream-buffer@17024f70e0107175ede0ebcfbe9de7102d8be25f: identity matched",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  },
+  {
+    "component": "structured-headers",
+    "version": "0.4.1",
+    "source": "https://registry.npmjs.org/structured-headers/-/structured-headers-0.4.1.tgz",
+    "texts": {},
+    "context": {},
+    "attempts": [
+      "evert/structured-header@f83b278e51d6b6cf565908342e0ca3f57f5b7bd1: identity matched",
+      "Registry archive verified; README/metadata checked for embedded MIT grant"
+    ]
+  }
+]

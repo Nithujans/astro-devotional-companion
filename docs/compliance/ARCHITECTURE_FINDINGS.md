@@ -1,0 +1,16 @@
+# Commercial delivery boundaries
+
+Reviewed 6 December 2026 against the current plan and S0-12 evidence. Customer access is hosted. The architecture decision places astronomical calculation on the server. A pricing model, framework choice or npm dependency classification alone cannot establish distribution rights.
+
+| Input | Repository and build evidence | Current distribution finding |
+|---|---|---|
+| Skyfield 1.53, jplephem 2.23, NumPy 2.3.5 | Candidate URLs, versions, wheel hashes and bundled time arrays in `docs/decisions/ephemeris-candidates.json`; application dependency roots in `apps/backend/pyproject.toml`, `apps/backend/uv.lock` and both client package locks | Server candidates only. The backend image venv inspection found no installed astronomy stack. No imports or distribution evidence in either client. |
+| DE440s, finals2000A.all, Leap_Second.dat | Candidate manifest; `apps/backend/.dockerignore` and Dockerfile copy only backend inputs. Compose uses separate web and backend contexts. | Prior external provenance checks only. No tracked DE440s file in the checkout. No client or server delivery established. Skyfield wheel-embedded tables are separate candidate data. |
+| Backend | `apps/backend/Dockerfile` uses uv sync --locked --no-dev; dev/test stage adds test packages. `image-evidence.json` lists the cached backend venv and dpkg database. | Server-side; lock inventory includes conditional and test inputs. OCI distribution to a customer would require reassessment. |
+| Web/PWA | `apps/web/Dockerfile` copies standalone server, .next/static and public. `apps/web/src/app/manifest.ts` names both PNG icons. Cached image paths appear in image-evidence.json. | Public icons, CSS and JS chunks are browser-delivered. Standalone Node and OS packages stay on server under hosted access. Individual third-party modules in minified chunks require final bundle tracing. |
+| Android and iOS | `apps/mobile/index.tsx`, app.json, package-lock.json and local dist/{android,ios}/metadata.json. Five exported PNGs on each platform matched React Native LogBox files by bytes. | Verified development JS exports only. Expo Go supplies its host runtime. Gradle catalog, podspec and Hermes entries in supplement.json are native candidates. Final AAB/APK, IPA, resolved Pods/Gradle graphs and device notices UNVERIFIED. |
+| Content and private data | Root data and content directories are outside client Docker contexts. Review templates and golden records are engineering inputs. | Private reference and source materials are excluded from notices and fixtures. Icon authorship, rights and future devotional/media permissions need documentary evidence. |
+
+## Notice delivery work
+
+Web: add a persistent Legal / Third-party notices link through `apps/web/src/app/layout.tsx`; serve approved texts through `apps/web/public/` or an application route. Verify the built static/standalone deployment links and offline PWA behavior if supported. Android and iOS: provide a reachable, accessible Legal screen from `apps/mobile/index.tsx` or its eventual navigator. Bundle approved texts with both binaries and test offline on each platform. Include native-library notices from the actual release builds. Do not publish local image paths or a source-inventory draft as the customer notice. No application UI was changed.

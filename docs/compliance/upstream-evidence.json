@@ -1,0 +1,373 @@
+[
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-darwin-arm64/-/sharp-libvips-darwin-arm64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-darwin-x64/-/sharp-libvips-darwin-x64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linux-arm/-/sharp-libvips-linux-arm-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linux-arm64/-/sharp-libvips-linux-arm64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linux-ppc64/-/sharp-libvips-linux-ppc64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linux-riscv64/-/sharp-libvips-linux-riscv64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linux-s390x/-/sharp-libvips-linux-s390x-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linuxmusl-arm64/-/sharp-libvips-linuxmusl-arm64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@img/sharp-libvips-linuxmusl-x64/-/sharp-libvips-linuxmusl-x64-1.3.5.tgz",
+    "revision": "2f980c03e4bdb18da89c4761bfd9828d6b4dd158",
+    "texts": {
+      "https://raw.githubusercontent.com/lovell/sharp-libvips/2f980c03e4bdb18da89c4761bfd9828d6b4dd158/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/asset-utils/-/asset-utils-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/babel-plugin-codegen/-/babel-plugin-codegen-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/codegen/-/codegen-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/community-cli-plugin/-/community-cli-plugin-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/debugger-shell/-/debugger-shell-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/dev-middleware/-/dev-middleware-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/gradle-plugin/-/gradle-plugin-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/js-polyfills/-/js-polyfills-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/normalize-colors/-/normalize-colors-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@react-native/virtualized-lists/-/virtualized-lists-0.88.1.tgz",
+    "revision": "c30b7f86850d47422637a64c70508e7411dbd8ea",
+    "texts": {
+      "https://raw.githubusercontent.com/react/react-native/c30b7f86850d47422637a64c70508e7411dbd8ea/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/babel-plugin-react-compiler/-/babel-plugin-react-compiler-1.0.0.tgz",
+    "revision": "5c15c1cd3442f28044217703b5625f98c40042ee",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/react/5c15c1cd3442f28044217703b5625f98c40042ee/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/hermes-compiler/-/hermes-compiler-260318099.0.5.tgz",
+    "revision": "9a115f15785851f4ff2747ebb090ddd066fc8ad2",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/hermes/9a115f15785851f4ff2747ebb090ddd066fc8ad2/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-babel-transformer/-/metro-babel-transformer-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-babel-transformer/-/metro-babel-transformer-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-cache-key/-/metro-cache-key-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-cache-key/-/metro-cache-key-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-cache/-/metro-cache-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-cache/-/metro-cache-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-config/-/metro-config-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-config/-/metro-config-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-core/-/metro-core-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-core/-/metro-core-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-file-map/-/metro-file-map-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-file-map/-/metro-file-map-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-minify-terser/-/metro-minify-terser-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-minify-terser/-/metro-minify-terser-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-resolver/-/metro-resolver-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-resolver/-/metro-resolver-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-runtime/-/metro-runtime-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-runtime/-/metro-runtime-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-source-map/-/metro-source-map-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-source-map/-/metro-source-map-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-symbolicate/-/metro-symbolicate-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-symbolicate/-/metro-symbolicate-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-transform-plugins/-/metro-transform-plugins-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-transform-plugins/-/metro-transform-plugins-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-transform-worker/-/metro-transform-worker-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro-transform-worker/-/metro-transform-worker-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro/-/metro-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/metro/-/metro-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/ob1/-/ob1-0.87.3.tgz",
+    "revision": "64235f626459da9569cb509974f5075366bdf6fa",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/64235f626459da9569cb509974f5075366bdf6fa/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/ob1/-/ob1-0.88.1.tgz",
+    "revision": "e4ac7723ec582631c5561843ab254708f6039b63",
+    "texts": {
+      "https://raw.githubusercontent.com/react/metro/e4ac7723ec582631c5561843ab254708f6039b63/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/react-devtools-core/-/react-devtools-core-6.1.5.tgz",
+    "revision": "5d87cd224452c68d09bef99656b6261e9772a210",
+    "texts": {
+      "https://raw.githubusercontent.com/facebook/react/5d87cd224452c68d09bef99656b6261e9772a210/LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    }
+  }
+]

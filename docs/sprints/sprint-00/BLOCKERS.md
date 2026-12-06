@@ -93,3 +93,5 @@ S0-10 mobile CI: local acceptance passed. Hosted run pending authorized publicat
 6 December 2026. S0-09 isolated compatibility check completed. Fingerprint-scoped minimatch 11.0.10 preserved tested behavior and audited clean. Adoption is pending; the project lockfile still resolves 10.2.6.
 
 6 December 2026. S0-09 mobile audit remediation completed locally. Scoped override adopted, zero audit findings, unchanged fingerprint and both development exports passing. Track upstream support for removal. [Verification and removal criteria](TEST_RESULTS.md#s0-09-mobile-override-adoption).
+
+6 December 2026. S0-10 hosted mobile CI VERIFIED for push commit 327312ea998acccdcd2458e3e0120492edfa6c01 containing the scoped override and regenerated lockfile. [Foundation run 21](https://github.com/Nithujans/astro-devotional-companion/actions/runs/47608943704), [mobile job](https://github.com/Nithujans/astro-devotional-companion/actions/runs/47608943704/job/145953919254): SUCCESS. Step 4 npm ci, step 5 npm test and step 6 npm run typecheck each completed successfully.

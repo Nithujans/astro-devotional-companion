@@ -1,0 +1,8 @@
+{
+  "Redis 7.4.12": {
+    "https://raw.githubusercontent.com/redis/redis/7.4.12/LICENSE.txt": "abffee3703161c0a6a0cd7f635b2c1ebb3b81bd199e9d18ea89652d678ae4287"
+  },
+  "PostgreSQL 16.16": {
+    "https://raw.githubusercontent.com/postgres/postgres/REL_16_16/COPYRIGHT": "3d6af92ff8a4c2cdf69afb1cf44edea727922f5cd0cf8b5f72b11cdecac8fdfd"
+  }
+}

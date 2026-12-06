@@ -10,8 +10,11 @@ Local engineering acceptance passed on 1 December 2026. Independent astronomical
 - [x] Execute calculation and golden suites; record missing independent reference inputs.
 - [x] Complete provenance templates and the security and privacy design.
 - [x] Validate quality checks, build and CI workflows; record execution limits.
+- [x] Verify hosted S0-10 CI. On 6 December 2026, all four jobs (backend, integration, secrets and mobile) passed in [foundation run #21](https://github.com/Nithujans/astro-devotional-companion/actions/runs/47608943704) for commit `327312ea998acccdcd2458e3e0120492edfa6c01`. See the [step outcomes](TEST_RESULTS.md).
 - [ ] Review decision owners, licence, references, staffing and sign-offs with the project owner.
 - [ ] Obtain explicit owner review of Sprint 0 evidence and record which dependent work can proceed.
+
+**Current disposition (6 December 2026).** Sprint 0 remains partially completed. Phase 1A remains gated on independent reference profiles, ephemeris licensing and validation, calculation conventions, reviewer appointments and explicit owner approval. Production recovery and legal approval remain unverified.
 
 ### Historical decision · 1 December 2026
 

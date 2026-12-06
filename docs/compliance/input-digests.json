@@ -1,0 +1,12 @@
+{
+  "apps/backend/uv.lock": "36a78f831dfec245d0d0e15c3590298071b5268849afeccfbf70efad5c80ab1e",
+  "apps/web/package-lock.json": "800946ab279075c690cc71793025830d739e40061cf59ec8f06d0f917a413abd",
+  "apps/mobile/package-lock.json": "8249363e8a5dfe23357b7a9cb0391f16725b3e8630680cfa8fc2a1c17d4557b8",
+  "apps/backend/pyproject.toml": "b81de7b7ef45b882a2bb181098d158421499e124556f7bd5ecf69bb205dbcd59",
+  "apps/web/package.json": "869ad139393bbe651d31126b43a19ba194b392540b10664365b5d545a84cbca6",
+  "apps/mobile/package.json": "3da2e5ef4eccb2c2276a430d4dd688b7e8ca393a7b6fd8dbdaf752a714c9db2f",
+  "docs/decisions/ephemeris-candidates.json": "e5721a7d34b442f91fdea886529e7381a95d35635a467714515ab13dee62b87f",
+  "apps/backend/Dockerfile": "47bd3c19c23958330c28b7ea36615265e79bafc52fe66375a0f0d65aa61bf178",
+  "apps/web/Dockerfile": "05920b1b661fe7fa1cc6b0bc04e00a2150a2ceef72dae3d1a9c2f3d321532bf9",
+  "docker-compose.yml": "28a9cca0dca9218448b93af0dea5e6a7b5dcadbf2de798ee45f15b672ada6135"
+}
