@@ -1,0 +1,5 @@
+--- a/docs/compliance/CLIENT_ONLY.md
++++ b/docs/compliance/CLIENT_ONLY.md
+@@ -22,0 +23,2 @@
++
++6 December 2026. The [production trace](evidence/client-only-27e20ea/REPORT.md) confirms client-only in the standalone server image. Browser inclusion is UNVERIFIED for all 17 chunks. Counsel remains PENDING.

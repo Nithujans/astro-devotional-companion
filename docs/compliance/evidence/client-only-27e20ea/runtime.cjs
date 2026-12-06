@@ -1,0 +1,1 @@
+const fs=require("fs"),p=require("path"),h=require("crypto");for(const f of [...fs.readdirSync(".next/static",{recursive:true}).filter(x=>x.endsWith(".js")).map(x=>p.join(".next/static",x)),"node_modules/client-only/index.js","node_modules/client-only/package.json"]){console.log(h.createHash("sha256").update(fs.readFileSync(f)).digest("hex"),f)}

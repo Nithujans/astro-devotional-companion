@@ -1,0 +1,7 @@
+client-only@0.0.1
+node_modules/client-only
+  client-only@"0.0.1" from styled-jsx@5.1.6
+  node_modules/styled-jsx
+    styled-jsx@"5.1.6" from next@16.4.6
+    node_modules/next
+      next@"^16.0.0" from the root project

@@ -1,0 +1,8 @@
+server\app\page_client-reference-manifest.js
+server\app\manifest.webmanifest\route_client-reference-manifest.js
+server\app\_global-error\page_client-reference-manifest.js
+server\app\_not-found\page_client-reference-manifest.js
+standalone\.next\server\app\page_client-reference-manifest.js
+standalone\.next\server\app\manifest.webmanifest\route_client-reference-manifest.js
+standalone\.next\server\app\_global-error\page_client-reference-manifest.js
+standalone\.next\server\app\_not-found\page_client-reference-manifest.js

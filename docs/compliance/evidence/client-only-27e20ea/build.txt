@@ -1,0 +1,44 @@
+**********************
+PowerShell transcript start
+Start time: 20261206214437
+Username: SAISD\saiku
+RunAs User: SAISD\saiku
+Configuration Name: 
+Machine: SAISD (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell\pwsh.dll -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$e='docs/compliance/evidence/client-only-27e20ea'
+New-Item -Type Directory -Path $e -Force | Out-Null
+Start-Transcript "$e/build.txt"
+git rev-parse HEAD
+git status --short
+rg -n 'client-only' apps/web/src apps/web/package.json
+docker build --progress=plain --target build -t astro-trace-build:27e20ea apps/web
+if ($LASTEXITCODE -eq 0) {
+docker run --rm astro-trace-build:27e20ea npm explain client-only
+docker build --progress=plain -t astro-trace-release:27e20ea apps/web
+docker image inspect --format '{{.Id}} {{json .RepoDigests}}' astro-trace-release:27e20ea
+}
+Stop-Transcript
+Process ID: 9344
+PSVersion: 7.6.9
+PSEdition: Core
+GitCommitId: 7.6.9
+OS: Microsoft Windows 10.0.26300
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is docs/compliance/evidence/client-only-27e20ea/build.txt
+
+
+
+
+
+
+
+**********************
+PowerShell transcript end
+End time: 20261206214709
+**********************
