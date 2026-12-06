@@ -127,3 +127,7 @@ S0-04 mobile Increment 4. Android reverse traversal passed for both tested left 
 S0-10 mobile CI integration completed locally. The independent Node 24 mobile job uses apps/mobile/package-lock.json and runs npm ci, npm test and npm run typecheck. Hosted GitHub Actions remains UNVERIFIED. Phase 1A remains gated.
 
 5 December 2026. S0-09 mobile audit triage completed. Three moderate package entries trace to two minimatch advisories through Expo fingerprinting. Remediation remains open with engineering pending a compatible upstream release or separately validated override. [Audit evidence](sprints/sprint-00/TEST_RESULTS.md#s0-09-mobile-dependency-audit-triage).
+
+6 December 2026. S0-09 isolated compatibility check completed. Fingerprint-scoped minimatch 11.0.10 preserved tested behavior and audited clean. Adoption is pending; the project lockfile still resolves 10.2.6.
+
+6 December 2026. S0-09 mobile audit remediation completed locally. Scoped override adopted, zero audit findings, unchanged fingerprint and both development exports passing. Track upstream support for removal. [Verification and removal criteria](sprints/sprint-00/TEST_RESULTS.md#s0-09-mobile-override-adoption).

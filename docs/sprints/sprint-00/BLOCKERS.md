@@ -89,3 +89,7 @@ B03 · 5 December public-proposal follow-up. Epoch/target/centre are now propose
 S0-10 mobile CI: local acceptance passed. Hosted run pending authorized publication of the workflow and S0-09 test files. npm ci reported three moderate vulnerabilities; engineering to triage the locked dependency tree under S0-09. Phase 1A remains gated.
 
 5 December 2026. S0-09 mobile audit triage completed. Three moderate package entries trace to two minimatch advisories through Expo fingerprinting. Remediation remains open with engineering pending a compatible upstream release or separately validated override. [Audit evidence](TEST_RESULTS.md#s0-09-mobile-dependency-audit-triage).
+
+6 December 2026. S0-09 isolated compatibility check completed. Fingerprint-scoped minimatch 11.0.10 preserved tested behavior and audited clean. Adoption is pending; the project lockfile still resolves 10.2.6.
+
+6 December 2026. S0-09 mobile audit remediation completed locally. Scoped override adopted, zero audit findings, unchanged fingerprint and both development exports passing. Track upstream support for removal. [Verification and removal criteria](TEST_RESULTS.md#s0-09-mobile-override-adoption).
