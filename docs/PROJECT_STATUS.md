@@ -125,3 +125,5 @@ S0-04 mobile Increment 4. Android reverse traversal passed for both tested left 
 5 December 2026. S0-09 mobile language-switch regression completed. From apps/mobile, npm.cmd test passed (1 test, 0 failures) and npm.cmd run typecheck passed. The owner reports Android font/display and physical-keyboard passes. Prior TalkBack observations stand. iOS VoiceOver remains UNVERIFIED.
 
 S0-10 mobile CI integration completed locally. The independent Node 24 mobile job uses apps/mobile/package-lock.json and runs npm ci, npm test and npm run typecheck. Hosted GitHub Actions remains UNVERIFIED. Phase 1A remains gated.
+
+5 December 2026. S0-09 mobile audit triage completed. Three moderate package entries trace to two minimatch advisories through Expo fingerprinting. Remediation remains open with engineering pending a compatible upstream release or separately validated override. [Audit evidence](sprints/sprint-00/TEST_RESULTS.md#s0-09-mobile-dependency-audit-triage).

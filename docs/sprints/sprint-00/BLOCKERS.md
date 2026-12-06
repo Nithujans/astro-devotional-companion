@@ -87,3 +87,5 @@ B03 · 5 December public-proposal follow-up. Epoch/target/centre are now propose
 5 December 2026. S0-04/S0-09 evidence update: owner reports Android physical-keyboard and font/display passes. Exact settings and device versions remain undocumented. iOS VoiceOver still requires separate testing.
 
 S0-10 mobile CI: local acceptance passed. Hosted run pending authorized publication of the workflow and S0-09 test files. npm ci reported three moderate vulnerabilities; engineering to triage the locked dependency tree under S0-09. Phase 1A remains gated.
+
+5 December 2026. S0-09 mobile audit triage completed. Three moderate package entries trace to two minimatch advisories through Expo fingerprinting. Remediation remains open with engineering pending a compatible upstream release or separately validated override. [Audit evidence](TEST_RESULTS.md#s0-09-mobile-dependency-audit-triage).
