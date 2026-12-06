@@ -55,3 +55,7 @@ The empty release-review.json is intentional. Any future entry is keyed to an in
 
 Regenerated the [notice index](THIRD_PARTY_NOTICES.md) from the saved evidence using `python -B scripts/compliance/audit.py --write`. The read-only verifier passed for 1,292 inventory rows and 685 archives. The npm SBOM check passed for 176 web and 467 mobile components. No DE440s file was present for a fresh checksum comparison. The release gate returned exit 1 with 536 NOASSERTION rows and 15 archives missing legal texts. Hosted execution remains unverified. The [release checklist](RELEASE_CHECKLIST.md) tracks delivery of reviewed notices separately for web, Android and iOS.
 See the [owner disposition](CLIENT_ONLY.md#owner-disposition-6-december-2026) for hosted-only scope, transitive retention and factual notice approval. Counsel and final browser tracing remain open.
+
+### Gitleaks finding dispositions, 6 December 2026
+
+The 12 generic-api-key findings in the 32-commit scan were SHA-256 metadata. Eleven matched the exact review_key field in RELEASE_INVENTORY.csv at historical lines 7, 52, 83, 102, 130, 144, 171, 314, 488, 524 and 566. The inventory generator hashes the sorted JSON row to identify it for review. The archive-evidence.json finding at line 653 matched the digest of the saved license_expression/data/license_key_index.json.ABOUT text, verified by hashing the content-addressed copy in texts/. The root .gitleaksignore records only those commit/path/rule/line fingerprints. Both files remain in scan scope.
