@@ -1,0 +1,22 @@
+{
+  "retrieved": "2026-12-06",
+  "requests": [
+    "https://registry.npmjs.org/jimp-compact",
+    "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/package.json",
+    "https://raw.githubusercontent.com/nuxt-community/jimp-compact/v0.16.1/package.json",
+    "https://raw.githubusercontent.com/nuxt-community/jimp-compact/0.16.1/package.json"
+  ],
+  "adjacent_stable_declarations": {
+    "0.12.1": "MIT",
+    "0.16.1": "MIT",
+    "0.16.2": "MIT"
+  },
+  "upstream_manifests": [
+    {
+      "url": "https://raw.githubusercontent.com/nuxt-community/jimp-compact/c4cdbe12832de484d83d38aa0c14d7709f5ca657/package.json",
+      "name": "jimp-compact",
+      "version": "0.0.0",
+      "license": "MIT"
+    }
+  ]
+}

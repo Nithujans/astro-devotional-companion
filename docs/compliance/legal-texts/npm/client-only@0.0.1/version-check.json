@@ -1,0 +1,9 @@
+{
+  "retrieved": "2026-12-06",
+  "requests": [
+    "https://registry.npmjs.org/client-only"
+  ],
+  "adjacent_stable_declarations": {
+    "0.0.1": "MIT"
+  }
+}

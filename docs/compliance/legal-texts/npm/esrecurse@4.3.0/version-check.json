@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-12-06",
+  "requests": [
+    "https://registry.npmjs.org/esrecurse",
+    "https://raw.githubusercontent.com/estools/esrecurse/8ceb63797813d9ac69572a671b95cf58ffdf35b6/package.json"
+  ],
+  "adjacent_stable_declarations": {
+    "4.2.1": "BSD-2-Clause",
+    "4.3.0": "BSD-2-Clause"
+  },
+  "upstream_manifests": [
+    {
+      "url": "https://raw.githubusercontent.com/estools/esrecurse/8ceb63797813d9ac69572a671b95cf58ffdf35b6/package.json",
+      "name": "esrecurse",
+      "version": "4.3.0",
+      "license": "BSD-2-Clause"
+    }
+  ]
+}

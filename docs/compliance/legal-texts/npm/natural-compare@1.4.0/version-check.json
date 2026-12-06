@@ -1,0 +1,27 @@
+{
+  "retrieved": "2026-12-06",
+  "requests": [
+    "https://registry.npmjs.org/natural-compare",
+    "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/package.json",
+    "https://raw.githubusercontent.com/litejs/natural-compare-lite/v1.4.0/package.json",
+    "https://raw.githubusercontent.com/litejs/natural-compare-lite/1.4.0/package.json"
+  ],
+  "adjacent_stable_declarations": {
+    "1.2.2": "MIT",
+    "1.4.0": "MIT"
+  },
+  "upstream_manifests": [
+    {
+      "url": "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/package.json",
+      "name": "natural-compare-lite",
+      "version": "1.4.0",
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/litejs/natural-compare-lite/v1.4.0/package.json",
+      "name": "natural-compare-lite",
+      "version": "1.4.0",
+      "license": "MIT"
+    }
+  ]
+}

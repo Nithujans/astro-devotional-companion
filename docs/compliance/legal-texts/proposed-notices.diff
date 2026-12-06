@@ -1,0 +1,20 @@
+--- a/docs/compliance/THIRD_PARTY_NOTICES.md
++++ b/docs/compliance/THIRD_PARTY_NOTICES.md
+@@ -2390,6 +2390,8 @@
+ - [package/license.txt](texts/ac68116ae73740de4190892f334992e449a124600924ec761e64319d3aac9e6e)
+ 
+ ### esrecurse 4.3.0
++
++- [package/esrecurse.js (opening comment)](legal-texts/npm/esrecurse@4.3.0/93a2af4d556efacc486b1b5863376a874463de44ae6f7e3e3d3d454a0589a374.txt)
+ 
+ [Source archive](https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz)
+ 
+@@ -3987,6 +3989,8 @@
+ 
+ ### stream-buffers 2.2.0
+ 
++- [package/UNLICENSE](legal-texts/npm/stream-buffers@2.2.0/ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83.txt)
++
+ [Source archive](https://registry.npmjs.org/stream-buffers/-/stream-buffers-2.2.0.tgz)
+ 
+ Legal text collection pending: NO_MATCHING_TEXT

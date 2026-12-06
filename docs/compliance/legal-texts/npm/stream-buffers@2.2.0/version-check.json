@@ -1,0 +1,20 @@
+{
+  "retrieved": "2026-12-06",
+  "requests": [
+    "https://registry.npmjs.org/stream-buffers",
+    "https://raw.githubusercontent.com/samcday/node-stream-buffer/17024f70e0107175ede0ebcfbe9de7102d8be25f/package.json"
+  ],
+  "adjacent_stable_declarations": {
+    "2.1.0": null,
+    "2.2.0": "Unlicense",
+    "3.0.0": "Unlicense"
+  },
+  "upstream_manifests": [
+    {
+      "url": "https://raw.githubusercontent.com/samcday/node-stream-buffer/17024f70e0107175ede0ebcfbe9de7102d8be25f/package.json",
+      "name": "stream-buffers",
+      "version": "2.2.0",
+      "license": "Unlicense"
+    }
+  ]
+}

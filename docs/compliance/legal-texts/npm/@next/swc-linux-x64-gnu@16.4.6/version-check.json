@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-06",
+  "requests": [
+    "https://registry.npmjs.org/%40next%2Fswc-linux-x64-gnu",
+    "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/crates/next-napi-bindings/npm/linux-x64-gnu/package.json",
+    "https://raw.githubusercontent.com/vercel/next.js/16.4.6/crates/next-napi-bindings/npm/linux-x64-gnu/package.json"
+  ],
+  "adjacent_stable_declarations": {
+    "15.5.29": "MIT",
+    "16.4.6": "MIT",
+    "16.5.0": "MIT"
+  },
+  "upstream_manifests": [
+    {
+      "url": "https://raw.githubusercontent.com/vercel/next.js/v16.4.6/crates/next-napi-bindings/npm/linux-x64-gnu/package.json",
+      "name": "@next/swc-linux-x64-gnu",
+      "version": "0.0.0",
+      "license": "MIT"
+    }
+  ]
+}
