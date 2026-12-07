@@ -38,3 +38,8 @@ def sign_dms(mas: int) -> str:
     degrees, seconds = divmod(seconds, 3600)
     minutes, seconds = divmod(seconds, 60)
     return f"{degrees:02d}°{minutes:02d}′{seconds:02d}″"
+
+
+def navamsa_sign(sidereal_mas: int) -> int:
+    """BR-07.2: one-based D9 sign for an integer sidereal longitude."""
+    return normalize(sidereal_mas) // (SIGN_MAS // 9) % 12 + 1
