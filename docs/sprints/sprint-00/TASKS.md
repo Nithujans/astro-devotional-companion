@@ -167,3 +167,4 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 8 December 2026 — S0-07: BPHS Pisces 30°00′ closes Mercury at 0y 0m 0d; Aries 0°00′ opens Ketu at 7y 0m 0d. ASTRO normalizes both 360° and 0° to the opening Ketu period. Existing gates remain open.
 8 December 2026 — S0-07 birth-balance coverage assessed. One independent lord-order and duration table across the three cycles is recommended. First civil end date and Moon-position validation remain separate open items.
 8 December 2026 — S0-07: all 27 sidereal Nakshatra starts matched the BPHS lord and full duration, including Ketu (7 years) at 0°, 120° and 240°. Arithmetic coverage for supplied longitudes only.
+8 December 2026 — S0-07: reviewed first Dasha civil end date. D-07 whole-year stepping is documented; first-end derivation remains blocked on the GAP-04 arithmetic contract and an independent dated reference. No fixture added.
