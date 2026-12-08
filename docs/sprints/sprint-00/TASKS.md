@@ -176,3 +176,7 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 9 December 2026 · S0-09 mobile invalid-input regression complete. S0-04 iOS VoiceOver remains OPEN / UNVERIFIED pending device or simulator access. [Test evidence](TEST_RESULTS.md)
 
 9 December 2026 · S0-09 mobile calculator retry regression complete. English and Tamil failure messages, preserved longitude and successful manual retry verified. [Results](TEST_RESULTS.md)
+
+9 December 2026 · S0-09 web recovery increment complete. Edge verified bilingual 503 handling, retained input and successful retry. [Test evidence](TEST_RESULTS.md)
+
+9 December 2026 · S0-10 complete local web browser suite PASS, three tests in one Edge run. Hosted verification for the expanded suite remains open. [Test record](TEST_RESULTS.md)

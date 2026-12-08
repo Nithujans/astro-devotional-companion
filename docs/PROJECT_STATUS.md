@@ -154,3 +154,7 @@ Sprint 0 S0-12: Tamizharasu supplied a scoped written view on client-only 0.0.1 
 9 December 2026 · S0-09 verified bilingual mobile handling of out-of-range minutes. The physical Android demo remains complete. iOS VoiceOver is open pending a separate test. [Sprint results](sprints/sprint-00/TEST_RESULTS.md)
 
 9 December 2026 · S0-09 mobile calculator recovery passed simulated failure and retry with the same longitude. All four mobile component tests and TypeScript passed. [Sprint evidence](sprints/sprint-00/TEST_RESULTS.md)
+
+9 December 2026 · S0-09 web calculator recovery passed the focused browser test and web TypeScript check. The S0-04 iOS VoiceOver check remains open. [Sprint results](sprints/sprint-00/TEST_RESULTS.md)
+
+9 December 2026 · S0-10 verified shell navigation, live Dasha calculation and simulated recovery together locally (3/3). Hosted evidence for this suite remains pending. [Sprint results](sprints/sprint-00/TEST_RESULTS.md)
