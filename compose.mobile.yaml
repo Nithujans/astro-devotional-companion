@@ -1,0 +1,5 @@
+# Optional local Expo Go access. Set ASTRO_LAN_IP to the development PC's Wi-Fi IPv4.
+services:
+  backend:
+    ports:
+      - "${ASTRO_LAN_IP:?Set ASTRO_LAN_IP}:8001:8000"

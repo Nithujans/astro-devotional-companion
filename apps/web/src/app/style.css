@@ -46,3 +46,45 @@ dd {
   margin: 0;
   font-weight: 600;
 }
+
+.calculator {
+  max-width: 42rem;
+  background: #fffdf7;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid #c6cebf;
+  border-radius: 0.8rem;
+}
+.calculator h2 {
+  margin: 0;
+}
+.calculator form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+}
+.calculator label {
+  display: grid;
+  gap: 0.3rem;
+}
+.calculator select,
+.calculator input,
+.calculator button {
+  font: inherit;
+  color: inherit;
+  min-height: 3rem;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #647466;
+  border-radius: 0.4rem;
+}
+.calculator input {
+  width: 6rem;
+}
+.calculator button {
+  color: white;
+  background: #214532;
+  cursor: pointer;
+}
+.calculator strong {
+  font-size: 1.35rem;
+}

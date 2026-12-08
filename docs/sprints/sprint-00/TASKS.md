@@ -1,5 +1,7 @@
 # Sprint 0 board
 
+8 December 2026 · S0-04 internal client verification with the M05 calculator. Web and Android JavaScript implementation and automated demo complete. Next, verify Sagittarius 13°40′ on a physical Android phone and switch English → Tamil → English. Physical acceptance and existing phase gates remain open. [Test evidence](TEST_RESULTS.md#supplied-longitude-dasha-demo)
+
 **Current public-case checkpoint, 5 December 2026.** Public case specification PROPOSED. Four outstanding artifact checks completed; acceptance and execution remain gated. [Evidence](../../decisions/ephemeris-candidates.json).
 
 **S0-12 · 4 December 2026.** Product direction recorded: exclude Swiss Ephemeris and pursue Skyfield/JPL on the server. B03 remains open for artifact and rights evidence. Next, document exact releases, kernel provenance, checksums and permitted use. The public case and TC-REF-01 remain unexecuted for independent comparison. [Acceptance criteria](../../decisions/DECISION_REGISTER.md#s0-12-server-side-ephemeris-decision)
@@ -168,3 +170,5 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 8 December 2026 — S0-07 birth-balance coverage assessed. One independent lord-order and duration table across the three cycles is recommended. First civil end date and Moon-position validation remain separate open items.
 8 December 2026 — S0-07: all 27 sidereal Nakshatra starts matched the BPHS lord and full duration, including Ketu (7 years) at 0°, 120° and 240°. Arithmetic coverage for supplied longitudes only.
 8 December 2026 — S0-07: reviewed first Dasha civil end date. D-07 whole-year stepping is documented; first-end derivation remains blocked on the GAP-04 arithmetic contract and an independent dated reference. No fixture added.
+
+8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. The Sagittarius 13°40′ Venus result and the switch back to English still await physical confirmation. No video or frames added to Git.

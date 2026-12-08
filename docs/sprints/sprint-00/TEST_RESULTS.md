@@ -337,3 +337,30 @@ D-07 and BR-05.2 specify calendar-year addition for whole years. birth_balance()
 B04 / SRS GAP-04 remains open for the owner to resolve through the Dasha arithmetic contract: order of whole-year/month/day steps, fractional year/month basis, precision and rounding stage/mode, month-end and missing leap-day policy, time zone and endpoint inclusion. For subperiods also specify parent start and allocation of residuals. AC-05.1's provisional one-day tolerance cannot select any of these rules.
 
 The plan example lacks a confirmed birth instant and its first end is supplied as an input. BPHS duration examples lack an independently supported civil end with matching conventions. No new date fixture. Existing golden suite: 62 passed; manifest integrity passed with zero independently validated profiles.
+
+## Supplied-longitude Dasha demo
+
+8 December 2026. Internal M05 demo using the existing birth_balance() function. Sagittarius 13°40′ is 15,220 absolute arcminutes. The API returned Venus, 19 years, 6 months and zero days using 360-day years and 30-day months. English and Tamil labels show the same duration. Evidence covers arithmetic for supplied coordinates only. Civil dates and independent astronomical validation remain open.
+
+| Check | Local result |
+| --- | --- |
+| Backend pytest, Ruff and mypy | 124 tests passed. Lint passed. mypy reported success for 12 source files. |
+| Web typecheck, lint and unit tests | Passed, 2 unit tests. Compose production web build succeeded. |
+| Web Edge with PLAYWRIGHT_CHANNEL=msedge and npm run test:e2e | 2 passed, including the live English → Tamil → English demo. Initial exact getByLabel locator timed out for the select. Rerun passed using its accessible combobox role and name. |
+| Mobile npm run typecheck and npm test with ASTRO_TEST_API_URL pointing to the LAN backend | Typecheck passed, 2 component tests passed, including the live API result. |
+| Mobile npm run export:android | Development bundle exported (713 modules). Expo Metro status returned packager-status:running. Physical phone verification pending. |
+
+Local startup in PowerShell from the checkout, using the PC's current Wi-Fi IPv4 on a trusted LAN:
+
+```powershell
+$env:ASTRO_LAN_IP = '<PC Wi-Fi IPv4>'
+docker compose -p astro-m05 --env-file .env.example -f docker-compose.yml -f compose.mobile.yaml up -d --build --wait
+cd apps/mobile
+$env:EXPO_PUBLIC_API_BASE_URL = "http://${env:ASTRO_LAN_IP}:8001"
+$env:REACT_NATIVE_PACKAGER_HOSTNAME = $env:ASTRO_LAN_IP
+npm.cmd run start -- --lan --port 8081
+```
+
+Open http://localhost:3000 on the PC. On the same Wi-Fi, scan the terminal QR with Expo Go or enter exp://<PC Wi-Fi IPv4>:8081 manually. Tap Calculate, then switch languages. Expected Tamil result is **சுக்கிரன் — 19 ஆண்டுகள், 6 மாதங்கள்**.
+
+8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. The Sagittarius 13°40′ Venus result and the switch back to English still await physical confirmation. No video or frames added to Git.

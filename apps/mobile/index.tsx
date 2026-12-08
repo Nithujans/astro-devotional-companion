@@ -1,4 +1,5 @@
 import { registerRootComponent } from "expo";
+import Calculator from "./Calculator";
 import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 
@@ -35,6 +36,7 @@ function App() {
             );
           })}
         </View>
+        <Calculator lang={language.id} />
       </View>
     </ScrollView>
   );

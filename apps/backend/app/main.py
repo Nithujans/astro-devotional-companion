@@ -5,6 +5,7 @@ from fastapi.responses import JSONResponse
 
 from app.config import Settings
 from app.errors import install_error_handling
+from app.modules.dasha.api import router as dasha_router
 from app.probes import Probe, check, postgres_ready, redis_ready
 from app.security import ApiCorsMiddleware, ResponsePolicyMiddleware
 
@@ -47,5 +48,6 @@ def create_app(
             headers={"Cache-Control": "no-store"},
         )
 
+    app.include_router(dasha_router)
     app.include_router(router)
     return app
