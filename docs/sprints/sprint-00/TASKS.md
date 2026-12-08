@@ -1,6 +1,6 @@
 # Sprint 0 board
 
-8 December 2026 · S0-04 internal client verification with the M05 calculator. Web and Android JavaScript implementation and automated demo complete. Next, verify Sagittarius 13°40′ on a physical Android phone and switch English → Tamil → English. Physical acceptance and existing phase gates remain open. [Test evidence](TEST_RESULTS.md#supplied-longitude-dasha-demo)
+8 December 2026 · S0-04 internal client verification with the M05 calculator. Web and Android JavaScript implementation and automated demo complete. The owner verified Sagittarius 13°40′ on physical Android across English → Tamil → English, completing this demo. Phase 1A remains gated. [Test evidence](TEST_RESULTS.md#supplied-longitude-dasha-demo)
 
 **Current public-case checkpoint, 5 December 2026.** Public case specification PROPOSED. Four outstanding artifact checks completed; acceptance and execution remain gated. [Evidence](../../decisions/ephemeris-candidates.json).
 
@@ -171,4 +171,8 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 8 December 2026 — S0-07: all 27 sidereal Nakshatra starts matched the BPHS lord and full duration, including Ketu (7 years) at 0°, 120° and 240°. Arithmetic coverage for supplied longitudes only.
 8 December 2026 — S0-07: reviewed first Dasha civil end date. D-07 whole-year stepping is documented; first-end derivation remains blocked on the GAP-04 arithmetic contract and an independent dated reference. No fixture added.
 
-8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. The Sagittarius 13°40′ Venus result and the switch back to English still await physical confirmation. No video or frames added to Git.
+8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. In a subsequent physical Android check, the owner reported Sagittarius 13°40′ displayed “Venus — 19 years, 6 months” in English and “சுக்கிரன் — 19 ஆண்டுகள், 6 மாதங்கள்” in Tamil. Both results PASS. The owner confirmed that switching back to English without recalculating displayed “Venus — 19 years, 6 months”. Physical Android round-trip PASS. No video or frames added to Git.
+
+9 December 2026 · S0-09 mobile invalid-input regression complete. S0-04 iOS VoiceOver remains OPEN / UNVERIFIED pending device or simulator access. [Test evidence](TEST_RESULTS.md)
+
+9 December 2026 · S0-09 mobile calculator retry regression complete. English and Tamil failure messages, preserved longitude and successful manual retry verified. [Results](TEST_RESULTS.md)

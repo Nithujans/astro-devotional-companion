@@ -348,7 +348,7 @@ The plan example lacks a confirmed birth instant and its first end is supplied a
 | Web typecheck, lint and unit tests | Passed, 2 unit tests. Compose production web build succeeded. |
 | Web Edge with PLAYWRIGHT_CHANNEL=msedge and npm run test:e2e | 2 passed, including the live English → Tamil → English demo. Initial exact getByLabel locator timed out for the select. Rerun passed using its accessible combobox role and name. |
 | Mobile npm run typecheck and npm test with ASTRO_TEST_API_URL pointing to the LAN backend | Typecheck passed, 2 component tests passed, including the live API result. |
-| Mobile npm run export:android | Development bundle exported (713 modules). Expo Metro status returned packager-status:running. Physical phone verification pending. |
+| Mobile npm run export:android | Development bundle exported (713 modules). Expo Metro status returned packager-status:running. See the subsequent physical phone result below. |
 
 Local startup in PowerShell from the checkout, using the PC's current Wi-Fi IPv4 on a trusted LAN:
 
@@ -363,4 +363,8 @@ npm.cmd run start -- --lan --port 8081
 
 Open http://localhost:3000 on the PC. On the same Wi-Fi, scan the terminal QR with Expo Go or enter exp://<PC Wi-Fi IPv4>:8081 manually. Tap Calculate, then switch languages. Expected Tamil result is **சுக்கிரன் — 19 ஆண்டுகள், 6 மாதங்கள்**.
 
-8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. The Sagittarius 13°40′ Venus result and the switch back to English still await physical confirmation. No video or frames added to Git.
+8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. In a subsequent physical Android check, the owner reported Sagittarius 13°40′ displayed “Venus — 19 years, 6 months” in English and “சுக்கிரன் — 19 ஆண்டுகள், 6 மாதங்கள்” in Tamil. Both results PASS. The owner confirmed that switching back to English without recalculating displayed “Venus — 19 years, 6 months”. Physical Android round-trip PASS. No video or frames added to Git.
+
+9 December 2026 · S0-09 mobile calculator regression. After a successful balance, entering 60 arcminutes cleared the stale balance, displayed range guidance in English and Tamil, and sent no additional API request. From apps/mobile, npm test passed all 3 component tests and npm run typecheck passed. S0-04 iOS VoiceOver remains OPEN / UNVERIFIED.
+
+9 December 2026 · S0-09 mobile request recovery PASS (component test, simulated network failure and recovery). Virgo 12°00′ persisted with both localized alerts. Switching languages made no extra call. The Tamil retry sent the same 9,720 arcminutes, cleared the alert and displayed the supplied Moon balance of 8 years, 6 months in both languages. From apps/mobile: npm.cmd test (4/4 passed), npm.cmd run typecheck (exit 0).

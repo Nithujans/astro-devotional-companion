@@ -1,6 +1,6 @@
 # ASTRO project status
 
-Internal M05 demo, 8 December 2026. The web and Expo clients calculate the starting Mahadasha and its remaining duration from a supplied sidereal Moon longitude through FastAPI. The Sagittarius 13°40′ demo passed in Edge and the mobile component with the running API. Physical Expo Go acceptance is pending. Phase 1A remains gated. [Test evidence](sprints/sprint-00/TEST_RESULTS.md#supplied-longitude-dasha-demo)
+Internal M05 demo, 8 December 2026. The web and Expo clients calculate the starting Mahadasha and its remaining duration from a supplied sidereal Moon longitude through FastAPI. The Sagittarius 13°40′ demo passed in Edge and the mobile component with the running API. The owner also confirmed the full English → Tamil → English round trip in Android Expo Go. Phase 1A remains gated. [Test evidence](sprints/sprint-00/TEST_RESULTS.md#supplied-longitude-dasha-demo)
 
 **Current public-case checkpoint, 5 December 2026.** The four outstanding public-case artifacts were retrieved and coverage metadata verified. Six candidate wheels now match PyPI digests. The proposed public case remains unexecuted. [Manifest](decisions/ephemeris-candidates.json).
 
@@ -149,4 +149,8 @@ Sprint 0 S0-12: Tamizharasu supplied a scoped written view on client-only 0.0.1 
 8 December 2026 — S0-07: all 27 sidereal Nakshatra starts matched the BPHS lord and full duration, including Ketu (7 years) at 0°, 120° and 240°. Arithmetic coverage for supplied longitudes only.
 8 December 2026 — S0-07: reviewed first Dasha civil end date. D-07 whole-year stepping is documented; first-end derivation remains blocked on the GAP-04 arithmetic contract and an independent dated reference. No fixture added.
 
-8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. The Sagittarius 13°40′ Venus result and the switch back to English still await physical confirmation. No video or frames added to Git.
+8 December 2026 · S0-04 physical Android Expo Go. Owner recording shows Virgo 12°40′ returning Moon — 8 years, retained as சந்திரன் — 8 ஆண்டுகள் after switching to Tamil. The Tamil calculator also displayed a result after editing the inputs again. In a subsequent physical Android check, the owner reported Sagittarius 13°40′ displayed “Venus — 19 years, 6 months” in English and “சுக்கிரன் — 19 ஆண்டுகள், 6 மாதங்கள்” in Tamil. Both results PASS. The owner confirmed that switching back to English without recalculating displayed “Venus — 19 years, 6 months”. Physical Android round-trip PASS. No video or frames added to Git.
+
+9 December 2026 · S0-09 verified bilingual mobile handling of out-of-range minutes. The physical Android demo remains complete. iOS VoiceOver is open pending a separate test. [Sprint results](sprints/sprint-00/TEST_RESULTS.md)
+
+9 December 2026 · S0-09 mobile calculator recovery passed simulated failure and retry with the same longitude. All four mobile component tests and TypeScript passed. [Sprint evidence](sprints/sprint-00/TEST_RESULTS.md)
