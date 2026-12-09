@@ -1,0 +1,102 @@
+{
+  "lockSHA256": "800946ab279075c690cc71793025830d739e40061cf59ec8f06d0f917a413abd",
+  "packages": [
+    {
+      "name": "@humanfs/types",
+      "version": "0.15.0",
+      "integrity": "sha512-ZZ1w0aoQkwuUuC7Yf+7sdeaNfqQiiLcSRbfI08oAxqLtpXQr9AIVX7Ay7HLDuiLYAaFPu8oBYNq/QIi9URHJ3Q==",
+      "dev": true,
+      "parents": [
+        "node_modules/@humanfs/core",
+        "node_modules/@humanfs/node"
+      ],
+      "members": [
+        "node_modules/@humanfs/types/CHANGELOG.md",
+        "node_modules/@humanfs/types/README.md",
+        "node_modules/@humanfs/types/package.json",
+        "node_modules/@humanfs/types/src/hfs-types.ts",
+        "node_modules/@humanfs/types/tsconfig.json"
+      ],
+      "code": {
+        "node_modules/@humanfs/types/src/hfs-types.ts": "a3befb11eea960f9285e5122e7df6c428c7b5bf0f0e73713bbbe085c17c2916e"
+      },
+      "exports": {
+        ".": {
+          "types": "./src/hfs-types.ts"
+        },
+        "./package.json": "./package.json"
+      },
+      "transpiled": "/**\n * @fileoverview The types file for the hfs package.\n * @author Nicholas C. Zakas\n */\nexport {};"
+    },
+    {
+      "name": "esrecurse",
+      "version": "4.3.0",
+      "integrity": "sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==",
+      "dev": true,
+      "parents": [
+        "node_modules/eslint-scope"
+      ],
+      "members": [
+        "node_modules/esrecurse/.babelrc",
+        "node_modules/esrecurse/README.md",
+        "node_modules/esrecurse/esrecurse.js",
+        "node_modules/esrecurse/gulpfile.babel.js",
+        "node_modules/esrecurse/package.json"
+      ],
+      "code": {
+        "node_modules/esrecurse/esrecurse.js": "aa99847033c240a621fe987f0e06b754f388f22abd11a05bdf9cdd00794b7350",
+        "node_modules/esrecurse/gulpfile.babel.js": "fb47567884ee5dddc084a93db85d940f0874dbb4a1863820c6c317a3a83e62b1"
+      }
+    },
+    {
+      "name": "natural-compare",
+      "version": "1.4.0",
+      "integrity": "sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==",
+      "dev": true,
+      "parents": [
+        "node_modules/@typescript-eslint/eslint-plugin",
+        "node_modules/eslint"
+      ],
+      "members": [
+        "node_modules/natural-compare/README.md",
+        "node_modules/natural-compare/index.js",
+        "node_modules/natural-compare/package.json"
+      ],
+      "code": {
+        "node_modules/natural-compare/index.js": "15f5c6fd3086eb01f2beede34bf23a84f3ca2b9f4a87ec86c1bfc2045b99c6e3"
+      }
+    }
+  ],
+  "nft": [
+    {
+      "path": ".next/next-minimal-server.js.nft.json",
+      "sha256": "e7a707f73b5b1d1afa55659296ef9cc2f329e9ce63cf17dc0ba7d7f422f83c6e",
+      "matches": []
+    },
+    {
+      "path": ".next/next-server.js.nft.json",
+      "sha256": "11a5bc9f2d567a04b32b9337cb3b2b2ba437a1d4f08ede96ce4c77a96bc8599e",
+      "matches": []
+    },
+    {
+      "path": ".next/server/app/_global-error/page.js.nft.json",
+      "sha256": "6ea4cf164a7bd2d24b1a9ce928292dc67d3fdb6d6ce9d6414d8ebc671d9aa910",
+      "matches": []
+    },
+    {
+      "path": ".next/server/app/_not-found/page.js.nft.json",
+      "sha256": "6ea4cf164a7bd2d24b1a9ce928292dc67d3fdb6d6ce9d6414d8ebc671d9aa910",
+      "matches": []
+    },
+    {
+      "path": ".next/server/app/manifest.webmanifest/route.js.nft.json",
+      "sha256": "5c362a94c0f8c4dde3eeda468a84b31441c8661578611767298d4f7518012b90",
+      "matches": []
+    },
+    {
+      "path": ".next/server/app/page.js.nft.json",
+      "sha256": "ed709251729c1a23aceefb7ec98b34e20455a89013f8c5a660db2d3f496a6677",
+      "matches": []
+    }
+  ]
+}
