@@ -194,3 +194,5 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 9 December 2026 · S0-10 reconciled [foundation run 37](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48253956641). Backend, integration, mobile and secrets passed. Commercial release eligibility failed. Sprint 0 remains partially completed; see the [completion report](COMPLETION_REPORT.md).
 
 9 December 2026 · S0-12 archive reconciliation complete. Final artifact traces, applicable notice delivery and scoped review remain open by package. [Release checklist](../../compliance/RELEASE_CHECKLIST.md)
+
+9 December 2026 · S0-12 [web candidate trace](../../compliance/evidence/web-deps-e868059/REPORT.md). Three dev dependencies confirmed at build time. Standalone package files absent; bundled retention remains unverified in the server and browser. Commercial release remains blocked.

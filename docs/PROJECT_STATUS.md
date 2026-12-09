@@ -172,3 +172,5 @@ Sprint 0 S0-12: Tamizharasu supplied a scoped written view on client-only 0.0.1 
 9 December 2026 · S0-10 reconciled [foundation run 37](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48253956641). Backend, integration, mobile and secrets passed. Commercial release eligibility failed. Sprint 0 remains partially completed; see the [completion report](sprints/sprint-00/COMPLETION_REPORT.md).
 
 9 December 2026 · S0-12 reconciled all 15 run #37 archive identities against collected texts, shipping evidence and scoped counsel review. Commercial release remains BLOCKED. [Evidence and roles](compliance/RELEASE_CHECKLIST.md#run-37-archive-reconciliation--9-december-2026)
+
+9 December 2026 · S0-12 [web candidate trace](compliance/evidence/web-deps-e868059/REPORT.md). Three dev dependencies confirmed at build time. Standalone package files absent; bundled retention remains unverified in the server and browser. Commercial release remains blocked.

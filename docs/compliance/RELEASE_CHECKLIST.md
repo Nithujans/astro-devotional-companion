@@ -31,3 +31,5 @@ Current disposition: BLOCKED. A successful engineering build does not complete a
 | stream-buffers 2.2.0 · mobile build input | [Exact archive record](legal-texts/npm/stream-buffers@2.2.0/record.json): package/UNLICENSE recovered. | Mobile engineering: trace Android and iOS separately and reconcile the collected text with notices for any retained copy. No additional text retrieval needed. |
 
 Engineering should attach release identifiers, artifact hashes, trace paths and matched inventory review keys. For distributed components, verify notices in the actual web, Android or iOS client. For exclusions, retain the build-to-release evidence for human review. The owner coordinates publisher requests and counsel follow-up. Preserve the recorded owner approval and package-specific counsel disposition. Release eligibility also depends on the other independent checklist items above.
+
+9 December 2026 · S0-12 [web candidate trace](evidence/web-deps-e868059/REPORT.md). Three dev dependencies confirmed at build time. Standalone package files absent; bundled retention remains unverified in the server and browser. Commercial release remains blocked.
