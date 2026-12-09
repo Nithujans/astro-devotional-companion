@@ -108,3 +108,30 @@ Use decimal round-to-nearest (ties to even as an explicit test convention), norm
 The Indian Institute of Astrophysics catalogues the 1989 volume (record 9366). The offline comparator’s historical discussion locates the dated table on printed p. 512 and the revised-anchor footnote on p. 556. Neither page was available for direct inspection. The local ephemeris PDF found was the 2024 edition. [IIA holding](https://library.iiap.res.in/cgi-bin/koha/opac-detail.pl?biblionumber=9366) · [Table locator, Appendix E](https://www.astro.com/swisseph/swisseph3.pdf#page=57)
 
 Obtain both complete printed pages with headings and footnotes, and the time-convention explanation if referenced. Use the first unambiguously dated 1989 row other than the flagged 10 May entry. Transcribe the value, time standard, frame and precision before running the candidate. Compare the unrounded candidate at the same instant and frame after decimal rounding to the row’s printed unit (ties to even by test convention). A printed tenths-of-an-arcsecond row would require agreement at 0.1″; actual precision and expected value remain unset. Both historical checks remain blocked.
+
+### Second modern benchmark from IAE 2025
+
+The corrected IAE 2025, printed p. 374 (PDF p. 380), and IAE 2024, printed p. 376, give the same J2000.0 mean origin of 23°51′25.53″, the same T = (JD − 2451545)/36525 and the same five signed polynomial coefficients. Both cite Capitaine et al. (2003). The 2025 table footer on printed p. 415 (PDF p. 421) confirms the same true convention as the 2024 footer: add nutation in longitude to the mean ayanamsa. The printed relation alone does not specify a unique nutation series.
+
+**Frozen book expectation for the modern profile:** 1 May 2025, 05:29 IST (30 April 2025, 23:59 UTC), true ayanamsa **24°12′39.7″**. The date and digits were read from printed p. 415, second date column, first row; the same row also appears at the bottom of the first date column. The heading gives 05:29, and the calendar explanation on printed p. 372 identifies IST and its +05:30 offset. This date is beyond the last row in the 2024 comparison table. Compare the unrounded true result at that instant after decimal rounding to the nearest 0.1″, ties to even as ASTRO’s test convention. Record the signed residual. Use alongside the verified 1 January 2024 row. These are independent published expectations for candidate testing; no candidate calculation was run. The historical 1989 checks remain open.
+
+**Provenance:** the supplied ZIP matched a fresh HTTPS retrieval from the [publisher](https://packolkata.imd.gov.in/download/IAE2025.zip), SHA-256 `b63b94e2138e8efca945bf0eaf2d8d06ef6cc619b2f092d360a51da49d6c6733`. Extracted `IAE_PDF_2025_Corrected.pdf` SHA-256: `584ea1e4bbfc89ea206ffb026602dc0fedb4c4f37a8f45e5a5f1cc7c5e618bb0`. These are locally calculated hashes.
+
+### Modern nutation model and strength of the table evidence
+
+Both editions identify the same rigorous reduction: the full IAU 2000A nutation series with the adjustments for IAU 2006 precession. For longitude the printed expression is equivalent to Δψ = Δψ₂₀₀₀ₐ × [1 + (0.4697 − 2.7774 T) × 10⁻⁶]. The multiplier is dimensionless. T = (JD_TT − 2451545.0)/36525 in Julian centuries. Convert the table’s IST instant to TT before evaluation. The accompanying obliquity term Δε is a separate quantity; only longitude nutation Δψ enters the scalar ayanamsa sum. Visually checked in [IAE 2024](https://packolkata.imd.gov.in/download/IAE2024.zip), printed p. 440 (PDF p. 447), and [IAE 2025](https://packolkata.imd.gov.in/download/IAE2025.zip), printed p. 438 (PDF p. 444), under “Reduction for nutation - rigorous formulae”.
+
+The explanation explicitly connects this series to the daily 0h TT nutation tables (pp. 18–32). The ayanamsa tables (2024 p. 417; 2025 p. 415) explicitly add nutation in longitude to mean ayanamsa. Neither those footers nor the ayanamsa polynomial explanations (2024 p. 376; 2025 p. 374) name the nutation series or cross-reference the rigorous reduction. Using adjusted 2000A for the modern ayanamsa is therefore a source-supported implementation hypothesis. The daily nutation table epoch is distinct from the 05:29 IST benchmark instant.
+
+Retain both independent true-value checks: 2024-01-01 05:29 IST → 24°11′27.1″ and 2025-05-01 05:29 IST → 24°12′39.7″. Compare after rounding to 0.1″ with the existing ties-to-even convention and record unrounded residuals. Agreement at this precision cannot identify a unique series. This review inspected published definitions only; numerical candidate results and historical D-01 verification remain open.
+
+### Modern IAE two-row numerical replay
+
+Run `python -B frame-fork/evaluate_modern_iae.py` from the prepared evaluation directory. The offline run used Skyfield 1.53 built-in time data, the printed fifth-degree mean polynomial, and full IAU 2000A longitude nutation with the printed IAU 2006 adjustment. Both 05:29 IST inputs correspond to 23:59 UTC on the previous date; TT − UTC is 69.184 s. All angle columns below use arcseconds. Residual is computed true minus printed true, before rounding.
+
+| TT instant | Mean | Adjusted Δψ | True | Signed residual | Nearest 0.1″ / frozen |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 2024-01-01 00:00:09.184 | 87092.435927059 | −5.359093675 | 87087.076833383 | −0.023166617 | 87087.1 / 87087.1 PASS |
+| 2025-05-01 00:00:09.184 | 87159.356117627 | +0.306460595 | 87159.662578222 | −0.037421778 | 87159.7 / 87159.7 PASS |
+
+Exit 0, 2/2 passed with decimal round-half-even. The expected numbers are transcribed from the previously frozen table entries. The calculation uses no Swiss calls, coefficients or outputs. This confirms agreement at the printed precision for these instants. The model attribution remains indirect and the historical IAE 1989 source gate remains open.

@@ -206,3 +206,9 @@ M03 / D-01 · JyotishGanit 0.1.7 fork inspection found a fixed True Chitra Paksh
 D-01 · The [proposed independent Lahiri specification](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#d-01-proposed-independent-lahiri-specification) records the revised IAE anchor, mean/true frame handling, fork consumers and acceptance checks. Original-page and off-epoch table corroboration remain open.
 
 D-01 source follow-up: the official IAE 2024 table on p. 417 was visually verified; its precession model changed in 2021. The 1989 anchor page and a historical-model off-epoch row remain outstanding. [Acceptance tests and sources](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#d-01-published-value-test-definitions-10-december-2026).
+
+M03 / D-01 · IAE 2025 p. 415 supplies the second modern true-ayanamsa benchmark (1 May 2025). The 2024/2025 polynomial and mean-to-true convention agree. Historical-source verification remains open. [Evidence](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#second-modern-benchmark-from-iae-2025).
+
+M03 / D-01 · Both modern IAE editions specify IAU 2000A nutation with IAU 2006 adjustments and TT centuries. The ayanamsa footers identify the longitude term; their link to that particular series is inferred. [Source pages and unchanged benchmarks](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#modern-nutation-model-and-strength-of-the-table-evidence).
+
+M03 / D-01 · Offline modern IAE replay passed both frozen true-ayanamsa rows at 0.1″ precision using adjusted IAU 2000A. Residuals were −0.02317″ (2024) and −0.03742″ (2025). Historical D-01 remains open. [Results](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#modern-iae-two-row-numerical-replay).
