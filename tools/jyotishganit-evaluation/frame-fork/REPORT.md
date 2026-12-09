@@ -102,3 +102,9 @@ Panchanga and Vimshottari receive that chart value. Divisional charts inherit D1
 | Off-epoch true table value | For the 2024 publication model, require the true result to round to 24°11′27.1″ at the stated civil instant (nearest 0.1″). Reject a mean-only result. For the historical model, report the signed residual as a cross-edition diagnostic until a model-matched historical row is obtained. |
 
 Use decimal round-to-nearest (ties to even as an explicit test convention), normalize circular differences, and record the unrounded residual. These are specifications for future tests. Neither was executed against a Lahiri implementation; neither expected value comes from a candidate or a Swiss runtime call. Historical implementation acceptance still needs a legible p. 556 and a dated row under the historical model.
+
+### Historical source retrieval
+
+The Indian Institute of Astrophysics catalogues the 1989 volume (record 9366). The offline comparator’s historical discussion locates the dated table on printed p. 512 and the revised-anchor footnote on p. 556. Neither page was available for direct inspection. The local ephemeris PDF found was the 2024 edition. [IIA holding](https://library.iiap.res.in/cgi-bin/koha/opac-detail.pl?biblionumber=9366) · [Table locator, Appendix E](https://www.astro.com/swisseph/swisseph3.pdf#page=57)
+
+Obtain both complete printed pages with headings and footnotes, and the time-convention explanation if referenced. Use the first unambiguously dated 1989 row other than the flagged 10 May entry. Transcribe the value, time standard, frame and precision before running the candidate. Compare the unrounded candidate at the same instant and frame after decimal rounding to the row’s printed unit (ties to even by test convention). A printed tenths-of-an-arcsecond row would require agreement at 0.1″; actual precision and expected value remain unset. Both historical checks remain blocked.
