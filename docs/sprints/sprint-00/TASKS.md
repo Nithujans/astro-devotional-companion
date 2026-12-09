@@ -198,3 +198,7 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 9 December 2026 · S0-12 [web candidate trace](../../compliance/evidence/web-deps-e868059/REPORT.md). Three dev dependencies confirmed at build time. Standalone package files absent; bundled retention remains unverified in the server and browser. Commercial release remains blocked.
 
 9 December 2026 · S0-12 [private webpack trace summary](../../compliance/evidence/web-deps-e868059/private-build-summary/REPORT.md): three exact lint-tool packages absent from the node and browser compiler graphs. All 23 compiler JS chunks matched the original candidate. Unmatched generated artifacts remain unverified. Commercial release remains blocked.
+
+9 December 2026 · S0-12 recorded three [inventory dispositions](../../compliance/RELEASE_CHECKLIST.md) for candidate e868059. Verified exclusion covers 7 server and 16 browser webpack chunks. Copied or unmatched artifacts lacking provenance remain UNVERIFIED.
+
+9 December 2026 · S0-12 [copied polyfill evidence](../../compliance/evidence/web-deps-e868059/POLYFILL.md). Runtime bytes match both exact upstream npm archive members. The three lint packages have no identified source import or declared runtime dependency path; embedded-code attribution remains UNVERIFIED. Release gate active.

@@ -35,3 +35,17 @@ Engineering should attach release identifiers, artifact hashes, trace paths and 
 9 December 2026 · S0-12 [web candidate trace](evidence/web-deps-e868059/REPORT.md). Three dev dependencies confirmed at build time. Standalone package files absent; bundled retention remains unverified in the server and browser. Commercial release remains blocked.
 
 9 December 2026 · S0-12 [private webpack trace summary](evidence/web-deps-e868059/private-build-summary/REPORT.md): three exact lint-tool packages absent from the node and browser compiler graphs. All 23 compiler JS chunks matched the original candidate. Unmatched generated artifacts remain unverified. Commercial release remains blocked.
+
+### Inventory dispositions for webpack-built code · 9 December 2026
+
+Candidate `e868059a21ca86aca9a498401cc5a4c2650067db`, build ID `DwssYqvZSnXQIzDzdDt5u`. Each row maps to one exact [inventory identity](RELEASE_INVENTORY.csv). Engineering checked the empty module-hit lists and matched every chunk path and SHA-256 in the [compiler comparison](evidence/web-deps-e868059/private-build-summary/chunk-comparison.json) against the [original candidate inventory](evidence/web-deps-e868059/artifact-evidence.json).
+
+| Inventory component | Version | Webpack server code (7 chunks) | Webpack browser code (16 chunks) | Other artifacts lacking provenance |
+|---|---|---|---|---|
+| @humanfs/types | 0.15.0 | VERIFIED EXCLUDED | VERIFIED EXCLUDED | UNVERIFIED |
+| esrecurse | 4.3.0 | VERIFIED EXCLUDED | VERIFIED EXCLUDED | UNVERIFIED |
+| natural-compare | 1.4.0 | VERIFIED EXCLUDED | VERIFIED EXCLUDED | UNVERIFIED |
+
+UNVERIFIED covers the copied polyfill, server launcher, prebuilt or vendored fragments, and generated files outside graph coverage wherever provenance is missing. This includes the browser manifests under different build IDs and the two server manifests with differing paths or bytes. A matching file digest alone cannot identify the sources of a copied file. Engineering needs generator inputs or upstream provenance tied to the original artifact digest to close those entries. Whole-release inventory status for all three remains PENDING rights and artifact reconciliation. Commercial release remains BLOCKED.
+
+9 December 2026 · S0-12 [copied polyfill evidence](evidence/web-deps-e868059/POLYFILL.md). Runtime bytes match both exact upstream npm archive members. The three lint packages have no identified source import or declared runtime dependency path; embedded-code attribution remains UNVERIFIED. Release gate active.
