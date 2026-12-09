@@ -36,3 +36,21 @@ At the saved UTC instant 2025-06-15 19:27:30, the reference apparent geocentric 
 With fork minus reference as the sign convention, the tropical contribution is −1.092772104153″ and the correction contributes −0.014375161503″. The observed sidereal difference is −1.107147265566″. The closure residual is +8.95e−11″, consistent with floating-point arithmetic. This split identifies where the difference enters; attribution within the tropical calculation remains untested.
 
 Reproduction: run `python -B frame-fork/compare_moon_components.py` in the prepared isolated evaluation. Exit 0. The fixture hash and saved fork sidereal result were checked. Calendar-year convention checks remain open.
+
+## moon_before geometric and apparent tropical longitude · 10 December 2026
+
+For 2025-06-15 19:27:30 UTC, both engines received the frozen TT JD 2460842.31156463. We used Earth-centred, ICRS-axis Cartesian vectors and projected every vector through the same Skyfield true ecliptic/equinox-of-date rotation. Signs below are fork minus reference.
+
+| Stage | Moshier longitude (°) | DE421/Skyfield longitude (°) | Gap (″) |
+| --- | ---: | ---: | ---: |
+| Geometric | 317.52433782246044 | 317.5240341187433 | −1.093333382 |
+| Light-time applied | 317.52075988047216 | 317.5204552464253 | −1.096682569 |
+| Apparent | 317.5241430636342 | 317.5238396357543 | −1.092340368 |
+
+The geometric-to-apparent shifts were −0.701131774″ (reference) and −0.700138760″ (fork). Differential light-time contributed −0.003349187″; the remaining apparent corrections together contributed +0.004342201″. Their net +0.000993014″ offsets a small part of the geometric difference.
+
+**Reconciliation.** Returning to the original Skyfield UTC construction moves the fork by −0.000012617″ (−23.14 μs from the shared scalar TT). Switching from the common rotation/ICRS output path to the reference engine’s native tropical output at TT moves the reference by +0.000419119″. Its original UT call reproduced its native TT longitude at the reported precision. Thus −1.092340368″ − 0.000012617″ − 0.000419119″ = −1.092772104″.
+
+**Limits.** The engines retain different lunar models, DE421 and Moshier. A common instant and projection isolate the geometric difference but do not identify which model is more accurate. The apparent stage uses each engine’s own correction implementation. The aberration and deflection contributions were measured jointly. The native-frame difference includes the reference engine’s orientation and output conventions; this comparison does not isolate a particular rotation term.
+
+**Reproduction.** In the prepared offline environment run `python -B frame-fork/trace_tropical.py`. Exit 0. The script checks the returned Swiss flags, reproduces the earlier tropical gap and verifies the frozen fixture SHA-256 before and after. For the geometric, astrometric and apparent stages respectively, Swiss requested/returned flags were 137268/138868, 138788/138852 and 137252/137316. Calendar-year checks remain open. [Swiss flag definitions](https://www.astro.com/swisseph/swephprg.htm) · [Skyfield position definitions](https://rhodesmill.org/skyfield/positions.html)
