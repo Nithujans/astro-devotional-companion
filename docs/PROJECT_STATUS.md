@@ -194,3 +194,5 @@ Sprint 0 S0-12: Tamizharasu supplied a scoped written view on client-only 0.0.1 
 9 December 2026
 
 The internal M05 backend now exposes the current Mahadasha balance and eight subsequent full periods for a supplied sidereal Moon longitude. Existing balance clients retain their API. The focused API suite passed (5 tests) and the backend regression suite passed (128 tests). Sprint 0 remains open, Phase 1A remains gated and commercial release remains blocked. [Test evidence](sprints/sprint-00/TEST_RESULTS.md#internal-m05-mahadasha-sequence)
+
+9 December 2026 · JyotishGanit 0.1.7 isolated accuracy evaluation completed. Eight synthetic cases were replayed twice. Required frame/Dasha-date, time serialization and supported-range problems prevent adoption; Lahiri and external Kundli date validation remain unverified. Production dependencies and calculation engine preserved. [Evaluation](../tools/jyotishganit-evaluation/REPORT.md).

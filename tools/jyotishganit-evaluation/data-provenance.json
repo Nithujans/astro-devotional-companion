@@ -1,0 +1,20 @@
+[
+  {
+    "file": "de421.bsp",
+    "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de421.bsp",
+    "bytes": 16788480,
+    "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc"
+  },
+  {
+    "file": "hip_main.dat",
+    "url": "https://vizier.cfa.harvard.edu/vizier/ftp/cats/1/239/hip_main.dat",
+    "bytes": 53316318,
+    "sha256": "58ceabb104d647160d9437ce6e513a02a036bb4ad9f8879a5a22fd52943616e0"
+  },
+  {
+    "file": "sefstars.txt",
+    "url": "https://raw.githubusercontent.com/aloistr/swisseph/master/ephe/sefstars.txt",
+    "bytes": 136787,
+    "sha256": "a9e3fbc1ac121f36458e2829848b41913d5d13b90c2b8c905bfb3811cea55599"
+  }
+]

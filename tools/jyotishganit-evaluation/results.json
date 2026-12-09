@@ -1,0 +1,5317 @@
+[
+  {
+    "case": "ordinary",
+    "feature": "D1_ascendant_sign",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_ascendant_degrees",
+    "expected": 125.98511061262542,
+    "actual": 125.98440512793437,
+    "difference": 0.0007054846910534707,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "Moon_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "Moon_pada",
+    "expected": 2,
+    "actual": 2,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "Panchanga_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_ascendant",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "tithi",
+    "expected": 19,
+    "actual": 19,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Sun",
+    "expected": 60.16279663180449,
+    "actual": 60.16279997522963,
+    "difference": 3.343425134971767e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Sun",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Sun",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Moon",
+    "expected": 285.4726646309347,
+    "actual": 285.47231828775136,
+    "difference": 0.00034634318330972746,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Moon",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Moon",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Mars",
+    "expected": 124.60078221298885,
+    "actual": 124.60078788306132,
+    "difference": 5.670072482644173e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Mars",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Mars",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Mercury",
+    "expected": 77.76715804398839,
+    "actual": 77.76715375422613,
+    "difference": 4.2897622734017204e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Mercury",
+    "expected": "Pisces",
+    "actual": "Pisces",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Mercury",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Jupiter",
+    "expected": 67.01197541343211,
+    "actual": 67.01189920151823,
+    "difference": 7.621191389262094e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Jupiter",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Jupiter",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Venus",
+    "expected": 14.951762401399188,
+    "actual": 14.951766488018038,
+    "difference": 4.086618844212353e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Venus",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Venus",
+    "expected": 9,
+    "actual": 9,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Saturn",
+    "expected": 337.0848729075462,
+    "actual": 337.0848354831864,
+    "difference": 3.7424359788928996e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Saturn",
+    "expected": "Virgo",
+    "actual": "Virgo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Saturn",
+    "expected": 8,
+    "actual": 8,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Rahu",
+    "expected": 328.5494850348608,
+    "actual": 328.5493255426186,
+    "difference": 0.0001594922422327727,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Rahu",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Rahu",
+    "expected": 7,
+    "actual": 7,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D1_longitude_Ketu",
+    "expected": 148.54948503486082,
+    "actual": 148.5493255426186,
+    "difference": 0.0001594922422327727,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "D9_Ketu",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "whole_sign_house_Ketu",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_0",
+    "expected": "Moon",
+    "actual": "Moon",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_0_start_date",
+    "expected": "2021-05-08",
+    "actual": "2021-08-13",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_0_end_date",
+    "expected": "2031-05-08",
+    "actual": "2031-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_1",
+    "expected": "Mars",
+    "actual": "Mars",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_1_start_date",
+    "expected": "2031-05-08",
+    "actual": "2031-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_1_end_date",
+    "expected": "2038-05-08",
+    "actual": "2038-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_2",
+    "expected": "Rahu",
+    "actual": "Rahu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_2_start_date",
+    "expected": "2038-05-08",
+    "actual": "2038-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_2_end_date",
+    "expected": "2056-05-08",
+    "actual": "2056-08-13",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_3",
+    "expected": "Jupiter",
+    "actual": "Jupiter",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_3_start_date",
+    "expected": "2056-05-08",
+    "actual": "2056-08-13",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_3_end_date",
+    "expected": "2072-05-08",
+    "actual": "2072-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_4",
+    "expected": "Saturn",
+    "actual": "Saturn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_4_start_date",
+    "expected": "2072-05-08",
+    "actual": "2072-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_4_end_date",
+    "expected": "2091-05-09",
+    "actual": "2091-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_5",
+    "expected": "Mercury",
+    "actual": "Mercury",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_5_start_date",
+    "expected": "2091-05-09",
+    "actual": "2091-08-14",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_5_end_date",
+    "expected": "2108-05-09",
+    "actual": "2108-08-15",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_6",
+    "expected": "Ketu",
+    "actual": "Ketu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_6_start_date",
+    "expected": "2108-05-09",
+    "actual": "2108-08-15",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_6_end_date",
+    "expected": "2115-05-10",
+    "actual": "2115-08-16",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_7",
+    "expected": "Venus",
+    "actual": "Venus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_7_start_date",
+    "expected": "2115-05-10",
+    "actual": "2115-08-16",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_7_end_date",
+    "expected": "2135-05-10",
+    "actual": "2135-08-16",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_lord_8",
+    "expected": "Sun",
+    "actual": "Sun",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_8_start_date",
+    "expected": "2135-05-10",
+    "actual": "2135-08-16",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "dasha_8_end_date",
+    "expected": "2141-05-10",
+    "actual": "2141-08-15",
+    "difference": 97.69919277616897,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ordinary",
+    "feature": "external_dasha_date_reference",
+    "expected": "matching independent Kundli date output",
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately."
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_1",
+    "expected": "2038-08-14",
+    "actual": "2038-08-14",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_2",
+    "expected": "2056-08-14",
+    "actual": "2056-08-13",
+    "difference": 0.38552,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_3",
+    "expected": "2072-08-13",
+    "actual": "2072-08-14",
+    "difference": 0.10176,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_4",
+    "expected": "2091-08-14",
+    "actual": "2091-08-14",
+    "difference": 0.8708400000000001,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_5",
+    "expected": "2108-08-14",
+    "actual": "2108-08-15",
+    "difference": 0.35812,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_6",
+    "expected": "2115-08-15",
+    "actual": "2115-08-16",
+    "difference": 0.7945200000000001,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_7",
+    "expected": "2135-08-16",
+    "actual": "2135-08-16",
+    "difference": 0.1272,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_calendar_year_end_8",
+    "expected": "2141-08-16",
+    "actual": "2141-08-15",
+    "difference": 0.46184000000000003,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "serialized_UTC_birth",
+    "expected": "2025-06-15T05:00:00+00:00",
+    "actual": "2025-06-15T10:30:00+00:00",
+    "difference": 19800.0,
+    "tolerance": 0,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ordinary",
+    "feature": "ASTRO_Lahiri_ascendant",
+    "expected": 125.97188948471401,
+    "actual": 125.98440512793437,
+    "difference": 0.012515643220353923,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": "Candidate True Chitra Paksha and required Lahiri are different conventions."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_ascendant_sign",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_ascendant_degrees",
+    "expected": 149.7790890938997,
+    "actual": 149.77837107745967,
+    "difference": 0.0007180164400324429,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "Moon_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "Moon_pada",
+    "expected": 2,
+    "actual": 2,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "Panchanga_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_ascendant",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "tithi",
+    "expected": 19,
+    "actual": 19,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Sun",
+    "expected": 60.23481177942557,
+    "actual": 60.23481507398327,
+    "difference": 3.2945577004284132e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Sun",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Sun",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Moon",
+    "expected": 286.4513651255804,
+    "actual": 286.4510213054101,
+    "difference": 0.000343820170314757,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Moon",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Moon",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Mars",
+    "expected": 124.6427311543947,
+    "actual": 124.64273679497265,
+    "difference": 5.640577967369609e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Mars",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Mars",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Mercury",
+    "expected": 77.90230371166999,
+    "actual": 77.90229938904363,
+    "difference": 4.3226263528595155e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Mercury",
+    "expected": "Pisces",
+    "actual": "Pisces",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Mercury",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Jupiter",
+    "expected": 67.02915343963205,
+    "actual": 67.02907720213393,
+    "difference": 7.623749812069036e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Jupiter",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Jupiter",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Venus",
+    "expected": 15.029987107976606,
+    "actual": 15.02999118891097,
+    "difference": 4.080934360217725e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Venus",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Venus",
+    "expected": 9,
+    "actual": 9,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Saturn",
+    "expected": 337.0883223461758,
+    "actual": 337.0882849491103,
+    "difference": 3.739706551186828e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Saturn",
+    "expected": "Virgo",
+    "actual": "Virgo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Saturn",
+    "expected": 8,
+    "actual": 8,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Rahu",
+    "expected": 328.54549534936746,
+    "actual": 328.54533585509205,
+    "difference": 0.0001594942754081785,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Rahu",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Rahu",
+    "expected": 7,
+    "actual": 7,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D1_longitude_Ketu",
+    "expected": 148.54549534936746,
+    "actual": 148.54533585509205,
+    "difference": 0.0001594942754081785,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "D9_Ketu",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "whole_sign_house_Ketu",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_0",
+    "expected": "Moon",
+    "actual": "Moon",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_0_start_date",
+    "expected": "2020-08-13",
+    "actual": "2020-11-18",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_0_end_date",
+    "expected": "2030-08-13",
+    "actual": "2030-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_1",
+    "expected": "Mars",
+    "actual": "Mars",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_1_start_date",
+    "expected": "2030-08-13",
+    "actual": "2030-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_1_end_date",
+    "expected": "2037-08-13",
+    "actual": "2037-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_2",
+    "expected": "Rahu",
+    "actual": "Rahu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_2_start_date",
+    "expected": "2037-08-13",
+    "actual": "2037-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_2_end_date",
+    "expected": "2055-08-14",
+    "actual": "2055-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_3",
+    "expected": "Jupiter",
+    "actual": "Jupiter",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_3_start_date",
+    "expected": "2055-08-14",
+    "actual": "2055-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_3_end_date",
+    "expected": "2071-08-14",
+    "actual": "2071-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_4",
+    "expected": "Saturn",
+    "actual": "Saturn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_4_start_date",
+    "expected": "2071-08-14",
+    "actual": "2071-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_4_end_date",
+    "expected": "2090-08-14",
+    "actual": "2090-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_5",
+    "expected": "Mercury",
+    "actual": "Mercury",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_5_start_date",
+    "expected": "2090-08-14",
+    "actual": "2090-11-19",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_5_end_date",
+    "expected": "2107-08-15",
+    "actual": "2107-11-21",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_6",
+    "expected": "Ketu",
+    "actual": "Ketu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_6_start_date",
+    "expected": "2107-08-15",
+    "actual": "2107-11-21",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_6_end_date",
+    "expected": "2114-08-15",
+    "actual": "2114-11-21",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_7",
+    "expected": "Venus",
+    "actual": "Venus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_7_start_date",
+    "expected": "2114-08-15",
+    "actual": "2114-11-21",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_7_end_date",
+    "expected": "2134-08-15",
+    "actual": "2134-11-21",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_lord_8",
+    "expected": "Sun",
+    "actual": "Sun",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_8_start_date",
+    "expected": "2134-08-15",
+    "actual": "2134-11-21",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "dasha_8_end_date",
+    "expected": "2140-08-14",
+    "actual": "2140-11-20",
+    "difference": 97.69963796076388,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "external_dasha_date_reference",
+    "expected": "matching independent Kundli date output",
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately."
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_1",
+    "expected": "2037-11-19",
+    "actual": "2037-11-19",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_2",
+    "expected": "2055-11-19",
+    "actual": "2055-11-19",
+    "difference": 0.61448,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_3",
+    "expected": "2071-11-19",
+    "actual": "2071-11-19",
+    "difference": 0.10176,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_4",
+    "expected": "2090-11-19",
+    "actual": "2090-11-19",
+    "difference": 0.12916,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_5",
+    "expected": "2107-11-19",
+    "actual": "2107-11-21",
+    "difference": 1.35812,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_6",
+    "expected": "2114-11-21",
+    "actual": "2114-11-21",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_7",
+    "expected": "2134-11-21",
+    "actual": "2134-11-21",
+    "difference": 0.1272,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_calendar_year_end_8",
+    "expected": "2140-11-21",
+    "actual": "2140-11-20",
+    "difference": 0.46184000000000003,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "serialized_UTC_birth",
+    "expected": "2025-06-15T06:48:35+00:00",
+    "actual": "2025-06-15T12:18:35+00:00",
+    "difference": 19800.0,
+    "tolerance": 0,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_before",
+    "feature": "ASTRO_Lahiri_ascendant",
+    "expected": 149.76586178584182,
+    "actual": 149.77837107745967,
+    "difference": 0.012509291617845975,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": "Candidate True Chitra Paksha and required Lahiri are different conventions."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_ascendant_sign",
+    "expected": "Virgo",
+    "actual": "Virgo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_ascendant_degrees",
+    "expected": 150.22065599576464,
+    "actual": 150.21993791832566,
+    "difference": 0.0007180774389894395,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "Moon_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "Moon_pada",
+    "expected": 2,
+    "actual": 2,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "Panchanga_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_ascendant",
+    "expected": "Capricorn",
+    "actual": "Capricorn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "tithi",
+    "expected": 19,
+    "actual": 19,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Sun",
+    "expected": 60.23613822255884,
+    "actual": 60.236141516215866,
+    "difference": 3.2936570164565637e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Sun",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Sun",
+    "expected": 10,
+    "actual": 10,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Moon",
+    "expected": 286.4694025363939,
+    "actual": 286.469058770095,
+    "difference": 0.0003437662988972079,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Moon",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Moon",
+    "expected": 5,
+    "actual": 5,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Mars",
+    "expected": 124.6435038942957,
+    "actual": 124.64350953435553,
+    "difference": 5.6400598396066925e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Mars",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Mars",
+    "expected": 12,
+    "actual": 12,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Mercury",
+    "expected": 77.90479083227851,
+    "actual": 77.9047865090318,
+    "difference": 4.323246713511253e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Mercury",
+    "expected": "Pisces",
+    "actual": "Pisces",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Mercury",
+    "expected": 10,
+    "actual": 10,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Jupiter",
+    "expected": 67.02946985068677,
+    "actual": 67.02939361267252,
+    "difference": 7.623801423051191e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Jupiter",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Jupiter",
+    "expected": 10,
+    "actual": 10,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Venus",
+    "expected": 15.031428166298586,
+    "actual": 15.031432247147954,
+    "difference": 4.080849379306528e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Venus",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Venus",
+    "expected": 8,
+    "actual": 8,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Saturn",
+    "expected": 337.088385800135,
+    "actual": 337.08834840358173,
+    "difference": 3.7396553238977503e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Saturn",
+    "expected": "Virgo",
+    "actual": "Virgo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Saturn",
+    "expected": 7,
+    "actual": 7,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Rahu",
+    "expected": 328.54542186328484,
+    "actual": 328.54526236895265,
+    "difference": 0.00015949433219475395,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Rahu",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Rahu",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D1_longitude_Ketu",
+    "expected": 148.54542186328484,
+    "actual": 148.54526236895265,
+    "difference": 0.00015949433219475395,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "D9_Ketu",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "whole_sign_house_Ketu",
+    "expected": 12,
+    "actual": 12,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_0",
+    "expected": "Moon",
+    "actual": "Moon",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_0_start_date",
+    "expected": "2020-08-08",
+    "actual": "2020-11-13",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_0_end_date",
+    "expected": "2030-08-08",
+    "actual": "2030-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_1",
+    "expected": "Mars",
+    "actual": "Mars",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_1_start_date",
+    "expected": "2030-08-08",
+    "actual": "2030-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_1_end_date",
+    "expected": "2037-08-08",
+    "actual": "2037-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_2",
+    "expected": "Rahu",
+    "actual": "Rahu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_2_start_date",
+    "expected": "2037-08-08",
+    "actual": "2037-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_2_end_date",
+    "expected": "2055-08-09",
+    "actual": "2055-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_3",
+    "expected": "Jupiter",
+    "actual": "Jupiter",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_3_start_date",
+    "expected": "2055-08-09",
+    "actual": "2055-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_3_end_date",
+    "expected": "2071-08-09",
+    "actual": "2071-11-15",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_4",
+    "expected": "Saturn",
+    "actual": "Saturn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_4_start_date",
+    "expected": "2071-08-09",
+    "actual": "2071-11-15",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_4_end_date",
+    "expected": "2090-08-09",
+    "actual": "2090-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_5",
+    "expected": "Mercury",
+    "actual": "Mercury",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_5_start_date",
+    "expected": "2090-08-09",
+    "actual": "2090-11-14",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_5_end_date",
+    "expected": "2107-08-10",
+    "actual": "2107-11-16",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_6",
+    "expected": "Ketu",
+    "actual": "Ketu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_6_start_date",
+    "expected": "2107-08-10",
+    "actual": "2107-11-16",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_6_end_date",
+    "expected": "2114-08-10",
+    "actual": "2114-11-16",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_7",
+    "expected": "Venus",
+    "actual": "Venus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_7_start_date",
+    "expected": "2114-08-10",
+    "actual": "2114-11-16",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_7_end_date",
+    "expected": "2134-08-10",
+    "actual": "2134-11-16",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_lord_8",
+    "expected": "Sun",
+    "actual": "Sun",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_8_start_date",
+    "expected": "2134-08-10",
+    "actual": "2134-11-16",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "dasha_8_end_date",
+    "expected": "2140-08-10",
+    "actual": "2140-11-15",
+    "difference": 97.69964349248843,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "external_dasha_date_reference",
+    "expected": "matching independent Kundli date output",
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately."
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_1",
+    "expected": "2037-11-14",
+    "actual": "2037-11-14",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_2",
+    "expected": "2055-11-14",
+    "actual": "2055-11-14",
+    "difference": 0.61448,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_3",
+    "expected": "2071-11-14",
+    "actual": "2071-11-15",
+    "difference": 0.10176,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_4",
+    "expected": "2090-11-15",
+    "actual": "2090-11-14",
+    "difference": 0.12916,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_5",
+    "expected": "2107-11-14",
+    "actual": "2107-11-16",
+    "difference": 1.35812,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_6",
+    "expected": "2114-11-16",
+    "actual": "2114-11-16",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_7",
+    "expected": "2134-11-16",
+    "actual": "2134-11-16",
+    "difference": 0.1272,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_calendar_year_end_8",
+    "expected": "2140-11-16",
+    "actual": "2140-11-15",
+    "difference": 0.46184000000000003,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "serialized_UTC_birth",
+    "expected": "2025-06-15T06:50:35+00:00",
+    "actual": "2025-06-15T12:20:35+00:00",
+    "difference": 19800.0,
+    "tolerance": 0,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "ascendant_after",
+    "feature": "ASTRO_Lahiri_ascendant",
+    "expected": 150.20742857380623,
+    "actual": 150.21993791832566,
+    "difference": 0.012509344519429533,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": "Candidate True Chitra Paksha and required Lahiri are different conventions."
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_ascendant_sign",
+    "expected": "Pisces",
+    "actual": "Pisces",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_ascendant_degrees",
+    "expected": 340.67321978993556,
+    "actual": 340.67206225812254,
+    "difference": 0.0011575318130212509,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "Moon_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "Moon_pada",
+    "expected": 4,
+    "actual": 4,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "Panchanga_nakshatra",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_ascendant",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "tithi",
+    "expected": 20,
+    "actual": 20,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Sun",
+    "expected": 60.73812603433126,
+    "actual": 60.7381289953198,
+    "difference": 2.960988524591812e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Sun",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Sun",
+    "expected": 4,
+    "actual": 4,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Moon",
+    "expected": 293.3241340149387,
+    "actual": 293.3238264740316,
+    "difference": 0.0003075409071016111,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Moon",
+    "expected": "Cancer",
+    "actual": "Cancer",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Moon",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Mars",
+    "expected": 124.93616389156895,
+    "actual": 124.9361693375167,
+    "difference": 5.445947749649349e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Mars",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Mars",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Mercury",
+    "expected": 78.84051469059462,
+    "actual": 78.84051016183409,
+    "difference": 4.5287605416888255e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Mercury",
+    "expected": "Pisces",
+    "actual": "Pisces",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Mercury",
+    "expected": 4,
+    "actual": 4,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Jupiter",
+    "expected": 67.14923954313709,
+    "actual": 67.14916313092188,
+    "difference": 7.641221520771069e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Jupiter",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Jupiter",
+    "expected": 4,
+    "actual": 4,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Venus",
+    "expected": 15.577415213050882,
+    "actual": 15.577419242546092,
+    "difference": 4.029495215718271e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Venus",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Venus",
+    "expected": 2,
+    "actual": 2,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Saturn",
+    "expected": 337.1121888538643,
+    "actual": 337.11215164791366,
+    "difference": 3.7205950661700626e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Saturn",
+    "expected": "Virgo",
+    "actual": "Virgo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Saturn",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Rahu",
+    "expected": 328.51761054345224,
+    "actual": 328.51745103554674,
+    "difference": 0.0001595079054936832,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Rahu",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Rahu",
+    "expected": 12,
+    "actual": 12,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D1_longitude_Ketu",
+    "expected": 148.51761054345224,
+    "actual": 148.51745103554674,
+    "difference": 0.0001595079054936832,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "D9_Ketu",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "whole_sign_house_Ketu",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_0",
+    "expected": "Moon",
+    "actual": "Moon",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_0_start_date",
+    "expected": "2015-06-18",
+    "actual": "2015-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_0_end_date",
+    "expected": "2025-06-18",
+    "actual": "2025-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_1",
+    "expected": "Mars",
+    "actual": "Mars",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_1_start_date",
+    "expected": "2025-06-18",
+    "actual": "2025-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_1_end_date",
+    "expected": "2032-06-18",
+    "actual": "2032-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_2",
+    "expected": "Rahu",
+    "actual": "Rahu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_2_start_date",
+    "expected": "2032-06-18",
+    "actual": "2032-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_2_end_date",
+    "expected": "2050-06-18",
+    "actual": "2050-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_3",
+    "expected": "Jupiter",
+    "actual": "Jupiter",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_3_start_date",
+    "expected": "2050-06-18",
+    "actual": "2050-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_3_end_date",
+    "expected": "2066-06-19",
+    "actual": "2066-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_4",
+    "expected": "Saturn",
+    "actual": "Saturn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_4_start_date",
+    "expected": "2066-06-19",
+    "actual": "2066-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_4_end_date",
+    "expected": "2085-06-18",
+    "actual": "2085-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_5",
+    "expected": "Mercury",
+    "actual": "Mercury",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_5_start_date",
+    "expected": "2085-06-18",
+    "actual": "2085-09-24",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_5_end_date",
+    "expected": "2102-06-20",
+    "actual": "2102-09-25",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_6",
+    "expected": "Ketu",
+    "actual": "Ketu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_6_start_date",
+    "expected": "2102-06-20",
+    "actual": "2102-09-25",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_6_end_date",
+    "expected": "2109-06-20",
+    "actual": "2109-09-25",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_7",
+    "expected": "Venus",
+    "actual": "Venus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_7_start_date",
+    "expected": "2109-06-20",
+    "actual": "2109-09-25",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_7_end_date",
+    "expected": "2129-06-20",
+    "actual": "2129-09-25",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_lord_8",
+    "expected": "Sun",
+    "actual": "Sun",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_8_start_date",
+    "expected": "2129-06-20",
+    "actual": "2129-09-25",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "dasha_8_end_date",
+    "expected": "2135-06-20",
+    "actual": "2135-09-26",
+    "difference": 97.69572126761575,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_before",
+    "feature": "external_dasha_date_reference",
+    "expected": "matching independent Kundli date output",
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately."
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_1",
+    "expected": "2032-09-24",
+    "actual": "2032-09-24",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_2",
+    "expected": "2050-09-24",
+    "actual": "2050-09-24",
+    "difference": 0.61448,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_3",
+    "expected": "2066-09-24",
+    "actual": "2066-09-24",
+    "difference": 0.10176,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_4",
+    "expected": "2085-09-24",
+    "actual": "2085-09-24",
+    "difference": 0.12916,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_5",
+    "expected": "2102-09-24",
+    "actual": "2102-09-25",
+    "difference": 1.35812,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_6",
+    "expected": "2109-09-25",
+    "actual": "2109-09-25",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_7",
+    "expected": "2129-09-25",
+    "actual": "2129-09-25",
+    "difference": 0.1272,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_calendar_year_end_8",
+    "expected": "2135-09-25",
+    "actual": "2135-09-26",
+    "difference": 0.53816,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "serialized_UTC_birth",
+    "expected": "2025-06-15T19:27:30+00:00",
+    "actual": "2025-06-16T00:57:30+00:00",
+    "difference": 19800.0,
+    "tolerance": 0,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_before",
+    "feature": "ASTRO_Lahiri_ascendant",
+    "expected": 340.6599491615936,
+    "actual": 340.67206225812254,
+    "difference": 0.01211309652893533,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": "Candidate True Chitra Paksha and required Lahiri are different conventions."
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_ascendant_sign",
+    "expected": "Pisces",
+    "actual": "Pisces",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_ascendant_degrees",
+    "expected": 341.38727682203233,
+    "actual": 341.38612007828624,
+    "difference": 0.00115674374609398,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "Moon_nakshatra",
+    "expected": 23,
+    "actual": 23,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "Moon_pada",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "Panchanga_nakshatra",
+    "expected": 23,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_ascendant",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "tithi",
+    "expected": 20,
+    "actual": 20,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Sun",
+    "expected": 60.73945239603793,
+    "actual": 60.73945535626416,
+    "difference": 2.9602262259231793e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Sun",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Sun",
+    "expected": 4,
+    "actual": 4,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Moon",
+    "expected": 293.342322430074,
+    "actual": 293.34201502689206,
+    "difference": 0.0003074031819210177,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Moon",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Moon",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Mars",
+    "expected": 124.93693774137665,
+    "actual": 124.93694318695151,
+    "difference": 5.445574856821622e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Mars",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Mars",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Mercury",
+    "expected": 78.84297247090274,
+    "actual": 78.84296794173643,
+    "difference": 4.529166290012654e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Mercury",
+    "expected": "Pisces",
+    "actual": "Pisces",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Mercury",
+    "expected": 4,
+    "actual": 4,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Jupiter",
+    "expected": 67.14955606572907,
+    "actual": 67.14947965305122,
+    "difference": 7.64126778562968e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Jupiter",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Jupiter",
+    "expected": 4,
+    "actual": 4,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Venus",
+    "expected": 15.578859468178157,
+    "actual": 15.578863497582205,
+    "difference": 4.029404038874418e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Venus",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Venus",
+    "expected": 2,
+    "actual": 2,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Saturn",
+    "expected": 337.11225118865804,
+    "actual": 337.11221398325466,
+    "difference": 3.7205403373263835e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Saturn",
+    "expected": "Virgo",
+    "actual": "Virgo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Saturn",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Rahu",
+    "expected": 328.5175370579061,
+    "actual": 328.5173775499647,
+    "difference": 0.00015950794141872393,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Rahu",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Rahu",
+    "expected": 12,
+    "actual": 12,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D1_longitude_Ketu",
+    "expected": 148.5175370579061,
+    "actual": 148.5173775499647,
+    "difference": 0.00015950794141872393,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "D9_Ketu",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "whole_sign_house_Ketu",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_0",
+    "expected": "Mars",
+    "actual": "Moon",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_0_start_date",
+    "expected": "2025-06-14",
+    "actual": "2015-09-19",
+    "difference": 3555.606653109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_0_end_date",
+    "expected": "2032-06-14",
+    "actual": "2025-09-19",
+    "difference": 2459.8375731097226,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_1",
+    "expected": "Rahu",
+    "actual": "Mars",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_1_start_date",
+    "expected": "2032-06-14",
+    "actual": "2025-09-19",
+    "difference": 2459.8375731097226,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_1_end_date",
+    "expected": "2050-06-14",
+    "actual": "2032-09-19",
+    "difference": 6477.657533109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_2",
+    "expected": "Jupiter",
+    "actual": "Rahu",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_2_start_date",
+    "expected": "2050-06-14",
+    "actual": "2032-09-19",
+    "difference": 6477.657533109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_2_end_date",
+    "expected": "2066-06-14",
+    "actual": "2050-09-19",
+    "difference": 5747.144813109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_3",
+    "expected": "Saturn",
+    "actual": "Jupiter",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_3_start_date",
+    "expected": "2066-06-14",
+    "actual": "2050-09-19",
+    "difference": 5747.144813109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_3_end_date",
+    "expected": "2085-06-14",
+    "actual": "2066-09-19",
+    "difference": 6842.913893109723,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_4",
+    "expected": "Mercury",
+    "actual": "Saturn",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_4_start_date",
+    "expected": "2085-06-14",
+    "actual": "2066-09-19",
+    "difference": 6842.913893109723,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_4_end_date",
+    "expected": "2102-06-16",
+    "actual": "2085-09-19",
+    "difference": 6112.401173109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_5",
+    "expected": "Ketu",
+    "actual": "Mercury",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_5_start_date",
+    "expected": "2102-06-16",
+    "actual": "2085-09-19",
+    "difference": 6112.401173109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_5_end_date",
+    "expected": "2109-06-15",
+    "actual": "2102-09-21",
+    "difference": 2459.8375731097226,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_6",
+    "expected": "Venus",
+    "actual": "Ketu",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_6_start_date",
+    "expected": "2109-06-15",
+    "actual": "2102-09-21",
+    "difference": 2459.8375731097226,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_6_end_date",
+    "expected": "2129-06-15",
+    "actual": "2109-09-20",
+    "difference": 7208.170253109723,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_7",
+    "expected": "Sun",
+    "actual": "Venus",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_7_start_date",
+    "expected": "2129-06-15",
+    "actual": "2109-09-20",
+    "difference": 7208.170253109723,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_7_end_date",
+    "expected": "2135-06-16",
+    "actual": "2129-09-20",
+    "difference": 2094.5812131097223,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_lord_8",
+    "expected": "Moon",
+    "actual": "Sun",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_8_start_date",
+    "expected": "2135-06-16",
+    "actual": "2129-09-20",
+    "difference": 2094.5812131097223,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "dasha_8_end_date",
+    "expected": "2145-06-16",
+    "actual": "2135-09-21",
+    "difference": 3555.606653109722,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "moon_after",
+    "feature": "external_dasha_date_reference",
+    "expected": "matching independent Kundli date output",
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately."
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_1",
+    "expected": "2032-09-19",
+    "actual": "2032-09-19",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_2",
+    "expected": "2050-09-19",
+    "actual": "2050-09-19",
+    "difference": 0.61448,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_3",
+    "expected": "2066-09-19",
+    "actual": "2066-09-19",
+    "difference": 0.10176,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_4",
+    "expected": "2085-09-19",
+    "actual": "2085-09-19",
+    "difference": 0.12916,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_5",
+    "expected": "2102-09-19",
+    "actual": "2102-09-21",
+    "difference": 1.35812,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_6",
+    "expected": "2109-09-21",
+    "actual": "2109-09-20",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_7",
+    "expected": "2129-09-20",
+    "actual": "2129-09-20",
+    "difference": 0.1272,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_calendar_year_end_8",
+    "expected": "2135-09-20",
+    "actual": "2135-09-21",
+    "difference": 0.53816,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "serialized_UTC_birth",
+    "expected": "2025-06-15T19:29:30+00:00",
+    "actual": "2025-06-16T00:59:30+00:00",
+    "difference": 19800.0,
+    "tolerance": 0,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "moon_after",
+    "feature": "ASTRO_Lahiri_ascendant",
+    "expected": 341.3740060792368,
+    "actual": 341.38612007828624,
+    "difference": 0.0121139990494612,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": "Candidate True Chitra Paksha and required Lahiri are different conventions."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_ascendant_sign",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_ascendant_degrees",
+    "expected": 142.1024573564187,
+    "actual": 142.14621851631676,
+    "difference": 0.04376115989805385,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "Moon_nakshatra",
+    "expected": 25,
+    "actual": 25,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "Moon_pada",
+    "expected": 3,
+    "actual": 3,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "Panchanga_nakshatra",
+    "expected": 25,
+    "actual": 25,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_ascendant",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "tithi",
+    "expected": 22,
+    "actual": 22,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Sun",
+    "expected": 76.10413802784709,
+    "actual": 76.10429606167638,
+    "difference": 0.00015803382927970233,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Sun",
+    "expected": "Aquarius",
+    "actual": "Aquarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Sun",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Moon",
+    "expected": 328.4289900640322,
+    "actual": 328.43133433913596,
+    "difference": 0.0023442751037805465,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Moon",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Moon",
+    "expected": 7,
+    "actual": 7,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Mars",
+    "expected": 21.465200294806507,
+    "actual": 21.46534667329567,
+    "difference": 0.00014637848914844653,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Mars",
+    "expected": "Libra",
+    "actual": "Libra",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Mars",
+    "expected": 9,
+    "actual": 9,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Mercury",
+    "expected": 92.95527252610837,
+    "actual": 92.95557844326686,
+    "difference": 0.00030591715847094747,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Mercury",
+    "expected": "Cancer",
+    "actual": "Cancer",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Mercury",
+    "expected": 12,
+    "actual": 12,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Jupiter",
+    "expected": 147.6305571140726,
+    "actual": 147.63063920924958,
+    "difference": 8.209517699242497e-05,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Jupiter",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Jupiter",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Venus",
+    "expected": 30.576189588266615,
+    "actual": 30.576353567507255,
+    "difference": 0.00016397924065358893,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Venus",
+    "expected": "Capricorn",
+    "actual": "Capricorn",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Venus",
+    "expected": 10,
+    "actual": 10,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Saturn",
+    "expected": 80.59264954287373,
+    "actual": 80.59272923164525,
+    "difference": 7.968877150688058e-05,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Saturn",
+    "expected": "Aries",
+    "actual": "Aries",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Saturn",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Rahu",
+    "expected": 76.1180875252797,
+    "actual": 76.1174036356054,
+    "difference": 0.0006838896742920042,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Rahu",
+    "expected": "Aquarius",
+    "actual": "Aquarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Rahu",
+    "expected": 11,
+    "actual": 11,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D1_longitude_Ketu",
+    "expected": 256.1180875252797,
+    "actual": 256.1174036356054,
+    "difference": 0.0006838896742920042,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "D9_Ketu",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "whole_sign_house_Ketu",
+    "expected": 5,
+    "actual": 5,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_0",
+    "expected": "Jupiter",
+    "actual": "Jupiter",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_0_start_date",
+    "expected": "1935-05-21",
+    "actual": "1934-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_0_end_date",
+    "expected": "1951-05-21",
+    "actual": "1950-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_1",
+    "expected": "Saturn",
+    "actual": "Saturn",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_1_start_date",
+    "expected": "1951-05-21",
+    "actual": "1950-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_1_end_date",
+    "expected": "1970-05-20",
+    "actual": "1969-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_2",
+    "expected": "Mercury",
+    "actual": "Mercury",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_2_start_date",
+    "expected": "1970-05-20",
+    "actual": "1969-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_2_end_date",
+    "expected": "1987-05-21",
+    "actual": "1986-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_3",
+    "expected": "Ketu",
+    "actual": "Ketu",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_3_start_date",
+    "expected": "1987-05-21",
+    "actual": "1986-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_3_end_date",
+    "expected": "1994-05-21",
+    "actual": "1993-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_4",
+    "expected": "Venus",
+    "actual": "Venus",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_4_start_date",
+    "expected": "1994-05-21",
+    "actual": "1993-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_4_end_date",
+    "expected": "2014-05-21",
+    "actual": "2013-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_5",
+    "expected": "Sun",
+    "actual": "Sun",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_5_start_date",
+    "expected": "2014-05-21",
+    "actual": "2013-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_5_end_date",
+    "expected": "2020-05-20",
+    "actual": "2019-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_6",
+    "expected": "Moon",
+    "actual": "Moon",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_6_start_date",
+    "expected": "2020-05-20",
+    "actual": "2019-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_6_end_date",
+    "expected": "2030-05-21",
+    "actual": "2029-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_7",
+    "expected": "Mars",
+    "actual": "Mars",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_7_start_date",
+    "expected": "2030-05-21",
+    "actual": "2029-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_7_end_date",
+    "expected": "2037-05-21",
+    "actual": "2036-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_lord_8",
+    "expected": "Rahu",
+    "actual": "Rahu",
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": " Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_8_start_date",
+    "expected": "2037-05-21",
+    "actual": "2036-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "dasha_8_end_date",
+    "expected": "2055-05-21",
+    "actual": "2054-06-18",
+    "difference": 336.97644651685187,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds."
+  },
+  {
+    "case": "historical_london",
+    "feature": "external_dasha_date_reference",
+    "expected": "matching independent Kundli date output",
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately."
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_1",
+    "expected": "1969-06-18",
+    "actual": "1969-06-18",
+    "difference": 0.12916,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_2",
+    "expected": "1986-06-18",
+    "actual": "1986-06-18",
+    "difference": 0.35812,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_3",
+    "expected": "1993-06-18",
+    "actual": "1993-06-18",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_4",
+    "expected": "2013-06-18",
+    "actual": "2013-06-18",
+    "difference": 0.1272,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_5",
+    "expected": "2019-06-18",
+    "actual": "2019-06-18",
+    "difference": 0.53816,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_6",
+    "expected": "2029-06-18",
+    "actual": "2029-06-18",
+    "difference": 0.4364,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_7",
+    "expected": "2036-06-18",
+    "actual": "2036-06-18",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_calendar_year_end_8",
+    "expected": "2054-06-18",
+    "actual": "2054-06-18",
+    "difference": 0.61448,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "serialized_UTC_birth",
+    "expected": "1945-07-01T10:00:00+00:00",
+    "actual": "1945-07-01T12:00:00+00:00",
+    "difference": 7200.0,
+    "tolerance": 0,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "historical_london",
+    "feature": "ASTRO_Lahiri_ascendant",
+    "expected": 142.08871956453842,
+    "actual": 142.14621851631676,
+    "difference": 0.05749895177834219,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": "Candidate True Chitra Paksha and required Lahiri are different conventions."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_ascendant_sign",
+    "expected": "Sagittarius",
+    "actual": "Sagittarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_ascendant_degrees",
+    "expected": 248.91633964578483,
+    "actual": 248.91628271132433,
+    "difference": 5.693446050258899e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "Moon_nakshatra",
+    "expected": 19,
+    "actual": 19,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "Moon_pada",
+    "expected": 3,
+    "actual": 3,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "Panchanga_nakshatra",
+    "expected": 19,
+    "actual": 19,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_ascendant",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "tithi",
+    "expected": 14,
+    "actual": 14,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Sun",
+    "expected": 85.84554702328425,
+    "actual": 85.84554631864485,
+    "difference": 7.046394046028581e-07,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Sun",
+    "expected": "Taurus",
+    "actual": "Taurus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Sun",
+    "expected": 7,
+    "actual": 7,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Moon",
+    "expected": 248.1671236799367,
+    "actual": 248.16702874499364,
+    "difference": 9.493494306411776e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Moon",
+    "expected": "Gemini",
+    "actual": "Gemini",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Moon",
+    "expected": 1,
+    "actual": 1,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Mars",
+    "expected": 314.4173314552081,
+    "actual": 314.41741005433846,
+    "difference": 7.859913034735655e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Mars",
+    "expected": "Aquarius",
+    "actual": "Aquarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Mars",
+    "expected": 3,
+    "actual": 3,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Mercury",
+    "expected": 94.05357315218212,
+    "actual": 94.05356729174059,
+    "difference": 5.86044154715637e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Mercury",
+    "expected": "Leo",
+    "actual": "Leo",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Mercury",
+    "expected": 8,
+    "actual": 8,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Jupiter",
+    "expected": 116.31689485598159,
+    "actual": 116.31687629811069,
+    "difference": 1.8557870902213836e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Jupiter",
+    "expected": "Aquarius",
+    "actual": "Aquarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Jupiter",
+    "expected": 8,
+    "actual": 8,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Venus",
+    "expected": 75.606994446799,
+    "actual": 75.60698950368376,
+    "difference": 4.943115243349894e-06,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Venus",
+    "expected": "Aquarius",
+    "actual": "Aquarius",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Venus",
+    "expected": 7,
+    "actual": 7,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Saturn",
+    "expected": 71.07086838912963,
+    "actual": 71.07090014900189,
+    "difference": 3.1759872257453026e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Saturn",
+    "expected": "Capricorn",
+    "actual": "Capricorn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Saturn",
+    "expected": 7,
+    "actual": 7,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Rahu",
+    "expected": 32.949651645478255,
+    "actual": 32.94961582724421,
+    "difference": 3.5818234039197705e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Rahu",
+    "expected": "Capricorn",
+    "actual": "Capricorn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Rahu",
+    "expected": 6,
+    "actual": 6,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D1_longitude_Ketu",
+    "expected": 212.94965164547824,
+    "actual": 212.9496158272442,
+    "difference": 3.5818234039197705e-05,
+    "tolerance": 0.01,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "D9_Ketu",
+    "expected": "Cancer",
+    "actual": "Cancer",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "whole_sign_house_Ketu",
+    "expected": 12,
+    "actual": 12,
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_0",
+    "expected": "Ketu",
+    "actual": "Ketu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_0_start_date",
+    "expected": "1999-03-29",
+    "actual": "1999-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_0_end_date",
+    "expected": "2006-03-29",
+    "actual": "2006-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_1",
+    "expected": "Venus",
+    "actual": "Venus",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_1_start_date",
+    "expected": "2006-03-29",
+    "actual": "2006-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_1_end_date",
+    "expected": "2026-03-29",
+    "actual": "2026-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_2",
+    "expected": "Sun",
+    "actual": "Sun",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_2_start_date",
+    "expected": "2026-03-29",
+    "actual": "2026-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_2_end_date",
+    "expected": "2032-03-29",
+    "actual": "2032-04-06",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_3",
+    "expected": "Moon",
+    "actual": "Moon",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_3_start_date",
+    "expected": "2032-03-29",
+    "actual": "2032-04-06",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_3_end_date",
+    "expected": "2042-03-29",
+    "actual": "2042-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_4",
+    "expected": "Mars",
+    "actual": "Mars",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_4_start_date",
+    "expected": "2042-03-29",
+    "actual": "2042-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_4_end_date",
+    "expected": "2049-03-29",
+    "actual": "2049-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_5",
+    "expected": "Rahu",
+    "actual": "Rahu",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_5_start_date",
+    "expected": "2049-03-29",
+    "actual": "2049-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_5_end_date",
+    "expected": "2067-03-30",
+    "actual": "2067-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_6",
+    "expected": "Jupiter",
+    "actual": "Jupiter",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_6_start_date",
+    "expected": "2067-03-30",
+    "actual": "2067-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_6_end_date",
+    "expected": "2083-03-30",
+    "actual": "2083-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_7",
+    "expected": "Saturn",
+    "actual": "Saturn",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_7_start_date",
+    "expected": "2083-03-30",
+    "actual": "2083-04-07",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_7_end_date",
+    "expected": "2102-03-31",
+    "actual": "2102-04-08",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_lord_8",
+    "expected": "Mercury",
+    "actual": "Mercury",
+    "difference": null,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_8_start_date",
+    "expected": "2102-03-31",
+    "actual": "2102-04-08",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "dasha_8_end_date",
+    "expected": "2119-03-31",
+    "actual": "2119-04-09",
+    "difference": 8.75216434601852,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": "Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "external_dasha_date_reference",
+    "expected": "matching independent Kundli date output",
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately."
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_1",
+    "expected": "2026-04-07",
+    "actual": "2026-04-07",
+    "difference": 0.1272,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_2",
+    "expected": "2032-04-07",
+    "actual": "2032-04-06",
+    "difference": 0.46184000000000003,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_3",
+    "expected": "2042-04-06",
+    "actual": "2042-04-07",
+    "difference": 0.5636,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_4",
+    "expected": "2049-04-07",
+    "actual": "2049-04-07",
+    "difference": 0.20548000000000002,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_5",
+    "expected": "2067-04-07",
+    "actual": "2067-04-07",
+    "difference": 0.61448,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_6",
+    "expected": "2083-04-07",
+    "actual": "2083-04-07",
+    "difference": 0.10176,
+    "tolerance": null,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_7",
+    "expected": "2102-04-07",
+    "actual": "2102-04-08",
+    "difference": 0.8708400000000001,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_calendar_year_end_8",
+    "expected": "2119-04-08",
+    "actual": "2119-04-09",
+    "difference": 0.35812,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "serialized_UTC_birth",
+    "expected": "2003-07-12T11:45:00+00:00",
+    "actual": "2003-07-12T17:45:00+00:00",
+    "difference": 21600.0,
+    "tolerance": 0,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "historical_colombo",
+    "feature": "ASTRO_Lahiri_ascendant",
+    "expected": 248.9009553166303,
+    "actual": 248.91628271132433,
+    "difference": 0.015327394694025998,
+    "tolerance": 0.01,
+    "status": "UNVERIFIED",
+    "note": "Candidate True Chitra Paksha and required Lahiri are different conventions."
+  },
+  {
+    "case": "required_range_2099",
+    "feature": "normal_entry_point",
+    "expected": "supported birth chart",
+    "actual": "EphemerisRangeError('ephemeris segment only covers dates 1899-07-29 through 2053-10-09')",
+    "difference": null,
+    "tolerance": null,
+    "status": "FAIL",
+    "note": ""
+  },
+  {
+    "case": "required_range_2099",
+    "feature": "D1_ascendant",
+    "expected": {
+      "utc": "2099-06-15T05:00:00+00:00",
+      "jd_tt": 2487869.7094089086,
+      "jd_ut1": 2487869.7083333335,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 125.01703021543858,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 2,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 59.24598212767774,
+        "Moon": 16.979628010461113,
+        "Mars": 328.33483136134333,
+        "Mercury": 78.42954964044796,
+        "Jupiter": 139.97523518172508,
+        "Venus": 48.92981796167327,
+        "Saturn": 162.271542532951,
+        "Rahu": 336.2838259161949,
+        "Ketu": 156.28382591619493
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Virgo",
+        "Moon": "Virgo",
+        "Mars": "Gemini",
+        "Mercury": "Pisces",
+        "Jupiter": "Virgo",
+        "Venus": "Gemini",
+        "Saturn": "Aries",
+        "Rahu": "Leo",
+        "Ketu": "Aquarius"
+      },
+      "tithi": 27
+    },
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Normal entry point raised an exception."
+  },
+  {
+    "case": "required_range_2099",
+    "feature": "Moon_nakshatra_pada",
+    "expected": {
+      "utc": "2099-06-15T05:00:00+00:00",
+      "jd_tt": 2487869.7094089086,
+      "jd_ut1": 2487869.7083333335,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 125.01703021543858,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 2,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 59.24598212767774,
+        "Moon": 16.979628010461113,
+        "Mars": 328.33483136134333,
+        "Mercury": 78.42954964044796,
+        "Jupiter": 139.97523518172508,
+        "Venus": 48.92981796167327,
+        "Saturn": 162.271542532951,
+        "Rahu": 336.2838259161949,
+        "Ketu": 156.28382591619493
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Virgo",
+        "Moon": "Virgo",
+        "Mars": "Gemini",
+        "Mercury": "Pisces",
+        "Jupiter": "Virgo",
+        "Venus": "Gemini",
+        "Saturn": "Aries",
+        "Rahu": "Leo",
+        "Ketu": "Aquarius"
+      },
+      "tithi": 27
+    },
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Normal entry point raised an exception."
+  },
+  {
+    "case": "required_range_2099",
+    "feature": "D9",
+    "expected": {
+      "utc": "2099-06-15T05:00:00+00:00",
+      "jd_tt": 2487869.7094089086,
+      "jd_ut1": 2487869.7083333335,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 125.01703021543858,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 2,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 59.24598212767774,
+        "Moon": 16.979628010461113,
+        "Mars": 328.33483136134333,
+        "Mercury": 78.42954964044796,
+        "Jupiter": 139.97523518172508,
+        "Venus": 48.92981796167327,
+        "Saturn": 162.271542532951,
+        "Rahu": 336.2838259161949,
+        "Ketu": 156.28382591619493
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Virgo",
+        "Moon": "Virgo",
+        "Mars": "Gemini",
+        "Mercury": "Pisces",
+        "Jupiter": "Virgo",
+        "Venus": "Gemini",
+        "Saturn": "Aries",
+        "Rahu": "Leo",
+        "Ketu": "Aquarius"
+      },
+      "tithi": 27
+    },
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Normal entry point raised an exception."
+  },
+  {
+    "case": "required_range_2099",
+    "feature": "tithi",
+    "expected": {
+      "utc": "2099-06-15T05:00:00+00:00",
+      "jd_tt": 2487869.7094089086,
+      "jd_ut1": 2487869.7083333335,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 125.01703021543858,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 2,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 59.24598212767774,
+        "Moon": 16.979628010461113,
+        "Mars": 328.33483136134333,
+        "Mercury": 78.42954964044796,
+        "Jupiter": 139.97523518172508,
+        "Venus": 48.92981796167327,
+        "Saturn": 162.271542532951,
+        "Rahu": 336.2838259161949,
+        "Ketu": 156.28382591619493
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Virgo",
+        "Moon": "Virgo",
+        "Mars": "Gemini",
+        "Mercury": "Pisces",
+        "Jupiter": "Virgo",
+        "Venus": "Gemini",
+        "Saturn": "Aries",
+        "Rahu": "Leo",
+        "Ketu": "Aquarius"
+      },
+      "tithi": 27
+    },
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Normal entry point raised an exception."
+  },
+  {
+    "case": "required_range_2099",
+    "feature": "dasha_dates",
+    "expected": {
+      "utc": "2099-06-15T05:00:00+00:00",
+      "jd_tt": 2487869.7094089086,
+      "jd_ut1": 2487869.7083333335,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 125.01703021543858,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 2,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 59.24598212767774,
+        "Moon": 16.979628010461113,
+        "Mars": 328.33483136134333,
+        "Mercury": 78.42954964044796,
+        "Jupiter": 139.97523518172508,
+        "Venus": 48.92981796167327,
+        "Saturn": 162.271542532951,
+        "Rahu": 336.2838259161949,
+        "Ketu": 156.28382591619493
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Virgo",
+        "Moon": "Virgo",
+        "Mars": "Gemini",
+        "Mercury": "Pisces",
+        "Jupiter": "Virgo",
+        "Venus": "Gemini",
+        "Saturn": "Aries",
+        "Rahu": "Leo",
+        "Ketu": "Aquarius"
+      },
+      "tithi": 27
+    },
+    "actual": null,
+    "difference": null,
+    "tolerance": null,
+    "status": "UNVERIFIED",
+    "note": "Normal entry point raised an exception."
+  }
+]

@@ -216,3 +216,7 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 9 December 2026
 
 Internal M05 backend increment completed for supplied longitudes. The sequence endpoint covers the current balance and eight full periods. [Tests and API example](TEST_RESULTS.md#internal-m05-mahadasha-sequence). Further S0-12 verification is paused at owner request.
+
+## S0-12 targeted JyotishGanit accuracy evaluation · 9 December 2026
+
+Evaluation completed; integration blocked. Evaluated 0.1.7 through the normal birth-chart API against Swiss/Moshier reference positions and an explicitly identified mathematical Dasha oracle. Eight synthetic fixtures and two identical runs are saved. No production pin was made. Next accuracy step is resolution of frame consistency, Dasha conventions and external date references, historical time handling and required kernel coverage. Wider deferred compliance work was not resumed. [Results and reproduction](../../../tools/jyotishganit-evaluation/REPORT.md).

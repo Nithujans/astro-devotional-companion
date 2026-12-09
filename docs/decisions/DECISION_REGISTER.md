@@ -349,3 +349,7 @@ The owner supplied a review dated 5 December 2026 from the ASTRO technical astro
 Evidence consulted: [pinned manifest](ephemeris-candidates.json), [Skyfield 1.53 implementation](https://raw.githubusercontent.com/skyfielders/python-skyfield/1.53/skyfield/timelib.py), [IERS leap table](https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat), [Horizons manual](https://ssd.jpl.nasa.gov/horizons/manual.html) and the reviewer's [Horizons API v1.3 reference](https://ssd-api.jpl.nasa.gov/doc/horizons.html).
 
 5 December 2026. Owner directed application development to proceed independently of astronomer verification. S0-12 sign-off is deferred. Public-case execution, provider/licensing approval, TC-REF-01 validation and Phase 1A approval remain open.
+
+## JyotishGanit accuracy assessment · 9 December 2026
+
+Owner requested an isolated, reproducible evaluation before any production engine change. JyotishGanit 0.1.7 was evaluated under its actual True Chitra Paksha, DE421, mean-node and whole-sign settings. These settings have not replaced D-01 Lahiri or resolved D-02/D-05/D-07. Required failures and unverified checks prevent the conditional production pin. The package MIT notice is retained in the evaluation bundle. Accuracy work leaves the wider deferred rights assessment and existing release gates in their recorded states. [Results and feature dispositions](../../tools/jyotishganit-evaluation/REPORT.md).

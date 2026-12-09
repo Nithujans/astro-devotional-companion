@@ -1,0 +1,359 @@
+{
+  "ordinary": {
+    "basis": {
+      "local": "2025-06-15T10:30:00",
+      "utc": "2025-06-15T05:00:00+00:00",
+      "zone": "Asia/Kolkata",
+      "offset_hours": 5.5,
+      "ayanamsa": "True Chitra Paksha",
+      "engine": "jyotishganit 0.1.7",
+      "ephemeris": "DE421"
+    },
+    "d1": {
+      "ascendant_longitude": 125.98440512793437,
+      "ascendant_sign": "Leo",
+      "planet_longitudes": {
+        "Sun": 60.16279997522963,
+        "Moon": 285.47231828775136,
+        "Mars": 124.60078788306132,
+        "Mercury": 77.76715375422613,
+        "Jupiter": 67.01189920151823,
+        "Venus": 14.951766488018038,
+        "Saturn": 337.0848354831864,
+        "Rahu": 328.5493255426186,
+        "Ketu": 148.5493255426186
+      },
+      "planet_houses": {
+        "Sun": 11,
+        "Moon": 6,
+        "Mars": 1,
+        "Mercury": 11,
+        "Jupiter": 11,
+        "Venus": 9,
+        "Saturn": 8,
+        "Rahu": 7,
+        "Ketu": 1
+      }
+    },
+    "d9": {
+      "ascendant_sign": "Taurus",
+      "planet_signs": {
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Rahu": "Gemini",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Sun": "Libra",
+        "Jupiter": "Sagittarius",
+        "Ketu": "Sagittarius",
+        "Mercury": "Pisces"
+      }
+    }
+  },
+  "ascendant_before": {
+    "basis": {
+      "local": "2025-06-15T12:18:35",
+      "utc": "2025-06-15T06:48:35+00:00",
+      "zone": "Asia/Kolkata",
+      "offset_hours": 5.5,
+      "ayanamsa": "True Chitra Paksha",
+      "engine": "jyotishganit 0.1.7",
+      "ephemeris": "DE421"
+    },
+    "d1": {
+      "ascendant_longitude": 149.77837107745967,
+      "ascendant_sign": "Leo",
+      "planet_longitudes": {
+        "Sun": 60.23481507398327,
+        "Moon": 286.4510213054101,
+        "Mars": 124.64273679497265,
+        "Mercury": 77.90229938904363,
+        "Jupiter": 67.02907720213393,
+        "Venus": 15.02999118891097,
+        "Saturn": 337.0882849491103,
+        "Rahu": 328.54533585509205,
+        "Ketu": 148.54533585509205
+      },
+      "planet_houses": {
+        "Sun": 11,
+        "Moon": 6,
+        "Mars": 1,
+        "Mercury": 11,
+        "Jupiter": 11,
+        "Venus": 9,
+        "Saturn": 8,
+        "Rahu": 7,
+        "Ketu": 1
+      }
+    },
+    "d9": {
+      "ascendant_sign": "Sagittarius",
+      "planet_signs": {
+        "Jupiter": "Sagittarius",
+        "Ketu": "Sagittarius",
+        "Mercury": "Pisces",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Rahu": "Gemini",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Sun": "Libra"
+      }
+    }
+  },
+  "ascendant_after": {
+    "basis": {
+      "local": "2025-06-15T12:20:35",
+      "utc": "2025-06-15T06:50:35+00:00",
+      "zone": "Asia/Kolkata",
+      "offset_hours": 5.5,
+      "ayanamsa": "True Chitra Paksha",
+      "engine": "jyotishganit 0.1.7",
+      "ephemeris": "DE421"
+    },
+    "d1": {
+      "ascendant_longitude": 150.21993791832566,
+      "ascendant_sign": "Virgo",
+      "planet_longitudes": {
+        "Sun": 60.236141516215866,
+        "Moon": 286.469058770095,
+        "Mars": 124.64350953435553,
+        "Mercury": 77.9047865090318,
+        "Jupiter": 67.02939361267252,
+        "Venus": 15.031432247147954,
+        "Saturn": 337.08834840358173,
+        "Rahu": 328.54526236895265,
+        "Ketu": 148.54526236895265
+      },
+      "planet_houses": {
+        "Sun": 10,
+        "Moon": 5,
+        "Mars": 12,
+        "Mercury": 10,
+        "Jupiter": 10,
+        "Venus": 8,
+        "Saturn": 7,
+        "Rahu": 6,
+        "Ketu": 12
+      }
+    },
+    "d9": {
+      "ascendant_sign": "Capricorn",
+      "planet_signs": {
+        "Mercury": "Pisces",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Rahu": "Gemini",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Sun": "Libra",
+        "Jupiter": "Sagittarius",
+        "Ketu": "Sagittarius"
+      }
+    }
+  },
+  "moon_before": {
+    "basis": {
+      "local": "2025-06-16T00:57:30",
+      "utc": "2025-06-15T19:27:30+00:00",
+      "zone": "Asia/Kolkata",
+      "offset_hours": 5.5,
+      "ayanamsa": "True Chitra Paksha",
+      "engine": "jyotishganit 0.1.7",
+      "ephemeris": "DE421"
+    },
+    "d1": {
+      "ascendant_longitude": 340.67206225812254,
+      "ascendant_sign": "Pisces",
+      "planet_longitudes": {
+        "Sun": 60.7381289953198,
+        "Moon": 293.3238264740316,
+        "Mars": 124.9361693375167,
+        "Mercury": 78.84051016183409,
+        "Jupiter": 67.14916313092188,
+        "Venus": 15.577419242546092,
+        "Saturn": 337.11215164791366,
+        "Rahu": 328.51745103554674,
+        "Ketu": 148.51745103554674
+      },
+      "planet_houses": {
+        "Sun": 4,
+        "Moon": 11,
+        "Mars": 6,
+        "Mercury": 4,
+        "Jupiter": 4,
+        "Venus": 2,
+        "Saturn": 1,
+        "Rahu": 12,
+        "Ketu": 6
+      }
+    },
+    "d9": {
+      "ascendant_sign": "Libra",
+      "planet_signs": {
+        "Sun": "Libra",
+        "Jupiter": "Sagittarius",
+        "Ketu": "Sagittarius",
+        "Mercury": "Pisces",
+        "Mars": "Taurus",
+        "Rahu": "Gemini",
+        "Moon": "Cancer",
+        "Venus": "Leo",
+        "Saturn": "Virgo"
+      }
+    }
+  },
+  "moon_after": {
+    "basis": {
+      "local": "2025-06-16T00:59:30",
+      "utc": "2025-06-15T19:29:30+00:00",
+      "zone": "Asia/Kolkata",
+      "offset_hours": 5.5,
+      "ayanamsa": "True Chitra Paksha",
+      "engine": "jyotishganit 0.1.7",
+      "ephemeris": "DE421"
+    },
+    "d1": {
+      "ascendant_longitude": 341.38612007828624,
+      "ascendant_sign": "Pisces",
+      "planet_longitudes": {
+        "Sun": 60.73945535626416,
+        "Moon": 293.34201502689206,
+        "Mars": 124.93694318695151,
+        "Mercury": 78.84296794173643,
+        "Jupiter": 67.14947965305122,
+        "Venus": 15.578863497582205,
+        "Saturn": 337.11221398325466,
+        "Rahu": 328.5173775499647,
+        "Ketu": 148.5173775499647
+      },
+      "planet_houses": {
+        "Sun": 4,
+        "Moon": 11,
+        "Mars": 6,
+        "Mercury": 4,
+        "Jupiter": 4,
+        "Venus": 2,
+        "Saturn": 1,
+        "Rahu": 12,
+        "Ketu": 6
+      }
+    },
+    "d9": {
+      "ascendant_sign": "Libra",
+      "planet_signs": {
+        "Sun": "Libra",
+        "Jupiter": "Sagittarius",
+        "Ketu": "Sagittarius",
+        "Mercury": "Pisces",
+        "Mars": "Taurus",
+        "Rahu": "Gemini",
+        "Moon": "Leo",
+        "Venus": "Leo",
+        "Saturn": "Virgo"
+      }
+    }
+  },
+  "historical_london": {
+    "basis": {
+      "local": "1945-07-01T12:00:00",
+      "utc": "1945-07-01T10:00:00+00:00",
+      "zone": "Europe/London",
+      "offset_hours": 2.0,
+      "ayanamsa": "True Chitra Paksha",
+      "engine": "jyotishganit 0.1.7",
+      "ephemeris": "DE421"
+    },
+    "d1": {
+      "ascendant_longitude": 142.14621851631676,
+      "ascendant_sign": "Leo",
+      "planet_longitudes": {
+        "Sun": 76.10429606167638,
+        "Moon": 328.43133433913596,
+        "Mars": 21.46534667329567,
+        "Mercury": 92.95557844326686,
+        "Jupiter": 147.63063920924958,
+        "Venus": 30.576353567507255,
+        "Saturn": 80.59272923164525,
+        "Rahu": 76.1174036356054,
+        "Ketu": 256.1174036356054
+      },
+      "planet_houses": {
+        "Sun": 11,
+        "Moon": 7,
+        "Mars": 9,
+        "Mercury": 12,
+        "Jupiter": 1,
+        "Venus": 10,
+        "Saturn": 11,
+        "Rahu": 11,
+        "Ketu": 5
+      }
+    },
+    "d9": {
+      "ascendant_sign": "Libra",
+      "planet_signs": {
+        "Mars": "Libra",
+        "Jupiter": "Sagittarius",
+        "Venus": "Capricorn",
+        "Sun": "Aquarius",
+        "Rahu": "Aquarius",
+        "Saturn": "Aries",
+        "Moon": "Gemini",
+        "Mercury": "Cancer",
+        "Ketu": "Leo"
+      }
+    }
+  },
+  "historical_colombo": {
+    "basis": {
+      "local": "2003-07-12T17:45:00",
+      "utc": "2003-07-12T11:45:00+00:00",
+      "zone": "Asia/Colombo",
+      "offset_hours": 6.0,
+      "ayanamsa": "True Chitra Paksha",
+      "engine": "jyotishganit 0.1.7",
+      "ephemeris": "DE421"
+    },
+    "d1": {
+      "ascendant_longitude": 248.91628271132433,
+      "ascendant_sign": "Sagittarius",
+      "planet_longitudes": {
+        "Sun": 85.84554631864485,
+        "Moon": 248.16702874499364,
+        "Mars": 314.41741005433846,
+        "Mercury": 94.05356729174059,
+        "Jupiter": 116.31687629811069,
+        "Venus": 75.60698950368376,
+        "Saturn": 71.07090014900189,
+        "Rahu": 32.94961582724421,
+        "Ketu": 212.9496158272442
+      },
+      "planet_houses": {
+        "Sun": 7,
+        "Moon": 1,
+        "Mars": 3,
+        "Mercury": 8,
+        "Jupiter": 8,
+        "Venus": 7,
+        "Saturn": 7,
+        "Rahu": 6,
+        "Ketu": 12
+      }
+    },
+    "d9": {
+      "ascendant_sign": "Gemini",
+      "planet_signs": {
+        "Moon": "Gemini",
+        "Ketu": "Cancer",
+        "Mercury": "Leo",
+        "Saturn": "Capricorn",
+        "Rahu": "Capricorn",
+        "Mars": "Aquarius",
+        "Jupiter": "Aquarius",
+        "Venus": "Aquarius",
+        "Sun": "Taurus"
+      }
+    }
+  }
+}

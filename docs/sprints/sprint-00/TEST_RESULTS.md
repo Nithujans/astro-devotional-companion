@@ -418,3 +418,7 @@ Local checks ran from the mounted backend directory in the `astro-s010-ruff` con
 | `mypy --cache-dir /tmp/mypy app migrations` | Passed, 12 source files |
 
 Coverage applies to arithmetic and API behavior for supplied longitudes. Independent astronomical validation and civil-date conversion are outside this increment.
+
+## JyotishGanit accuracy evaluation · 9 December 2026
+
+Isolated CPython 3.12.14, JyotishGanit 0.1.7, Skyfield 1.53, JPL DE421 and pysweph 2.10.3.6 / Swiss library 2.10.03 Moshier. Ran run_evaluation.py --freeze-reference, then run_evaluation.py --repeat. Final result per run: 284 PASS, 146 FAIL, 80 UNVERIFIED assertions; deterministic numerical replay PASS. Exit 1 is the intended failed-adoption result. Six matched-time cases passed 60 D9 placements, 12 main Moon Nakshatra/Pada values, six Tithi ordinals and 54 whole-sign house assignments. London pre-UTC comparison is unverified after time-base investigation. The 2099 birth raises a DE421 range error. After the Moon boundary, Panchanga retains Nakshatra 22 while the main Moon is 23/1, and Dasha starts Moon instead of Mars. Ordinary first-end dates differ by 98 civil days against the declared arithmetic oracle; independent external Kundli dates remain unverified. Settings, exact inputs, source/data hashes and every expected/actual/difference are saved. Script syntax, fixture assertions, retained MIT notice and clean starting production files were checked. [Report and rerun command](../../../tools/jyotishganit-evaluation/REPORT.md).

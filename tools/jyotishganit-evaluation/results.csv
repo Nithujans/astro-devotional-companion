@@ -1,0 +1,511 @@
+﻿case,feature,expected,actual,difference,tolerance,status,note
+ordinary,D1_ascendant_sign,Leo,Leo,,,PASS,
+ordinary,D1_ascendant_degrees,125.98511061262542,125.98440512793437,0.0007054846910534707,0.01,PASS,
+ordinary,Moon_nakshatra,22,22,,,PASS,
+ordinary,Moon_pada,2,2,,,PASS,
+ordinary,Panchanga_nakshatra,22,22,,,PASS,
+ordinary,D9_ascendant,Taurus,Taurus,,,PASS,
+ordinary,tithi,19,19,,,PASS,
+ordinary,D1_longitude_Sun,60.16279663180449,60.16279997522963,3.343425134971767e-06,0.01,PASS,
+ordinary,D9_Sun,Libra,Libra,,,PASS,
+ordinary,whole_sign_house_Sun,11,11,,,PASS,
+ordinary,D1_longitude_Moon,285.4726646309347,285.47231828775136,0.00034634318330972746,0.01,PASS,
+ordinary,D9_Moon,Taurus,Taurus,,,PASS,
+ordinary,whole_sign_house_Moon,6,6,,,PASS,
+ordinary,D1_longitude_Mars,124.60078221298885,124.60078788306132,5.670072482644173e-06,0.01,PASS,
+ordinary,D9_Mars,Taurus,Taurus,,,PASS,
+ordinary,whole_sign_house_Mars,1,1,,,PASS,
+ordinary,D1_longitude_Mercury,77.76715804398839,77.76715375422613,4.2897622734017204e-06,0.01,PASS,
+ordinary,D9_Mercury,Pisces,Pisces,,,PASS,
+ordinary,whole_sign_house_Mercury,11,11,,,PASS,
+ordinary,D1_longitude_Jupiter,67.01197541343211,67.01189920151823,7.621191389262094e-05,0.01,PASS,
+ordinary,D9_Jupiter,Sagittarius,Sagittarius,,,PASS,
+ordinary,whole_sign_house_Jupiter,11,11,,,PASS,
+ordinary,D1_longitude_Venus,14.951762401399188,14.951766488018038,4.086618844212353e-06,0.01,PASS,
+ordinary,D9_Venus,Leo,Leo,,,PASS,
+ordinary,whole_sign_house_Venus,9,9,,,PASS,
+ordinary,D1_longitude_Saturn,337.0848729075462,337.0848354831864,3.7424359788928996e-05,0.01,PASS,
+ordinary,D9_Saturn,Virgo,Virgo,,,PASS,
+ordinary,whole_sign_house_Saturn,8,8,,,PASS,
+ordinary,D1_longitude_Rahu,328.5494850348608,328.5493255426186,0.0001594922422327727,0.01,PASS,
+ordinary,D9_Rahu,Gemini,Gemini,,,PASS,
+ordinary,whole_sign_house_Rahu,7,7,,,PASS,
+ordinary,D1_longitude_Ketu,148.54948503486082,148.5493255426186,0.0001594922422327727,0.01,PASS,
+ordinary,D9_Ketu,Sagittarius,Sagittarius,,,PASS,
+ordinary,whole_sign_house_Ketu,1,1,,,PASS,
+ordinary,dasha_lord_0,Moon,Moon,,,PASS,
+ordinary,dasha_0_start_date,2021-05-08,2021-08-13,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_0_end_date,2031-05-08,2031-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_1,Mars,Mars,,,PASS,
+ordinary,dasha_1_start_date,2031-05-08,2031-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_1_end_date,2038-05-08,2038-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_2,Rahu,Rahu,,,PASS,
+ordinary,dasha_2_start_date,2038-05-08,2038-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_2_end_date,2056-05-08,2056-08-13,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_3,Jupiter,Jupiter,,,PASS,
+ordinary,dasha_3_start_date,2056-05-08,2056-08-13,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_3_end_date,2072-05-08,2072-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_4,Saturn,Saturn,,,PASS,
+ordinary,dasha_4_start_date,2072-05-08,2072-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_4_end_date,2091-05-09,2091-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_5,Mercury,Mercury,,,PASS,
+ordinary,dasha_5_start_date,2091-05-09,2091-08-14,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_5_end_date,2108-05-09,2108-08-15,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_6,Ketu,Ketu,,,PASS,
+ordinary,dasha_6_start_date,2108-05-09,2108-08-15,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_6_end_date,2115-05-10,2115-08-16,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_7,Venus,Venus,,,PASS,
+ordinary,dasha_7_start_date,2115-05-10,2115-08-16,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_7_end_date,2135-05-10,2135-08-16,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_lord_8,Sun,Sun,,,PASS,
+ordinary,dasha_8_start_date,2135-05-10,2135-08-16,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,dasha_8_end_date,2141-05-10,2141-08-15,97.69919277616897,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ordinary,external_dasha_date_reference,matching independent Kundli date output,,,,UNVERIFIED,No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately.
+ordinary,ASTRO_calendar_year_end_1,2038-08-14,2038-08-14,0.20548000000000002,,PASS,
+ordinary,ASTRO_calendar_year_end_2,2056-08-14,2056-08-13,0.38552,,FAIL,
+ordinary,ASTRO_calendar_year_end_3,2072-08-13,2072-08-14,0.10176,,FAIL,
+ordinary,ASTRO_calendar_year_end_4,2091-08-14,2091-08-14,0.8708400000000001,,PASS,
+ordinary,ASTRO_calendar_year_end_5,2108-08-14,2108-08-15,0.35812,,FAIL,
+ordinary,ASTRO_calendar_year_end_6,2115-08-15,2115-08-16,0.7945200000000001,,FAIL,
+ordinary,ASTRO_calendar_year_end_7,2135-08-16,2135-08-16,0.1272,,PASS,
+ordinary,ASTRO_calendar_year_end_8,2141-08-16,2141-08-15,0.46184000000000003,,FAIL,
+ordinary,serialized_UTC_birth,2025-06-15T05:00:00+00:00,2025-06-15T10:30:00+00:00,19800.0,0,FAIL,
+ordinary,ASTRO_Lahiri_ascendant,125.97188948471401,125.98440512793437,0.012515643220353923,0.01,UNVERIFIED,Candidate True Chitra Paksha and required Lahiri are different conventions.
+ascendant_before,D1_ascendant_sign,Leo,Leo,,,PASS,
+ascendant_before,D1_ascendant_degrees,149.7790890938997,149.77837107745967,0.0007180164400324429,0.01,PASS,
+ascendant_before,Moon_nakshatra,22,22,,,PASS,
+ascendant_before,Moon_pada,2,2,,,PASS,
+ascendant_before,Panchanga_nakshatra,22,22,,,PASS,
+ascendant_before,D9_ascendant,Sagittarius,Sagittarius,,,PASS,
+ascendant_before,tithi,19,19,,,PASS,
+ascendant_before,D1_longitude_Sun,60.23481177942557,60.23481507398327,3.2945577004284132e-06,0.01,PASS,
+ascendant_before,D9_Sun,Libra,Libra,,,PASS,
+ascendant_before,whole_sign_house_Sun,11,11,,,PASS,
+ascendant_before,D1_longitude_Moon,286.4513651255804,286.4510213054101,0.000343820170314757,0.01,PASS,
+ascendant_before,D9_Moon,Taurus,Taurus,,,PASS,
+ascendant_before,whole_sign_house_Moon,6,6,,,PASS,
+ascendant_before,D1_longitude_Mars,124.6427311543947,124.64273679497265,5.640577967369609e-06,0.01,PASS,
+ascendant_before,D9_Mars,Taurus,Taurus,,,PASS,
+ascendant_before,whole_sign_house_Mars,1,1,,,PASS,
+ascendant_before,D1_longitude_Mercury,77.90230371166999,77.90229938904363,4.3226263528595155e-06,0.01,PASS,
+ascendant_before,D9_Mercury,Pisces,Pisces,,,PASS,
+ascendant_before,whole_sign_house_Mercury,11,11,,,PASS,
+ascendant_before,D1_longitude_Jupiter,67.02915343963205,67.02907720213393,7.623749812069036e-05,0.01,PASS,
+ascendant_before,D9_Jupiter,Sagittarius,Sagittarius,,,PASS,
+ascendant_before,whole_sign_house_Jupiter,11,11,,,PASS,
+ascendant_before,D1_longitude_Venus,15.029987107976606,15.02999118891097,4.080934360217725e-06,0.01,PASS,
+ascendant_before,D9_Venus,Leo,Leo,,,PASS,
+ascendant_before,whole_sign_house_Venus,9,9,,,PASS,
+ascendant_before,D1_longitude_Saturn,337.0883223461758,337.0882849491103,3.739706551186828e-05,0.01,PASS,
+ascendant_before,D9_Saturn,Virgo,Virgo,,,PASS,
+ascendant_before,whole_sign_house_Saturn,8,8,,,PASS,
+ascendant_before,D1_longitude_Rahu,328.54549534936746,328.54533585509205,0.0001594942754081785,0.01,PASS,
+ascendant_before,D9_Rahu,Gemini,Gemini,,,PASS,
+ascendant_before,whole_sign_house_Rahu,7,7,,,PASS,
+ascendant_before,D1_longitude_Ketu,148.54549534936746,148.54533585509205,0.0001594942754081785,0.01,PASS,
+ascendant_before,D9_Ketu,Sagittarius,Sagittarius,,,PASS,
+ascendant_before,whole_sign_house_Ketu,1,1,,,PASS,
+ascendant_before,dasha_lord_0,Moon,Moon,,,PASS,
+ascendant_before,dasha_0_start_date,2020-08-13,2020-11-18,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_0_end_date,2030-08-13,2030-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_1,Mars,Mars,,,PASS,
+ascendant_before,dasha_1_start_date,2030-08-13,2030-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_1_end_date,2037-08-13,2037-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_2,Rahu,Rahu,,,PASS,
+ascendant_before,dasha_2_start_date,2037-08-13,2037-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_2_end_date,2055-08-14,2055-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_3,Jupiter,Jupiter,,,PASS,
+ascendant_before,dasha_3_start_date,2055-08-14,2055-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_3_end_date,2071-08-14,2071-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_4,Saturn,Saturn,,,PASS,
+ascendant_before,dasha_4_start_date,2071-08-14,2071-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_4_end_date,2090-08-14,2090-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_5,Mercury,Mercury,,,PASS,
+ascendant_before,dasha_5_start_date,2090-08-14,2090-11-19,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_5_end_date,2107-08-15,2107-11-21,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_6,Ketu,Ketu,,,PASS,
+ascendant_before,dasha_6_start_date,2107-08-15,2107-11-21,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_6_end_date,2114-08-15,2114-11-21,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_7,Venus,Venus,,,PASS,
+ascendant_before,dasha_7_start_date,2114-08-15,2114-11-21,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_7_end_date,2134-08-15,2134-11-21,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_lord_8,Sun,Sun,,,PASS,
+ascendant_before,dasha_8_start_date,2134-08-15,2134-11-21,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,dasha_8_end_date,2140-08-14,2140-11-20,97.69963796076388,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_before,external_dasha_date_reference,matching independent Kundli date output,,,,UNVERIFIED,No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately.
+ascendant_before,ASTRO_calendar_year_end_1,2037-11-19,2037-11-19,0.20548000000000002,,PASS,
+ascendant_before,ASTRO_calendar_year_end_2,2055-11-19,2055-11-19,0.61448,,PASS,
+ascendant_before,ASTRO_calendar_year_end_3,2071-11-19,2071-11-19,0.10176,,PASS,
+ascendant_before,ASTRO_calendar_year_end_4,2090-11-19,2090-11-19,0.12916,,PASS,
+ascendant_before,ASTRO_calendar_year_end_5,2107-11-19,2107-11-21,1.35812,,FAIL,
+ascendant_before,ASTRO_calendar_year_end_6,2114-11-21,2114-11-21,0.20548000000000002,,PASS,
+ascendant_before,ASTRO_calendar_year_end_7,2134-11-21,2134-11-21,0.1272,,PASS,
+ascendant_before,ASTRO_calendar_year_end_8,2140-11-21,2140-11-20,0.46184000000000003,,FAIL,
+ascendant_before,serialized_UTC_birth,2025-06-15T06:48:35+00:00,2025-06-15T12:18:35+00:00,19800.0,0,FAIL,
+ascendant_before,ASTRO_Lahiri_ascendant,149.76586178584182,149.77837107745967,0.012509291617845975,0.01,UNVERIFIED,Candidate True Chitra Paksha and required Lahiri are different conventions.
+ascendant_after,D1_ascendant_sign,Virgo,Virgo,,,PASS,
+ascendant_after,D1_ascendant_degrees,150.22065599576464,150.21993791832566,0.0007180774389894395,0.01,PASS,
+ascendant_after,Moon_nakshatra,22,22,,,PASS,
+ascendant_after,Moon_pada,2,2,,,PASS,
+ascendant_after,Panchanga_nakshatra,22,22,,,PASS,
+ascendant_after,D9_ascendant,Capricorn,Capricorn,,,PASS,
+ascendant_after,tithi,19,19,,,PASS,
+ascendant_after,D1_longitude_Sun,60.23613822255884,60.236141516215866,3.2936570164565637e-06,0.01,PASS,
+ascendant_after,D9_Sun,Libra,Libra,,,PASS,
+ascendant_after,whole_sign_house_Sun,10,10,,,PASS,
+ascendant_after,D1_longitude_Moon,286.4694025363939,286.469058770095,0.0003437662988972079,0.01,PASS,
+ascendant_after,D9_Moon,Taurus,Taurus,,,PASS,
+ascendant_after,whole_sign_house_Moon,5,5,,,PASS,
+ascendant_after,D1_longitude_Mars,124.6435038942957,124.64350953435553,5.6400598396066925e-06,0.01,PASS,
+ascendant_after,D9_Mars,Taurus,Taurus,,,PASS,
+ascendant_after,whole_sign_house_Mars,12,12,,,PASS,
+ascendant_after,D1_longitude_Mercury,77.90479083227851,77.9047865090318,4.323246713511253e-06,0.01,PASS,
+ascendant_after,D9_Mercury,Pisces,Pisces,,,PASS,
+ascendant_after,whole_sign_house_Mercury,10,10,,,PASS,
+ascendant_after,D1_longitude_Jupiter,67.02946985068677,67.02939361267252,7.623801423051191e-05,0.01,PASS,
+ascendant_after,D9_Jupiter,Sagittarius,Sagittarius,,,PASS,
+ascendant_after,whole_sign_house_Jupiter,10,10,,,PASS,
+ascendant_after,D1_longitude_Venus,15.031428166298586,15.031432247147954,4.080849379306528e-06,0.01,PASS,
+ascendant_after,D9_Venus,Leo,Leo,,,PASS,
+ascendant_after,whole_sign_house_Venus,8,8,,,PASS,
+ascendant_after,D1_longitude_Saturn,337.088385800135,337.08834840358173,3.7396553238977503e-05,0.01,PASS,
+ascendant_after,D9_Saturn,Virgo,Virgo,,,PASS,
+ascendant_after,whole_sign_house_Saturn,7,7,,,PASS,
+ascendant_after,D1_longitude_Rahu,328.54542186328484,328.54526236895265,0.00015949433219475395,0.01,PASS,
+ascendant_after,D9_Rahu,Gemini,Gemini,,,PASS,
+ascendant_after,whole_sign_house_Rahu,6,6,,,PASS,
+ascendant_after,D1_longitude_Ketu,148.54542186328484,148.54526236895265,0.00015949433219475395,0.01,PASS,
+ascendant_after,D9_Ketu,Sagittarius,Sagittarius,,,PASS,
+ascendant_after,whole_sign_house_Ketu,12,12,,,PASS,
+ascendant_after,dasha_lord_0,Moon,Moon,,,PASS,
+ascendant_after,dasha_0_start_date,2020-08-08,2020-11-13,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_0_end_date,2030-08-08,2030-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_1,Mars,Mars,,,PASS,
+ascendant_after,dasha_1_start_date,2030-08-08,2030-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_1_end_date,2037-08-08,2037-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_2,Rahu,Rahu,,,PASS,
+ascendant_after,dasha_2_start_date,2037-08-08,2037-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_2_end_date,2055-08-09,2055-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_3,Jupiter,Jupiter,,,PASS,
+ascendant_after,dasha_3_start_date,2055-08-09,2055-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_3_end_date,2071-08-09,2071-11-15,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_4,Saturn,Saturn,,,PASS,
+ascendant_after,dasha_4_start_date,2071-08-09,2071-11-15,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_4_end_date,2090-08-09,2090-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_5,Mercury,Mercury,,,PASS,
+ascendant_after,dasha_5_start_date,2090-08-09,2090-11-14,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_5_end_date,2107-08-10,2107-11-16,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_6,Ketu,Ketu,,,PASS,
+ascendant_after,dasha_6_start_date,2107-08-10,2107-11-16,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_6_end_date,2114-08-10,2114-11-16,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_7,Venus,Venus,,,PASS,
+ascendant_after,dasha_7_start_date,2114-08-10,2114-11-16,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_7_end_date,2134-08-10,2134-11-16,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_lord_8,Sun,Sun,,,PASS,
+ascendant_after,dasha_8_start_date,2134-08-10,2134-11-16,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,dasha_8_end_date,2140-08-10,2140-11-15,97.69964349248843,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+ascendant_after,external_dasha_date_reference,matching independent Kundli date output,,,,UNVERIFIED,No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately.
+ascendant_after,ASTRO_calendar_year_end_1,2037-11-14,2037-11-14,0.20548000000000002,,PASS,
+ascendant_after,ASTRO_calendar_year_end_2,2055-11-14,2055-11-14,0.61448,,PASS,
+ascendant_after,ASTRO_calendar_year_end_3,2071-11-14,2071-11-15,0.10176,,FAIL,
+ascendant_after,ASTRO_calendar_year_end_4,2090-11-15,2090-11-14,0.12916,,FAIL,
+ascendant_after,ASTRO_calendar_year_end_5,2107-11-14,2107-11-16,1.35812,,FAIL,
+ascendant_after,ASTRO_calendar_year_end_6,2114-11-16,2114-11-16,0.20548000000000002,,PASS,
+ascendant_after,ASTRO_calendar_year_end_7,2134-11-16,2134-11-16,0.1272,,PASS,
+ascendant_after,ASTRO_calendar_year_end_8,2140-11-16,2140-11-15,0.46184000000000003,,FAIL,
+ascendant_after,serialized_UTC_birth,2025-06-15T06:50:35+00:00,2025-06-15T12:20:35+00:00,19800.0,0,FAIL,
+ascendant_after,ASTRO_Lahiri_ascendant,150.20742857380623,150.21993791832566,0.012509344519429533,0.01,UNVERIFIED,Candidate True Chitra Paksha and required Lahiri are different conventions.
+moon_before,D1_ascendant_sign,Pisces,Pisces,,,PASS,
+moon_before,D1_ascendant_degrees,340.67321978993556,340.67206225812254,0.0011575318130212509,0.01,PASS,
+moon_before,Moon_nakshatra,22,22,,,PASS,
+moon_before,Moon_pada,4,4,,,PASS,
+moon_before,Panchanga_nakshatra,22,22,,,PASS,
+moon_before,D9_ascendant,Libra,Libra,,,PASS,
+moon_before,tithi,20,20,,,PASS,
+moon_before,D1_longitude_Sun,60.73812603433126,60.7381289953198,2.960988524591812e-06,0.01,PASS,
+moon_before,D9_Sun,Libra,Libra,,,PASS,
+moon_before,whole_sign_house_Sun,4,4,,,PASS,
+moon_before,D1_longitude_Moon,293.3241340149387,293.3238264740316,0.0003075409071016111,0.01,PASS,
+moon_before,D9_Moon,Cancer,Cancer,,,PASS,
+moon_before,whole_sign_house_Moon,11,11,,,PASS,
+moon_before,D1_longitude_Mars,124.93616389156895,124.9361693375167,5.445947749649349e-06,0.01,PASS,
+moon_before,D9_Mars,Taurus,Taurus,,,PASS,
+moon_before,whole_sign_house_Mars,6,6,,,PASS,
+moon_before,D1_longitude_Mercury,78.84051469059462,78.84051016183409,4.5287605416888255e-06,0.01,PASS,
+moon_before,D9_Mercury,Pisces,Pisces,,,PASS,
+moon_before,whole_sign_house_Mercury,4,4,,,PASS,
+moon_before,D1_longitude_Jupiter,67.14923954313709,67.14916313092188,7.641221520771069e-05,0.01,PASS,
+moon_before,D9_Jupiter,Sagittarius,Sagittarius,,,PASS,
+moon_before,whole_sign_house_Jupiter,4,4,,,PASS,
+moon_before,D1_longitude_Venus,15.577415213050882,15.577419242546092,4.029495215718271e-06,0.01,PASS,
+moon_before,D9_Venus,Leo,Leo,,,PASS,
+moon_before,whole_sign_house_Venus,2,2,,,PASS,
+moon_before,D1_longitude_Saturn,337.1121888538643,337.11215164791366,3.7205950661700626e-05,0.01,PASS,
+moon_before,D9_Saturn,Virgo,Virgo,,,PASS,
+moon_before,whole_sign_house_Saturn,1,1,,,PASS,
+moon_before,D1_longitude_Rahu,328.51761054345224,328.51745103554674,0.0001595079054936832,0.01,PASS,
+moon_before,D9_Rahu,Gemini,Gemini,,,PASS,
+moon_before,whole_sign_house_Rahu,12,12,,,PASS,
+moon_before,D1_longitude_Ketu,148.51761054345224,148.51745103554674,0.0001595079054936832,0.01,PASS,
+moon_before,D9_Ketu,Sagittarius,Sagittarius,,,PASS,
+moon_before,whole_sign_house_Ketu,6,6,,,PASS,
+moon_before,dasha_lord_0,Moon,Moon,,,PASS,
+moon_before,dasha_0_start_date,2015-06-18,2015-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_0_end_date,2025-06-18,2025-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_1,Mars,Mars,,,PASS,
+moon_before,dasha_1_start_date,2025-06-18,2025-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_1_end_date,2032-06-18,2032-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_2,Rahu,Rahu,,,PASS,
+moon_before,dasha_2_start_date,2032-06-18,2032-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_2_end_date,2050-06-18,2050-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_3,Jupiter,Jupiter,,,PASS,
+moon_before,dasha_3_start_date,2050-06-18,2050-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_3_end_date,2066-06-19,2066-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_4,Saturn,Saturn,,,PASS,
+moon_before,dasha_4_start_date,2066-06-19,2066-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_4_end_date,2085-06-18,2085-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_5,Mercury,Mercury,,,PASS,
+moon_before,dasha_5_start_date,2085-06-18,2085-09-24,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_5_end_date,2102-06-20,2102-09-25,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_6,Ketu,Ketu,,,PASS,
+moon_before,dasha_6_start_date,2102-06-20,2102-09-25,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_6_end_date,2109-06-20,2109-09-25,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_7,Venus,Venus,,,PASS,
+moon_before,dasha_7_start_date,2109-06-20,2109-09-25,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_7_end_date,2129-06-20,2129-09-25,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_lord_8,Sun,Sun,,,PASS,
+moon_before,dasha_8_start_date,2129-06-20,2129-09-25,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,dasha_8_end_date,2135-06-20,2135-09-26,97.69572126761575,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_before,external_dasha_date_reference,matching independent Kundli date output,,,,UNVERIFIED,No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately.
+moon_before,ASTRO_calendar_year_end_1,2032-09-24,2032-09-24,0.20548000000000002,,PASS,
+moon_before,ASTRO_calendar_year_end_2,2050-09-24,2050-09-24,0.61448,,PASS,
+moon_before,ASTRO_calendar_year_end_3,2066-09-24,2066-09-24,0.10176,,PASS,
+moon_before,ASTRO_calendar_year_end_4,2085-09-24,2085-09-24,0.12916,,PASS,
+moon_before,ASTRO_calendar_year_end_5,2102-09-24,2102-09-25,1.35812,,FAIL,
+moon_before,ASTRO_calendar_year_end_6,2109-09-25,2109-09-25,0.20548000000000002,,PASS,
+moon_before,ASTRO_calendar_year_end_7,2129-09-25,2129-09-25,0.1272,,PASS,
+moon_before,ASTRO_calendar_year_end_8,2135-09-25,2135-09-26,0.53816,,FAIL,
+moon_before,serialized_UTC_birth,2025-06-15T19:27:30+00:00,2025-06-16T00:57:30+00:00,19800.0,0,FAIL,
+moon_before,ASTRO_Lahiri_ascendant,340.6599491615936,340.67206225812254,0.01211309652893533,0.01,UNVERIFIED,Candidate True Chitra Paksha and required Lahiri are different conventions.
+moon_after,D1_ascendant_sign,Pisces,Pisces,,,PASS,
+moon_after,D1_ascendant_degrees,341.38727682203233,341.38612007828624,0.00115674374609398,0.01,PASS,
+moon_after,Moon_nakshatra,23,23,,,PASS,
+moon_after,Moon_pada,1,1,,,PASS,
+moon_after,Panchanga_nakshatra,23,22,,,FAIL,
+moon_after,D9_ascendant,Libra,Libra,,,PASS,
+moon_after,tithi,20,20,,,PASS,
+moon_after,D1_longitude_Sun,60.73945239603793,60.73945535626416,2.9602262259231793e-06,0.01,PASS,
+moon_after,D9_Sun,Libra,Libra,,,PASS,
+moon_after,whole_sign_house_Sun,4,4,,,PASS,
+moon_after,D1_longitude_Moon,293.342322430074,293.34201502689206,0.0003074031819210177,0.01,PASS,
+moon_after,D9_Moon,Leo,Leo,,,PASS,
+moon_after,whole_sign_house_Moon,11,11,,,PASS,
+moon_after,D1_longitude_Mars,124.93693774137665,124.93694318695151,5.445574856821622e-06,0.01,PASS,
+moon_after,D9_Mars,Taurus,Taurus,,,PASS,
+moon_after,whole_sign_house_Mars,6,6,,,PASS,
+moon_after,D1_longitude_Mercury,78.84297247090274,78.84296794173643,4.529166290012654e-06,0.01,PASS,
+moon_after,D9_Mercury,Pisces,Pisces,,,PASS,
+moon_after,whole_sign_house_Mercury,4,4,,,PASS,
+moon_after,D1_longitude_Jupiter,67.14955606572907,67.14947965305122,7.64126778562968e-05,0.01,PASS,
+moon_after,D9_Jupiter,Sagittarius,Sagittarius,,,PASS,
+moon_after,whole_sign_house_Jupiter,4,4,,,PASS,
+moon_after,D1_longitude_Venus,15.578859468178157,15.578863497582205,4.029404038874418e-06,0.01,PASS,
+moon_after,D9_Venus,Leo,Leo,,,PASS,
+moon_after,whole_sign_house_Venus,2,2,,,PASS,
+moon_after,D1_longitude_Saturn,337.11225118865804,337.11221398325466,3.7205403373263835e-05,0.01,PASS,
+moon_after,D9_Saturn,Virgo,Virgo,,,PASS,
+moon_after,whole_sign_house_Saturn,1,1,,,PASS,
+moon_after,D1_longitude_Rahu,328.5175370579061,328.5173775499647,0.00015950794141872393,0.01,PASS,
+moon_after,D9_Rahu,Gemini,Gemini,,,PASS,
+moon_after,whole_sign_house_Rahu,12,12,,,PASS,
+moon_after,D1_longitude_Ketu,148.5175370579061,148.5173775499647,0.00015950794141872393,0.01,PASS,
+moon_after,D9_Ketu,Sagittarius,Sagittarius,,,PASS,
+moon_after,whole_sign_house_Ketu,6,6,,,PASS,
+moon_after,dasha_lord_0,Mars,Moon,,,FAIL,
+moon_after,dasha_0_start_date,2025-06-14,2015-09-19,3555.606653109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_0_end_date,2032-06-14,2025-09-19,2459.8375731097226,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_1,Rahu,Mars,,,FAIL,
+moon_after,dasha_1_start_date,2032-06-14,2025-09-19,2459.8375731097226,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_1_end_date,2050-06-14,2032-09-19,6477.657533109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_2,Jupiter,Rahu,,,FAIL,
+moon_after,dasha_2_start_date,2050-06-14,2032-09-19,6477.657533109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_2_end_date,2066-06-14,2050-09-19,5747.144813109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_3,Saturn,Jupiter,,,FAIL,
+moon_after,dasha_3_start_date,2066-06-14,2050-09-19,5747.144813109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_3_end_date,2085-06-14,2066-09-19,6842.913893109723,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_4,Mercury,Saturn,,,FAIL,
+moon_after,dasha_4_start_date,2085-06-14,2066-09-19,6842.913893109723,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_4_end_date,2102-06-16,2085-09-19,6112.401173109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_5,Ketu,Mercury,,,FAIL,
+moon_after,dasha_5_start_date,2102-06-16,2085-09-19,6112.401173109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_5_end_date,2109-06-15,2102-09-21,2459.8375731097226,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_6,Venus,Ketu,,,FAIL,
+moon_after,dasha_6_start_date,2109-06-15,2102-09-21,2459.8375731097226,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_6_end_date,2129-06-15,2109-09-20,7208.170253109723,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_7,Sun,Venus,,,FAIL,
+moon_after,dasha_7_start_date,2129-06-15,2109-09-20,7208.170253109723,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_7_end_date,2135-06-16,2129-09-20,2094.5812131097223,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_lord_8,Moon,Sun,,,FAIL,
+moon_after,dasha_8_start_date,2135-06-16,2129-09-20,2094.5812131097223,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,dasha_8_end_date,2145-06-16,2135-09-21,3555.606653109722,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+moon_after,external_dasha_date_reference,matching independent Kundli date output,,,,UNVERIFIED,No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately.
+moon_after,ASTRO_calendar_year_end_1,2032-09-19,2032-09-19,0.20548000000000002,,PASS,
+moon_after,ASTRO_calendar_year_end_2,2050-09-19,2050-09-19,0.61448,,PASS,
+moon_after,ASTRO_calendar_year_end_3,2066-09-19,2066-09-19,0.10176,,PASS,
+moon_after,ASTRO_calendar_year_end_4,2085-09-19,2085-09-19,0.12916,,PASS,
+moon_after,ASTRO_calendar_year_end_5,2102-09-19,2102-09-21,1.35812,,FAIL,
+moon_after,ASTRO_calendar_year_end_6,2109-09-21,2109-09-20,0.20548000000000002,,FAIL,
+moon_after,ASTRO_calendar_year_end_7,2129-09-20,2129-09-20,0.1272,,PASS,
+moon_after,ASTRO_calendar_year_end_8,2135-09-20,2135-09-21,0.53816,,FAIL,
+moon_after,serialized_UTC_birth,2025-06-15T19:29:30+00:00,2025-06-16T00:59:30+00:00,19800.0,0,FAIL,
+moon_after,ASTRO_Lahiri_ascendant,341.3740060792368,341.38612007828624,0.0121139990494612,0.01,UNVERIFIED,Candidate True Chitra Paksha and required Lahiri are different conventions.
+historical_london,D1_ascendant_sign,Leo,Leo,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_ascendant_degrees,142.1024573564187,142.14621851631676,0.04376115989805385,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,Moon_nakshatra,25,25,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,Moon_pada,3,3,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,Panchanga_nakshatra,25,25,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_ascendant,Libra,Libra,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,tithi,22,22,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Sun,76.10413802784709,76.10429606167638,0.00015803382927970233,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Sun,Aquarius,Aquarius,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Sun,11,11,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Moon,328.4289900640322,328.43133433913596,0.0023442751037805465,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Moon,Gemini,Gemini,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Moon,7,7,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Mars,21.465200294806507,21.46534667329567,0.00014637848914844653,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Mars,Libra,Libra,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Mars,9,9,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Mercury,92.95527252610837,92.95557844326686,0.00030591715847094747,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Mercury,Cancer,Cancer,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Mercury,12,12,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Jupiter,147.6305571140726,147.63063920924958,8.209517699242497e-05,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Jupiter,Sagittarius,Sagittarius,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Jupiter,1,1,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Venus,30.576189588266615,30.576353567507255,0.00016397924065358893,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Venus,Capricorn,Capricorn,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Venus,10,10,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Saturn,80.59264954287373,80.59272923164525,7.968877150688058e-05,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Saturn,Aries,Aries,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Saturn,11,11,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Rahu,76.1180875252797,76.1174036356054,0.0006838896742920042,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Rahu,Aquarius,Aquarius,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Rahu,11,11,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D1_longitude_Ketu,256.1180875252797,256.1174036356054,0.0006838896742920042,0.01,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,D9_Ketu,Leo,Leo,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,whole_sign_house_Ketu,5,5,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_0,Jupiter,Jupiter,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_0_start_date,1935-05-21,1934-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_0_end_date,1951-05-21,1950-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_1,Saturn,Saturn,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_1_start_date,1951-05-21,1950-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_1_end_date,1970-05-20,1969-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_2,Mercury,Mercury,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_2_start_date,1970-05-20,1969-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_2_end_date,1987-05-21,1986-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_3,Ketu,Ketu,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_3_start_date,1987-05-21,1986-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_3_end_date,1994-05-21,1993-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_4,Venus,Venus,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_4_start_date,1994-05-21,1993-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_4_end_date,2014-05-21,2013-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_5,Sun,Sun,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_5_start_date,2014-05-21,2013-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_5_end_date,2020-05-20,2019-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_6,Moon,Moon,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_6_start_date,2020-05-20,2019-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_6_end_date,2030-05-21,2029-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_7,Mars,Mars,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_7_start_date,2030-05-21,2029-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_7_end_date,2037-05-21,2036-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_lord_8,Rahu,Rahu,,,UNVERIFIED, Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_8_start_date,2037-05-21,2036-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,dasha_8_end_date,2055-05-21,2054-06-18,336.97644651685187,,UNVERIFIED,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED. Pre-UTC time bases differ: Swiss treats 1945 civil UT as UT1; Skyfield uses a proleptic UTC construction. Measured UT1 difference 14.897 seconds.
+historical_london,external_dasha_date_reference,matching independent Kundli date output,,,,UNVERIFIED,No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately.
+historical_london,ASTRO_calendar_year_end_1,1969-06-18,1969-06-18,0.12916,,PASS,
+historical_london,ASTRO_calendar_year_end_2,1986-06-18,1986-06-18,0.35812,,PASS,
+historical_london,ASTRO_calendar_year_end_3,1993-06-18,1993-06-18,0.20548000000000002,,PASS,
+historical_london,ASTRO_calendar_year_end_4,2013-06-18,2013-06-18,0.1272,,PASS,
+historical_london,ASTRO_calendar_year_end_5,2019-06-18,2019-06-18,0.53816,,PASS,
+historical_london,ASTRO_calendar_year_end_6,2029-06-18,2029-06-18,0.4364,,PASS,
+historical_london,ASTRO_calendar_year_end_7,2036-06-18,2036-06-18,0.20548000000000002,,PASS,
+historical_london,ASTRO_calendar_year_end_8,2054-06-18,2054-06-18,0.61448,,PASS,
+historical_london,serialized_UTC_birth,1945-07-01T10:00:00+00:00,1945-07-01T12:00:00+00:00,7200.0,0,FAIL,
+historical_london,ASTRO_Lahiri_ascendant,142.08871956453842,142.14621851631676,0.05749895177834219,0.01,UNVERIFIED,Candidate True Chitra Paksha and required Lahiri are different conventions.
+historical_colombo,D1_ascendant_sign,Sagittarius,Sagittarius,,,PASS,
+historical_colombo,D1_ascendant_degrees,248.91633964578483,248.91628271132433,5.693446050258899e-05,0.01,PASS,
+historical_colombo,Moon_nakshatra,19,19,,,PASS,
+historical_colombo,Moon_pada,3,3,,,PASS,
+historical_colombo,Panchanga_nakshatra,19,19,,,PASS,
+historical_colombo,D9_ascendant,Gemini,Gemini,,,PASS,
+historical_colombo,tithi,14,14,,,PASS,
+historical_colombo,D1_longitude_Sun,85.84554702328425,85.84554631864485,7.046394046028581e-07,0.01,PASS,
+historical_colombo,D9_Sun,Taurus,Taurus,,,PASS,
+historical_colombo,whole_sign_house_Sun,7,7,,,PASS,
+historical_colombo,D1_longitude_Moon,248.1671236799367,248.16702874499364,9.493494306411776e-05,0.01,PASS,
+historical_colombo,D9_Moon,Gemini,Gemini,,,PASS,
+historical_colombo,whole_sign_house_Moon,1,1,,,PASS,
+historical_colombo,D1_longitude_Mars,314.4173314552081,314.41741005433846,7.859913034735655e-05,0.01,PASS,
+historical_colombo,D9_Mars,Aquarius,Aquarius,,,PASS,
+historical_colombo,whole_sign_house_Mars,3,3,,,PASS,
+historical_colombo,D1_longitude_Mercury,94.05357315218212,94.05356729174059,5.86044154715637e-06,0.01,PASS,
+historical_colombo,D9_Mercury,Leo,Leo,,,PASS,
+historical_colombo,whole_sign_house_Mercury,8,8,,,PASS,
+historical_colombo,D1_longitude_Jupiter,116.31689485598159,116.31687629811069,1.8557870902213836e-05,0.01,PASS,
+historical_colombo,D9_Jupiter,Aquarius,Aquarius,,,PASS,
+historical_colombo,whole_sign_house_Jupiter,8,8,,,PASS,
+historical_colombo,D1_longitude_Venus,75.606994446799,75.60698950368376,4.943115243349894e-06,0.01,PASS,
+historical_colombo,D9_Venus,Aquarius,Aquarius,,,PASS,
+historical_colombo,whole_sign_house_Venus,7,7,,,PASS,
+historical_colombo,D1_longitude_Saturn,71.07086838912963,71.07090014900189,3.1759872257453026e-05,0.01,PASS,
+historical_colombo,D9_Saturn,Capricorn,Capricorn,,,PASS,
+historical_colombo,whole_sign_house_Saturn,7,7,,,PASS,
+historical_colombo,D1_longitude_Rahu,32.949651645478255,32.94961582724421,3.5818234039197705e-05,0.01,PASS,
+historical_colombo,D9_Rahu,Capricorn,Capricorn,,,PASS,
+historical_colombo,whole_sign_house_Rahu,6,6,,,PASS,
+historical_colombo,D1_longitude_Ketu,212.94965164547824,212.9496158272442,3.5818234039197705e-05,0.01,PASS,
+historical_colombo,D9_Ketu,Cancer,Cancer,,,PASS,
+historical_colombo,whole_sign_house_Ketu,12,12,,,PASS,
+historical_colombo,dasha_lord_0,Ketu,Ketu,,,PASS,
+historical_colombo,dasha_0_start_date,1999-03-29,1999-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_0_end_date,2006-03-29,2006-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_1,Venus,Venus,,,PASS,
+historical_colombo,dasha_1_start_date,2006-03-29,2006-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_1_end_date,2026-03-29,2026-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_2,Sun,Sun,,,PASS,
+historical_colombo,dasha_2_start_date,2026-03-29,2026-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_2_end_date,2032-03-29,2032-04-06,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_3,Moon,Moon,,,PASS,
+historical_colombo,dasha_3_start_date,2032-03-29,2032-04-06,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_3_end_date,2042-03-29,2042-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_4,Mars,Mars,,,PASS,
+historical_colombo,dasha_4_start_date,2042-03-29,2042-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_4_end_date,2049-03-29,2049-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_5,Rahu,Rahu,,,PASS,
+historical_colombo,dasha_5_start_date,2049-03-29,2049-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_5_end_date,2067-03-30,2067-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_6,Jupiter,Jupiter,,,PASS,
+historical_colombo,dasha_6_start_date,2067-03-30,2067-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_6_end_date,2083-03-30,2083-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_7,Saturn,Saturn,,,PASS,
+historical_colombo,dasha_7_start_date,2083-03-30,2083-04-07,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_7_end_date,2102-03-31,2102-04-08,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_lord_8,Mercury,Mercury,,,PASS,
+historical_colombo,dasha_8_start_date,2102-03-31,2102-04-08,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,dasha_8_end_date,2119-03-31,2119-04-09,8.75216434601852,,FAIL,Swiss/Moshier Moon plus independently coded fixed-year arithmetic oracle. External Kundli date validation remains UNVERIFIED.
+historical_colombo,external_dasha_date_reference,matching independent Kundli date output,,,,UNVERIFIED,No matching external Kundli date snapshot was obtained; the arithmetic oracle is identified separately.
+historical_colombo,ASTRO_calendar_year_end_1,2026-04-07,2026-04-07,0.1272,,PASS,
+historical_colombo,ASTRO_calendar_year_end_2,2032-04-07,2032-04-06,0.46184000000000003,,FAIL,
+historical_colombo,ASTRO_calendar_year_end_3,2042-04-06,2042-04-07,0.5636,,FAIL,
+historical_colombo,ASTRO_calendar_year_end_4,2049-04-07,2049-04-07,0.20548000000000002,,PASS,
+historical_colombo,ASTRO_calendar_year_end_5,2067-04-07,2067-04-07,0.61448,,PASS,
+historical_colombo,ASTRO_calendar_year_end_6,2083-04-07,2083-04-07,0.10176,,PASS,
+historical_colombo,ASTRO_calendar_year_end_7,2102-04-07,2102-04-08,0.8708400000000001,,FAIL,
+historical_colombo,ASTRO_calendar_year_end_8,2119-04-08,2119-04-09,0.35812,,FAIL,
+historical_colombo,serialized_UTC_birth,2003-07-12T11:45:00+00:00,2003-07-12T17:45:00+00:00,21600.0,0,FAIL,
+historical_colombo,ASTRO_Lahiri_ascendant,248.9009553166303,248.91628271132433,0.015327394694025998,0.01,UNVERIFIED,Candidate True Chitra Paksha and required Lahiri are different conventions.
+required_range_2099,normal_entry_point,supported birth chart,EphemerisRangeError('ephemeris segment only covers dates 1899-07-29 through 2053-10-09'),,,FAIL,
+required_range_2099,D1_ascendant,"{""utc"": ""2099-06-15T05:00:00+00:00"", ""jd_tt"": 2487869.7094089086, ""jd_ut1"": 2487869.7083333335, ""reference"": ""Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27"", ""ascendant"": 125.01703021543858, ""ascendant_sign"": ""Leo"", ""moon_nakshatra"": 2, ""moon_pada"": 2, ""planets"": {""Sun"": 59.24598212767774, ""Moon"": 16.979628010461113, ""Mars"": 328.33483136134333, ""Mercury"": 78.42954964044796, ""Jupiter"": 139.97523518172508, ""Venus"": 48.92981796167327, ""Saturn"": 162.271542532951, ""Rahu"": 336.2838259161949, ""Ketu"": 156.28382591619493}, ""return_flags"": {""Sun"": 65604, ""Moon"": 65604, ""Mars"": 65604, ""Mercury"": 65604, ""Jupiter"": 65604, ""Venus"": 65604, ""Saturn"": 65604, ""Rahu"": 65604}, ""d9_ascendant"": ""Taurus"", ""d9_planets"": {""Sun"": ""Virgo"", ""Moon"": ""Virgo"", ""Mars"": ""Gemini"", ""Mercury"": ""Pisces"", ""Jupiter"": ""Virgo"", ""Venus"": ""Gemini"", ""Saturn"": ""Aries"", ""Rahu"": ""Leo"", ""Ketu"": ""Aquarius""}, ""tithi"": 27}",,,,UNVERIFIED,Normal entry point raised an exception.
+required_range_2099,Moon_nakshatra_pada,"{""utc"": ""2099-06-15T05:00:00+00:00"", ""jd_tt"": 2487869.7094089086, ""jd_ut1"": 2487869.7083333335, ""reference"": ""Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27"", ""ascendant"": 125.01703021543858, ""ascendant_sign"": ""Leo"", ""moon_nakshatra"": 2, ""moon_pada"": 2, ""planets"": {""Sun"": 59.24598212767774, ""Moon"": 16.979628010461113, ""Mars"": 328.33483136134333, ""Mercury"": 78.42954964044796, ""Jupiter"": 139.97523518172508, ""Venus"": 48.92981796167327, ""Saturn"": 162.271542532951, ""Rahu"": 336.2838259161949, ""Ketu"": 156.28382591619493}, ""return_flags"": {""Sun"": 65604, ""Moon"": 65604, ""Mars"": 65604, ""Mercury"": 65604, ""Jupiter"": 65604, ""Venus"": 65604, ""Saturn"": 65604, ""Rahu"": 65604}, ""d9_ascendant"": ""Taurus"", ""d9_planets"": {""Sun"": ""Virgo"", ""Moon"": ""Virgo"", ""Mars"": ""Gemini"", ""Mercury"": ""Pisces"", ""Jupiter"": ""Virgo"", ""Venus"": ""Gemini"", ""Saturn"": ""Aries"", ""Rahu"": ""Leo"", ""Ketu"": ""Aquarius""}, ""tithi"": 27}",,,,UNVERIFIED,Normal entry point raised an exception.
+required_range_2099,D9,"{""utc"": ""2099-06-15T05:00:00+00:00"", ""jd_tt"": 2487869.7094089086, ""jd_ut1"": 2487869.7083333335, ""reference"": ""Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27"", ""ascendant"": 125.01703021543858, ""ascendant_sign"": ""Leo"", ""moon_nakshatra"": 2, ""moon_pada"": 2, ""planets"": {""Sun"": 59.24598212767774, ""Moon"": 16.979628010461113, ""Mars"": 328.33483136134333, ""Mercury"": 78.42954964044796, ""Jupiter"": 139.97523518172508, ""Venus"": 48.92981796167327, ""Saturn"": 162.271542532951, ""Rahu"": 336.2838259161949, ""Ketu"": 156.28382591619493}, ""return_flags"": {""Sun"": 65604, ""Moon"": 65604, ""Mars"": 65604, ""Mercury"": 65604, ""Jupiter"": 65604, ""Venus"": 65604, ""Saturn"": 65604, ""Rahu"": 65604}, ""d9_ascendant"": ""Taurus"", ""d9_planets"": {""Sun"": ""Virgo"", ""Moon"": ""Virgo"", ""Mars"": ""Gemini"", ""Mercury"": ""Pisces"", ""Jupiter"": ""Virgo"", ""Venus"": ""Gemini"", ""Saturn"": ""Aries"", ""Rahu"": ""Leo"", ""Ketu"": ""Aquarius""}, ""tithi"": 27}",,,,UNVERIFIED,Normal entry point raised an exception.
+required_range_2099,tithi,"{""utc"": ""2099-06-15T05:00:00+00:00"", ""jd_tt"": 2487869.7094089086, ""jd_ut1"": 2487869.7083333335, ""reference"": ""Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27"", ""ascendant"": 125.01703021543858, ""ascendant_sign"": ""Leo"", ""moon_nakshatra"": 2, ""moon_pada"": 2, ""planets"": {""Sun"": 59.24598212767774, ""Moon"": 16.979628010461113, ""Mars"": 328.33483136134333, ""Mercury"": 78.42954964044796, ""Jupiter"": 139.97523518172508, ""Venus"": 48.92981796167327, ""Saturn"": 162.271542532951, ""Rahu"": 336.2838259161949, ""Ketu"": 156.28382591619493}, ""return_flags"": {""Sun"": 65604, ""Moon"": 65604, ""Mars"": 65604, ""Mercury"": 65604, ""Jupiter"": 65604, ""Venus"": 65604, ""Saturn"": 65604, ""Rahu"": 65604}, ""d9_ascendant"": ""Taurus"", ""d9_planets"": {""Sun"": ""Virgo"", ""Moon"": ""Virgo"", ""Mars"": ""Gemini"", ""Mercury"": ""Pisces"", ""Jupiter"": ""Virgo"", ""Venus"": ""Gemini"", ""Saturn"": ""Aries"", ""Rahu"": ""Leo"", ""Ketu"": ""Aquarius""}, ""tithi"": 27}",,,,UNVERIFIED,Normal entry point raised an exception.
+required_range_2099,dasha_dates,"{""utc"": ""2099-06-15T05:00:00+00:00"", ""jd_tt"": 2487869.7094089086, ""jd_ut1"": 2487869.7083333335, ""reference"": ""Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27"", ""ascendant"": 125.01703021543858, ""ascendant_sign"": ""Leo"", ""moon_nakshatra"": 2, ""moon_pada"": 2, ""planets"": {""Sun"": 59.24598212767774, ""Moon"": 16.979628010461113, ""Mars"": 328.33483136134333, ""Mercury"": 78.42954964044796, ""Jupiter"": 139.97523518172508, ""Venus"": 48.92981796167327, ""Saturn"": 162.271542532951, ""Rahu"": 336.2838259161949, ""Ketu"": 156.28382591619493}, ""return_flags"": {""Sun"": 65604, ""Moon"": 65604, ""Mars"": 65604, ""Mercury"": 65604, ""Jupiter"": 65604, ""Venus"": 65604, ""Saturn"": 65604, ""Rahu"": 65604}, ""d9_ascendant"": ""Taurus"", ""d9_planets"": {""Sun"": ""Virgo"", ""Moon"": ""Virgo"", ""Mars"": ""Gemini"", ""Mercury"": ""Pisces"", ""Jupiter"": ""Virgo"", ""Venus"": ""Gemini"", ""Saturn"": ""Aries"", ""Rahu"": ""Leo"", ""Ketu"": ""Aquarius""}, ""tithi"": 27}",,,,UNVERIFIED,Normal entry point raised an exception.

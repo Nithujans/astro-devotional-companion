@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "ordinary",
+    "synthetic": true,
+    "local": "2025-06-15T10:30:00",
+    "zone": "Asia/Kolkata",
+    "offset_hours": 5.5,
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "utc": "2025-06-15T05:00:00+00:00",
+    "expected_true_citra": {
+      "utc": "2025-06-15T05:00:00+00:00",
+      "jd_tt": 2460841.7091340744,
+      "jd_ut1": 2460841.708335978,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 125.98511061262542,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 22,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 60.16279663180449,
+        "Moon": 285.4726646309347,
+        "Mars": 124.60078221298885,
+        "Mercury": 77.76715804398839,
+        "Jupiter": 67.01197541343211,
+        "Venus": 14.951762401399188,
+        "Saturn": 337.0848729075462,
+        "Rahu": 328.5494850348608,
+        "Ketu": 148.54948503486082
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 19
+    },
+    "expected_lahiri": {
+      "utc": "2025-06-15T05:00:00+00:00",
+      "jd_tt": 2460841.7091340744,
+      "jd_ut1": 2460841.708335978,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 125.97188948471401,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 22,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 60.14957550389309,
+        "Moon": 285.45944350302324,
+        "Mars": 124.58756108507745,
+        "Mercury": 77.75393691607698,
+        "Jupiter": 66.9987542855207,
+        "Venus": 14.938541273487777,
+        "Saturn": 337.07165177963475,
+        "Rahu": 328.5362639069494,
+        "Ketu": 148.5362639069494
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 19
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Moon",
+        "start": "2021-05-08T05:50:23.543783",
+        "end": "2031-05-08T19:21:58.583783"
+      },
+      {
+        "lord": "Mars",
+        "start": "2031-05-08T19:21:58.583783",
+        "end": "2038-05-08T14:26:05.111783"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2038-05-08T14:26:05.111783",
+        "end": "2056-05-08T05:10:56.183783"
+      },
+      {
+        "lord": "Jupiter",
+        "start": "2056-05-08T05:10:56.183783",
+        "end": "2072-05-08T07:37:28.247783"
+      },
+      {
+        "lord": "Saturn",
+        "start": "2072-05-08T07:37:28.247783",
+        "end": "2091-05-09T04:31:28.823783"
+      },
+      {
+        "lord": "Mercury",
+        "start": "2091-05-09T04:31:28.823783",
+        "end": "2108-05-09T13:07:10.391783"
+      },
+      {
+        "lord": "Ketu",
+        "start": "2108-05-09T13:07:10.391783",
+        "end": "2115-05-10T08:11:16.919783"
+      },
+      {
+        "lord": "Venus",
+        "start": "2115-05-10T08:11:16.919783",
+        "end": "2135-05-10T11:14:26.999783"
+      },
+      {
+        "lord": "Sun",
+        "start": "2135-05-10T11:14:26.999783",
+        "end": "2141-05-10T00:09:24.023783"
+      }
+    ]
+  },
+  {
+    "id": "ascendant_before",
+    "synthetic": true,
+    "local": "2025-06-15T12:18:35",
+    "zone": "Asia/Kolkata",
+    "offset_hours": 5.5,
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "utc": "2025-06-15T06:48:35+00:00",
+    "expected_true_citra": {
+      "utc": "2025-06-15T06:48:35+00:00",
+      "jd_tt": 2460841.784539167,
+      "jd_ut1": 2460841.783741071,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 149.7790890938997,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 22,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 60.23481177942557,
+        "Moon": 286.4513651255804,
+        "Mars": 124.6427311543947,
+        "Mercury": 77.90230371166999,
+        "Jupiter": 67.02915343963205,
+        "Venus": 15.029987107976606,
+        "Saturn": 337.0883223461758,
+        "Rahu": 328.54549534936746,
+        "Ketu": 148.54549534936746
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Sagittarius",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 19
+    },
+    "expected_lahiri": {
+      "utc": "2025-06-15T06:48:35+00:00",
+      "jd_tt": 2460841.784539167,
+      "jd_ut1": 2460841.783741071,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 149.76586178584182,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 22,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 60.22158447136769,
+        "Moon": 286.43813781752254,
+        "Mars": 124.62950384633683,
+        "Mercury": 77.88907640361211,
+        "Jupiter": 67.01592613157418,
+        "Venus": 15.016759799918729,
+        "Saturn": 337.07509503811787,
+        "Rahu": 328.5322680413095,
+        "Ketu": 148.53226804130952
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Sagittarius",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 19
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Moon",
+        "start": "2020-08-13T05:04:16.146531",
+        "end": "2030-08-13T18:35:51.186531"
+      },
+      {
+        "lord": "Mars",
+        "start": "2030-08-13T18:35:51.186531",
+        "end": "2037-08-13T13:39:57.714531"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2037-08-13T13:39:57.714531",
+        "end": "2055-08-14T04:24:48.786531"
+      },
+      {
+        "lord": "Jupiter",
+        "start": "2055-08-14T04:24:48.786531",
+        "end": "2071-08-14T06:51:20.850531"
+      },
+      {
+        "lord": "Saturn",
+        "start": "2071-08-14T06:51:20.850531",
+        "end": "2090-08-14T03:45:21.426531"
+      },
+      {
+        "lord": "Mercury",
+        "start": "2090-08-14T03:45:21.426531",
+        "end": "2107-08-15T12:21:02.994531"
+      },
+      {
+        "lord": "Ketu",
+        "start": "2107-08-15T12:21:02.994531",
+        "end": "2114-08-15T07:25:09.522531"
+      },
+      {
+        "lord": "Venus",
+        "start": "2114-08-15T07:25:09.522531",
+        "end": "2134-08-15T10:28:19.602531"
+      },
+      {
+        "lord": "Sun",
+        "start": "2134-08-15T10:28:19.602531",
+        "end": "2140-08-14T23:23:16.626531"
+      }
+    ]
+  },
+  {
+    "id": "ascendant_after",
+    "synthetic": true,
+    "local": "2025-06-15T12:20:35",
+    "zone": "Asia/Kolkata",
+    "offset_hours": 5.5,
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "utc": "2025-06-15T06:50:35+00:00",
+    "expected_true_citra": {
+      "utc": "2025-06-15T06:50:35+00:00",
+      "jd_tt": 2460841.7859280556,
+      "jd_ut1": 2460841.7851299597,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 150.22065599576464,
+      "ascendant_sign": "Virgo",
+      "moon_nakshatra": 22,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 60.23613822255884,
+        "Moon": 286.4694025363939,
+        "Mars": 124.6435038942957,
+        "Mercury": 77.90479083227851,
+        "Jupiter": 67.02946985068677,
+        "Venus": 15.031428166298586,
+        "Saturn": 337.088385800135,
+        "Rahu": 328.54542186328484,
+        "Ketu": 148.54542186328484
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Capricorn",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 19
+    },
+    "expected_lahiri": {
+      "utc": "2025-06-15T06:50:35+00:00",
+      "jd_tt": 2460841.7859280556,
+      "jd_ut1": 2460841.7851299597,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 150.20742857380623,
+      "ascendant_sign": "Virgo",
+      "moon_nakshatra": 22,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 60.22291080060043,
+        "Moon": 286.45617511443544,
+        "Mars": 124.63027647233729,
+        "Mercury": 77.8915634103201,
+        "Jupiter": 67.01624242872836,
+        "Venus": 15.018200744340167,
+        "Saturn": 337.0751583781766,
+        "Rahu": 328.5321944413264,
+        "Ketu": 148.5321944413264
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Capricorn",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Taurus",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 19
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Moon",
+        "start": "2020-08-08T06:30:55.666194",
+        "end": "2030-08-08T20:02:30.706194"
+      },
+      {
+        "lord": "Mars",
+        "start": "2030-08-08T20:02:30.706194",
+        "end": "2037-08-08T15:06:37.234194"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2037-08-08T15:06:37.234194",
+        "end": "2055-08-09T05:51:28.306194"
+      },
+      {
+        "lord": "Jupiter",
+        "start": "2055-08-09T05:51:28.306194",
+        "end": "2071-08-09T08:18:00.370194"
+      },
+      {
+        "lord": "Saturn",
+        "start": "2071-08-09T08:18:00.370194",
+        "end": "2090-08-09T05:12:00.946194"
+      },
+      {
+        "lord": "Mercury",
+        "start": "2090-08-09T05:12:00.946194",
+        "end": "2107-08-10T13:47:42.514194"
+      },
+      {
+        "lord": "Ketu",
+        "start": "2107-08-10T13:47:42.514194",
+        "end": "2114-08-10T08:51:49.042194"
+      },
+      {
+        "lord": "Venus",
+        "start": "2114-08-10T08:51:49.042194",
+        "end": "2134-08-10T11:54:59.122194"
+      },
+      {
+        "lord": "Sun",
+        "start": "2134-08-10T11:54:59.122194",
+        "end": "2140-08-10T00:49:56.146194"
+      }
+    ]
+  },
+  {
+    "id": "moon_before",
+    "synthetic": true,
+    "local": "2025-06-16T00:57:30",
+    "zone": "Asia/Kolkata",
+    "offset_hours": 5.5,
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "utc": "2025-06-15T19:27:30+00:00",
+    "expected_true_citra": {
+      "utc": "2025-06-15T19:27:30+00:00",
+      "jd_tt": 2460842.31156463,
+      "jd_ut1": 2460842.3107665353,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 340.67321978993556,
+      "ascendant_sign": "Pisces",
+      "moon_nakshatra": 22,
+      "moon_pada": 4,
+      "planets": {
+        "Sun": 60.73812603433126,
+        "Moon": 293.3241340149387,
+        "Mars": 124.93616389156895,
+        "Mercury": 78.84051469059462,
+        "Jupiter": 67.14923954313709,
+        "Venus": 15.577415213050882,
+        "Saturn": 337.1121888538643,
+        "Rahu": 328.51761054345224,
+        "Ketu": 148.51761054345224
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Libra",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Cancer",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 20
+    },
+    "expected_lahiri": {
+      "utc": "2025-06-15T19:27:30+00:00",
+      "jd_tt": 2460842.31156463,
+      "jd_ut1": 2460842.3107665353,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 340.6599491615936,
+      "ascendant_sign": "Pisces",
+      "moon_nakshatra": 22,
+      "moon_pada": 4,
+      "planets": {
+        "Sun": 60.72485540598931,
+        "Moon": 293.31086338659674,
+        "Mars": 124.92289326322698,
+        "Mercury": 78.82724406225266,
+        "Jupiter": 67.13596891479514,
+        "Venus": 15.56414458470893,
+        "Saturn": 337.09891822552237,
+        "Rahu": 328.5043399151103,
+        "Ketu": 148.50433991511028
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Libra",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Cancer",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 20
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Moon",
+        "start": "2015-06-18T23:54:50.058925",
+        "end": "2025-06-18T13:26:25.098925"
+      },
+      {
+        "lord": "Mars",
+        "start": "2025-06-18T13:26:25.098925",
+        "end": "2032-06-18T08:30:31.626925"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2032-06-18T08:30:31.626925",
+        "end": "2050-06-18T23:15:22.698925"
+      },
+      {
+        "lord": "Jupiter",
+        "start": "2050-06-18T23:15:22.698925",
+        "end": "2066-06-19T01:41:54.762925"
+      },
+      {
+        "lord": "Saturn",
+        "start": "2066-06-19T01:41:54.762925",
+        "end": "2085-06-18T22:35:55.338925"
+      },
+      {
+        "lord": "Mercury",
+        "start": "2085-06-18T22:35:55.338925",
+        "end": "2102-06-20T07:11:36.906925"
+      },
+      {
+        "lord": "Ketu",
+        "start": "2102-06-20T07:11:36.906925",
+        "end": "2109-06-20T02:15:43.434925"
+      },
+      {
+        "lord": "Venus",
+        "start": "2109-06-20T02:15:43.434925",
+        "end": "2129-06-20T05:18:53.514925"
+      },
+      {
+        "lord": "Sun",
+        "start": "2129-06-20T05:18:53.514925",
+        "end": "2135-06-20T18:13:50.538925"
+      }
+    ]
+  },
+  {
+    "id": "moon_after",
+    "synthetic": true,
+    "local": "2025-06-16T00:59:30",
+    "zone": "Asia/Kolkata",
+    "offset_hours": 5.5,
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "utc": "2025-06-15T19:29:30+00:00",
+    "expected_true_citra": {
+      "utc": "2025-06-15T19:29:30+00:00",
+      "jd_tt": 2460842.3129535187,
+      "jd_ut1": 2460842.312155424,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 341.38727682203233,
+      "ascendant_sign": "Pisces",
+      "moon_nakshatra": 23,
+      "moon_pada": 1,
+      "planets": {
+        "Sun": 60.73945239603793,
+        "Moon": 293.342322430074,
+        "Mars": 124.93693774137665,
+        "Mercury": 78.84297247090274,
+        "Jupiter": 67.14955606572907,
+        "Venus": 15.578859468178157,
+        "Saturn": 337.11225118865804,
+        "Rahu": 328.5175370579061,
+        "Ketu": 148.5175370579061
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Libra",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Leo",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 20
+    },
+    "expected_lahiri": {
+      "utc": "2025-06-15T19:29:30+00:00",
+      "jd_tt": 2460842.3129535187,
+      "jd_ut1": 2460842.312155424,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 341.3740060792368,
+      "ascendant_sign": "Pisces",
+      "moon_nakshatra": 22,
+      "moon_pada": 4,
+      "planets": {
+        "Sun": 60.72618165324237,
+        "Moon": 293.3290516872784,
+        "Mars": 124.9236669985811,
+        "Mercury": 78.82970172810718,
+        "Jupiter": 67.13628532293352,
+        "Venus": 15.5655887253826,
+        "Saturn": 337.0989804458625,
+        "Rahu": 328.50426631511056,
+        "Ketu": 148.50426631511056
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Libra",
+      "d9_planets": {
+        "Sun": "Libra",
+        "Moon": "Cancer",
+        "Mars": "Taurus",
+        "Mercury": "Pisces",
+        "Jupiter": "Sagittarius",
+        "Venus": "Leo",
+        "Saturn": "Virgo",
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "tithi": 20
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Mars",
+        "start": "2025-06-14T07:37:18.389106",
+        "end": "2032-06-14T02:41:24.917106"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2032-06-14T02:41:24.917106",
+        "end": "2050-06-14T17:26:15.989106"
+      },
+      {
+        "lord": "Jupiter",
+        "start": "2050-06-14T17:26:15.989106",
+        "end": "2066-06-14T19:52:48.053106"
+      },
+      {
+        "lord": "Saturn",
+        "start": "2066-06-14T19:52:48.053106",
+        "end": "2085-06-14T16:46:48.629106"
+      },
+      {
+        "lord": "Mercury",
+        "start": "2085-06-14T16:46:48.629106",
+        "end": "2102-06-16T01:22:30.197106"
+      },
+      {
+        "lord": "Ketu",
+        "start": "2102-06-16T01:22:30.197106",
+        "end": "2109-06-15T20:26:36.725106"
+      },
+      {
+        "lord": "Venus",
+        "start": "2109-06-15T20:26:36.725106",
+        "end": "2129-06-15T23:29:46.805106"
+      },
+      {
+        "lord": "Sun",
+        "start": "2129-06-15T23:29:46.805106",
+        "end": "2135-06-16T12:24:43.829106"
+      },
+      {
+        "lord": "Moon",
+        "start": "2135-06-16T12:24:43.829106",
+        "end": "2145-06-16T01:56:18.869106"
+      }
+    ]
+  },
+  {
+    "id": "historical_london",
+    "synthetic": true,
+    "local": "1945-07-01T12:00:00",
+    "zone": "Europe/London",
+    "offset_hours": 2.0,
+    "latitude": 51.5074,
+    "longitude": -0.1278,
+    "utc": "1945-07-01T10:00:00+00:00",
+    "expected_true_citra": {
+      "utc": "1945-07-01T10:00:00+00:00",
+      "jd_tt": 2431637.9169824803,
+      "jd_ut1": 2431637.9166666665,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 142.1024573564187,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 25,
+      "moon_pada": 3,
+      "planets": {
+        "Sun": 76.10413802784709,
+        "Moon": 328.4289900640322,
+        "Mars": 21.465200294806507,
+        "Mercury": 92.95527252610837,
+        "Jupiter": 147.6305571140726,
+        "Venus": 30.576189588266615,
+        "Saturn": 80.59264954287373,
+        "Rahu": 76.1180875252797,
+        "Ketu": 256.1180875252797
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Libra",
+      "d9_planets": {
+        "Sun": "Aquarius",
+        "Moon": "Gemini",
+        "Mars": "Libra",
+        "Mercury": "Cancer",
+        "Jupiter": "Sagittarius",
+        "Venus": "Capricorn",
+        "Saturn": "Aries",
+        "Rahu": "Aquarius",
+        "Ketu": "Leo"
+      },
+      "tithi": 22
+    },
+    "expected_lahiri": {
+      "utc": "1945-07-01T10:00:00+00:00",
+      "jd_tt": 2431637.9169824803,
+      "jd_ut1": 2431637.9166666665,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 142.08871956453842,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 25,
+      "moon_pada": 3,
+      "planets": {
+        "Sun": 76.09040023597211,
+        "Moon": 328.41525227215715,
+        "Mars": 21.451462502931527,
+        "Mercury": 92.9415347342334,
+        "Jupiter": 147.6168193221976,
+        "Venus": 30.562451796391635,
+        "Saturn": 80.57891175099874,
+        "Rahu": 76.10434973340472,
+        "Ketu": 256.1043497334047
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Libra",
+      "d9_planets": {
+        "Sun": "Aquarius",
+        "Moon": "Gemini",
+        "Mars": "Libra",
+        "Mercury": "Cancer",
+        "Jupiter": "Sagittarius",
+        "Venus": "Capricorn",
+        "Saturn": "Aries",
+        "Rahu": "Aquarius",
+        "Ketu": "Leo"
+      },
+      "tithi": 22
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Jupiter",
+        "start": "1935-05-21T00:13:25.669850",
+        "end": "1951-05-21T02:39:57.733850"
+      },
+      {
+        "lord": "Saturn",
+        "start": "1951-05-21T02:39:57.733850",
+        "end": "1970-05-20T23:33:58.309850"
+      },
+      {
+        "lord": "Mercury",
+        "start": "1970-05-20T23:33:58.309850",
+        "end": "1987-05-21T08:09:39.877850"
+      },
+      {
+        "lord": "Ketu",
+        "start": "1987-05-21T08:09:39.877850",
+        "end": "1994-05-21T03:13:46.405850"
+      },
+      {
+        "lord": "Venus",
+        "start": "1994-05-21T03:13:46.405850",
+        "end": "2014-05-21T06:16:56.485850"
+      },
+      {
+        "lord": "Sun",
+        "start": "2014-05-21T06:16:56.485850",
+        "end": "2020-05-20T19:11:53.509850"
+      },
+      {
+        "lord": "Moon",
+        "start": "2020-05-20T19:11:53.509850",
+        "end": "2030-05-21T08:43:28.549850"
+      },
+      {
+        "lord": "Mars",
+        "start": "2030-05-21T08:43:28.549850",
+        "end": "2037-05-21T03:47:35.077850"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2037-05-21T03:47:35.077850",
+        "end": "2055-05-21T18:32:26.149850"
+      }
+    ]
+  },
+  {
+    "id": "historical_colombo",
+    "synthetic": true,
+    "local": "2003-07-12T17:45:00",
+    "zone": "Asia/Colombo",
+    "offset_hours": 6.0,
+    "latitude": 6.9271,
+    "longitude": 79.8612,
+    "utc": "2003-07-12T11:45:00+00:00",
+    "expected_true_citra": {
+      "utc": "2003-07-12T11:45:00+00:00",
+      "jd_tt": 2452832.990326204,
+      "jd_ut1": 2452832.989579321,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 248.91633964578483,
+      "ascendant_sign": "Sagittarius",
+      "moon_nakshatra": 19,
+      "moon_pada": 3,
+      "planets": {
+        "Sun": 85.84554702328425,
+        "Moon": 248.1671236799367,
+        "Mars": 314.4173314552081,
+        "Mercury": 94.05357315218212,
+        "Jupiter": 116.31689485598159,
+        "Venus": 75.606994446799,
+        "Saturn": 71.07086838912963,
+        "Rahu": 32.949651645478255,
+        "Ketu": 212.94965164547824
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Gemini",
+      "d9_planets": {
+        "Sun": "Taurus",
+        "Moon": "Gemini",
+        "Mars": "Aquarius",
+        "Mercury": "Leo",
+        "Jupiter": "Aquarius",
+        "Venus": "Aquarius",
+        "Saturn": "Capricorn",
+        "Rahu": "Capricorn",
+        "Ketu": "Cancer"
+      },
+      "tithi": 14
+    },
+    "expected_lahiri": {
+      "utc": "2003-07-12T11:45:00+00:00",
+      "jd_tt": 2452832.990326204,
+      "jd_ut1": 2452832.989579321,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 248.9009553166303,
+      "ascendant_sign": "Sagittarius",
+      "moon_nakshatra": 19,
+      "moon_pada": 3,
+      "planets": {
+        "Sun": 85.83016269412974,
+        "Moon": 248.15173935078218,
+        "Mars": 314.4019471260535,
+        "Mercury": 94.0381888230276,
+        "Jupiter": 116.30151052682706,
+        "Venus": 75.59161011764446,
+        "Saturn": 71.05548405997509,
+        "Rahu": 32.93426731632372,
+        "Ketu": 212.9342673163237
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Gemini",
+      "d9_planets": {
+        "Sun": "Taurus",
+        "Moon": "Gemini",
+        "Mars": "Aquarius",
+        "Mercury": "Leo",
+        "Jupiter": "Aquarius",
+        "Venus": "Aquarius",
+        "Saturn": "Capricorn",
+        "Rahu": "Capricorn",
+        "Ketu": "Cancer"
+      },
+      "tithi": 14
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Ketu",
+        "start": "1999-03-29T14:46:02.192722",
+        "end": "2006-03-29T09:50:08.720722"
+      },
+      {
+        "lord": "Venus",
+        "start": "2006-03-29T09:50:08.720722",
+        "end": "2026-03-29T12:53:18.800722"
+      },
+      {
+        "lord": "Sun",
+        "start": "2026-03-29T12:53:18.800722",
+        "end": "2032-03-29T01:48:15.824722"
+      },
+      {
+        "lord": "Moon",
+        "start": "2032-03-29T01:48:15.824722",
+        "end": "2042-03-29T15:19:50.864722"
+      },
+      {
+        "lord": "Mars",
+        "start": "2042-03-29T15:19:50.864722",
+        "end": "2049-03-29T10:23:57.392722"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2049-03-29T10:23:57.392722",
+        "end": "2067-03-30T01:08:48.464722"
+      },
+      {
+        "lord": "Jupiter",
+        "start": "2067-03-30T01:08:48.464722",
+        "end": "2083-03-30T03:35:20.528722"
+      },
+      {
+        "lord": "Saturn",
+        "start": "2083-03-30T03:35:20.528722",
+        "end": "2102-03-31T00:29:21.104722"
+      },
+      {
+        "lord": "Mercury",
+        "start": "2102-03-31T00:29:21.104722",
+        "end": "2119-03-31T09:05:02.672722"
+      }
+    ]
+  },
+  {
+    "id": "required_range_2099",
+    "synthetic": true,
+    "local": "2099-06-15T10:30:00",
+    "zone": "Asia/Kolkata",
+    "offset_hours": 5.5,
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "utc": "2099-06-15T05:00:00+00:00",
+    "expected_true_citra": {
+      "utc": "2099-06-15T05:00:00+00:00",
+      "jd_tt": 2487869.7094089086,
+      "jd_ut1": 2487869.7083333335,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 27",
+      "ascendant": 125.01703021543858,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 2,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 59.24598212767774,
+        "Moon": 16.979628010461113,
+        "Mars": 328.33483136134333,
+        "Mercury": 78.42954964044796,
+        "Jupiter": 139.97523518172508,
+        "Venus": 48.92981796167327,
+        "Saturn": 162.271542532951,
+        "Rahu": 336.2838259161949,
+        "Ketu": 156.28382591619493
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Virgo",
+        "Moon": "Virgo",
+        "Mars": "Gemini",
+        "Mercury": "Pisces",
+        "Jupiter": "Virgo",
+        "Venus": "Gemini",
+        "Saturn": "Aries",
+        "Rahu": "Leo",
+        "Ketu": "Aquarius"
+      },
+      "tithi": 27
+    },
+    "expected_lahiri": {
+      "utc": "2099-06-15T05:00:00+00:00",
+      "jd_tt": 2487869.7094089086,
+      "jd_ut1": 2487869.7083333335,
+      "reference": "Swiss Ephemeris 2.10.03; Moshier; geocentric apparent; whole-sign; mode 1",
+      "ascendant": 125.00301161019928,
+      "ascendant_sign": "Leo",
+      "moon_nakshatra": 2,
+      "moon_pada": 2,
+      "planets": {
+        "Sun": 59.23196352243843,
+        "Moon": 16.965609405221812,
+        "Mars": 328.32081275610403,
+        "Mercury": 78.41553103520866,
+        "Jupiter": 139.96121657648578,
+        "Venus": 48.91579935643398,
+        "Saturn": 162.2575239277117,
+        "Rahu": 336.2698073109556,
+        "Ketu": 156.26980731095568
+      },
+      "return_flags": {
+        "Sun": 65604,
+        "Moon": 65604,
+        "Mars": 65604,
+        "Mercury": 65604,
+        "Jupiter": 65604,
+        "Venus": 65604,
+        "Saturn": 65604,
+        "Rahu": 65604
+      },
+      "d9_ascendant": "Taurus",
+      "d9_planets": {
+        "Sun": "Virgo",
+        "Moon": "Virgo",
+        "Mars": "Gemini",
+        "Mercury": "Pisces",
+        "Jupiter": "Virgo",
+        "Venus": "Gemini",
+        "Saturn": "Aries",
+        "Rahu": "Leo",
+        "Ketu": "Aquarius"
+      },
+      "tithi": 27
+    },
+    "fixed_year_dasha_oracle": [
+      {
+        "lord": "Venus",
+        "start": "2093-12-25T16:32:11.165343",
+        "end": "2113-12-26T19:35:21.245343"
+      },
+      {
+        "lord": "Sun",
+        "start": "2113-12-26T19:35:21.245343",
+        "end": "2119-12-27T08:30:18.269343"
+      },
+      {
+        "lord": "Moon",
+        "start": "2119-12-27T08:30:18.269343",
+        "end": "2129-12-26T22:01:53.309343"
+      },
+      {
+        "lord": "Mars",
+        "start": "2129-12-26T22:01:53.309343",
+        "end": "2136-12-26T17:05:59.837343"
+      },
+      {
+        "lord": "Rahu",
+        "start": "2136-12-26T17:05:59.837343",
+        "end": "2154-12-27T07:50:50.909343"
+      },
+      {
+        "lord": "Jupiter",
+        "start": "2154-12-27T07:50:50.909343",
+        "end": "2170-12-27T10:17:22.973343"
+      },
+      {
+        "lord": "Saturn",
+        "start": "2170-12-27T10:17:22.973343",
+        "end": "2189-12-27T07:11:23.549343"
+      },
+      {
+        "lord": "Mercury",
+        "start": "2189-12-27T07:11:23.549343",
+        "end": "2206-12-28T15:47:05.117343"
+      },
+      {
+        "lord": "Ketu",
+        "start": "2206-12-28T15:47:05.117343",
+        "end": "2213-12-28T10:51:11.645343"
+      }
+    ]
+  }
+]
