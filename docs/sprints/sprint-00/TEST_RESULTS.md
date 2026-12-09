@@ -386,3 +386,5 @@ Open http://localhost:3000 on the PC. On the same Wi-Fi, scan the terminal QR wi
 9 December 2026 · S0-10 reconciled [foundation run 37](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48253956641). Backend, integration, mobile and secrets passed. Commercial release eligibility failed. Sprint 0 remains partially completed; see the [completion report](COMPLETION_REPORT.md).
 
 9 December 2026 · S0-12 [web candidate trace](../../compliance/evidence/web-deps-e868059/REPORT.md). Three dev dependencies confirmed at build time. Standalone package files absent; bundled retention remains unverified in the server and browser. Commercial release remains blocked.
+
+9 December 2026 · S0-12 [private webpack trace summary](../../compliance/evidence/web-deps-e868059/private-build-summary/REPORT.md): three exact lint-tool packages absent from the node and browser compiler graphs. All 23 compiler JS chunks matched the original candidate. Unmatched generated artifacts remain unverified. Commercial release remains blocked.

@@ -1,0 +1,279 @@
+{
+  "candidateBuildId": "DwssYqvZSnXQIzDzdDt5u",
+  "instrumentedBuildId": "d-8gSGZGT-XUwLqq5URvm",
+  "compilers": {
+    "nodejs": {
+      "counts": {
+        "early": 421,
+        "final": 431
+      },
+      "hits": {
+        "@humanfs/types": [],
+        "esrecurse": [],
+        "natural-compare": []
+      },
+      "chunks": [
+        {
+          "path": ".next/server/app/_not-found/page.js",
+          "sha256": "01958338d7b24138f38f7d0faa8d479a1392b788d5ff6ea93624438998259557",
+          "originalSHA256": "01958338d7b24138f38f7d0faa8d479a1392b788d5ff6ea93624438998259557",
+          "match": true
+        },
+        {
+          "path": ".next/server/app/_global-error/page.js",
+          "sha256": "246176be65bdf8ec5f3b816a5126543ea40470aa1e4df7274021f653d6494f7a",
+          "originalSHA256": "246176be65bdf8ec5f3b816a5126543ea40470aa1e4df7274021f653d6494f7a",
+          "match": true
+        },
+        {
+          "path": ".next/server/app/manifest.webmanifest/route.js",
+          "sha256": "8fd86d96d02c85724e171c3114fe1757a6878ad39951d90c90011fa55c1769fc",
+          "originalSHA256": "8fd86d96d02c85724e171c3114fe1757a6878ad39951d90c90011fa55c1769fc",
+          "match": true
+        },
+        {
+          "path": ".next/server/app/page.js",
+          "sha256": "3f3e3d085acf73548982c3ae9e6b7fe0f0b981953ab7a13df2aad9c53970080a",
+          "originalSHA256": "3f3e3d085acf73548982c3ae9e6b7fe0f0b981953ab7a13df2aad9c53970080a",
+          "match": true
+        },
+        {
+          "path": ".next/server/webpack-runtime.js",
+          "sha256": "68835a826bab0ddef47e9a0008c6625f0916f56f3e2f71f7b1de64929b20757b",
+          "originalSHA256": "68835a826bab0ddef47e9a0008c6625f0916f56f3e2f71f7b1de64929b20757b",
+          "match": true
+        },
+        {
+          "path": ".next/server/chunks/620.js",
+          "sha256": "ca43ec394db8ab703c0a7bda87ad04d5452dd15117e73bdcc61cae142e22dbc7",
+          "originalSHA256": "ca43ec394db8ab703c0a7bda87ad04d5452dd15117e73bdcc61cae142e22dbc7",
+          "match": true
+        },
+        {
+          "path": ".next/server/chunks/430.js",
+          "sha256": "9d26576acb166dcc550d362f29dfe042a217e0a2cace589f69e48c66ffe3c96a",
+          "originalSHA256": "9d26576acb166dcc550d362f29dfe042a217e0a2cace589f69e48c66ffe3c96a",
+          "match": true
+        }
+      ],
+      "graphSHA256": "f6854c9d0c851bdebe0658b13ffdacd0dc1c5e41e9d5b137da136dd2b478e9e9"
+    },
+    "edge": {
+      "counts": {
+        "early": 0,
+        "final": 0
+      },
+      "hits": {
+        "@humanfs/types": [],
+        "esrecurse": [],
+        "natural-compare": []
+      },
+      "chunks": [],
+      "graphSHA256": "0e324d03cfdfcb15f5f5c89043a719f882a62ccb37b89dd53eac2abc2f8068b9"
+    },
+    "browser": {
+      "counts": {
+        "early": 302,
+        "final": 317
+      },
+      "hits": {
+        "@humanfs/types": [],
+        "esrecurse": [],
+        "natural-compare": []
+      },
+      "chunks": [
+        {
+          "path": ".next/static/chunks/main-820d46b7c537c77a.js",
+          "sha256": "5af8037b7da385a319e56e12e39610b78926d902ddf259cc9fbe2f58b3ba54ea",
+          "originalSHA256": "5af8037b7da385a319e56e12e39610b78926d902ddf259cc9fbe2f58b3ba54ea",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/main-app-97fd3e461bae7290.js",
+          "sha256": "0903de9daf4d9924469ace0792e2ecb9c5150fe57f03779272ba5398f37c58a5",
+          "originalSHA256": "0903de9daf4d9924469ace0792e2ecb9c5150fe57f03779272ba5398f37c58a5",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/app/_not-found/page-59082a133c1d1efd.js",
+          "sha256": "8c849b55b44d9f87ce12171d02cc6b8a900485652490b9a5fff85ac441602f49",
+          "originalSHA256": "8c849b55b44d9f87ce12171d02cc6b8a900485652490b9a5fff85ac441602f49",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/app/_global-error/page-94ba12960ff1a4ca.js",
+          "sha256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "originalSHA256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/next/dist/client/components/builtin/not-found-94ba12960ff1a4ca.js",
+          "sha256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "originalSHA256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/app/layout-6fd34bc562f78a2d.js",
+          "sha256": "0eedd57ef29ab409064b7bbce6c45e3afd9015acd8a141384099834f2162bfaa",
+          "originalSHA256": "0eedd57ef29ab409064b7bbce6c45e3afd9015acd8a141384099834f2162bfaa",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/next/dist/client/components/builtin/global-error-c410e33425e10916.js",
+          "sha256": "6f35a78749d55b25d5ebb2f2432c6b38639f30125b134c8801b8c946b0e27a79",
+          "originalSHA256": "6f35a78749d55b25d5ebb2f2432c6b38639f30125b134c8801b8c946b0e27a79",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/next/dist/client/components/builtin/forbidden-94ba12960ff1a4ca.js",
+          "sha256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "originalSHA256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/next/dist/client/components/builtin/unauthorized-94ba12960ff1a4ca.js",
+          "sha256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "originalSHA256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/next/dist/client/components/builtin/app-error-94ba12960ff1a4ca.js",
+          "sha256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "originalSHA256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/app/manifest.webmanifest/route-94ba12960ff1a4ca.js",
+          "sha256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "originalSHA256": "a99f9161b3c1655d6134ec6ae8d9eda677a3efd3b3d2927d8c0db9c8c88c91ee",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/app/page-fe7351392bd4c6d6.js",
+          "sha256": "809cf91812edea38dc123f989fde510c0fdec2e5e2a99cb311bc68559a4e74d7",
+          "originalSHA256": "809cf91812edea38dc123f989fde510c0fdec2e5e2a99cb311bc68559a4e74d7",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/webpack-a28976f82e6de226.js",
+          "sha256": "1069553f2f072b6a61392619dea0ef6e5035f4df7e27f11197eb4389bea4959a",
+          "originalSHA256": "1069553f2f072b6a61392619dea0ef6e5035f4df7e27f11197eb4389bea4959a",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/framework-ea4f97ca039bd777.js",
+          "sha256": "61b92d4a1510be156591a4f12a6b5bcf70f338cf5f8db1d50e2be1305b6b761d",
+          "originalSHA256": "61b92d4a1510be156591a4f12a6b5bcf70f338cf5f8db1d50e2be1305b6b761d",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/4bd1b696-c7408084347438ae.js",
+          "sha256": "7d5ccf185a6f85ab38ce400a7f10aa0a3496eb4e9aee1e500a85e01c4222fcec",
+          "originalSHA256": "7d5ccf185a6f85ab38ce400a7f10aa0a3496eb4e9aee1e500a85e01c4222fcec",
+          "match": true
+        },
+        {
+          "path": ".next/static/chunks/794-268803444e87b940.js",
+          "sha256": "8bfac3fe4c693ea0920200567f644bfb4611397b806a88a537520d349cd29055",
+          "originalSHA256": "8bfac3fe4c693ea0920200567f644bfb4611397b806a88a537520d349cd29055",
+          "match": true
+        }
+      ],
+      "graphSHA256": "2c5896afde624dbd14c7d763b8d90499f629aa6487b666b6768371de5cea7824"
+    }
+  },
+  "otherJsComparison": [
+    {
+      "path": ".next/server/middleware-build-manifest.js",
+      "original": "12d99fb1d319dea2aa57c2493b2058a2f96016b82601f0c2a56e4798ad8c8a35",
+      "instrumented": "a3679825115a249915907126b526f452824243ce565b3d48814a16847a2edf08"
+    },
+    {
+      "path": ".next/static/DwssYqvZSnXQIzDzdDt5u/_buildManifest.js",
+      "original": "9b561775ece55e19d96292b69ee610e6fef63654b6e08e4514611bc84cc80057",
+      "instrumented": null
+    },
+    {
+      "path": ".next/static/DwssYqvZSnXQIzDzdDt5u/_ssgManifest.js",
+      "original": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00",
+      "instrumented": null
+    },
+    {
+      "path": ".next/static/d-8gSGZGT-XUwLqq5URvm/_buildManifest.js",
+      "original": null,
+      "instrumented": "90cfafd5e347406ab71c7eeed87a824b18e8c447ec9a3c691c3221ccde3260d3"
+    },
+    {
+      "path": ".next/static/d-8gSGZGT-XUwLqq5URvm/_ssgManifest.js",
+      "original": null,
+      "instrumented": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+    },
+    {
+      "path": ".next/server/interception-route-rewrite-manifest.js",
+      "original": null,
+      "instrumented": "fc5133e40acf09e6517b073ddd7b5c0c218d09938848902210f2cc13f08e1c81"
+    }
+  ],
+  "nonGraphJavaScript": [
+    {
+      "path": ".next/static/chunks/polyfills-42372ed130431b0a.js",
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "match": true
+    },
+    {
+      "path": ".next/static/d-8gSGZGT-XUwLqq5URvm/_buildManifest.js",
+      "sha256": "90cfafd5e347406ab71c7eeed87a824b18e8c447ec9a3c691c3221ccde3260d3",
+      "match": false
+    },
+    {
+      "path": ".next/static/d-8gSGZGT-XUwLqq5URvm/_ssgManifest.js",
+      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00",
+      "match": false
+    },
+    {
+      "path": ".next/server/app/_global-error/page_client-reference-manifest.js",
+      "sha256": "5644397eb7091f83e5a25dbcbb0bec9c48d57206ed04ede46ed9392f8b5ee3fb",
+      "match": true
+    },
+    {
+      "path": ".next/server/app/_not-found/page_client-reference-manifest.js",
+      "sha256": "03c235e8a3d774a40a7286aa8298fcd80fa05218b71f3d0615a6d8af6425abfd",
+      "match": true
+    },
+    {
+      "path": ".next/server/app/manifest.webmanifest/route_client-reference-manifest.js",
+      "sha256": "d07989696ed36305b2908868015c19ef71d69ac0b31a7975f1ece16f77cdc7d4",
+      "match": true
+    },
+    {
+      "path": ".next/server/app/page_client-reference-manifest.js",
+      "sha256": "fa04e65c74bf0b915a09347d54d20960f61a384b538348b468cfdb9b526c0362",
+      "match": true
+    },
+    {
+      "path": ".next/server/interception-route-rewrite-manifest.js",
+      "sha256": "fc5133e40acf09e6517b073ddd7b5c0c218d09938848902210f2cc13f08e1c81",
+      "match": false
+    },
+    {
+      "path": ".next/server/middleware-build-manifest.js",
+      "sha256": "a3679825115a249915907126b526f452824243ce565b3d48814a16847a2edf08",
+      "match": false
+    },
+    {
+      "path": ".next/server/middleware-react-loadable-manifest.js",
+      "sha256": "ad2e79ec91e2a5440840da3d8bd222c279b3b4c47e89a968327a66f6cb12eb82",
+      "match": true
+    },
+    {
+      "path": ".next/server/next-font-manifest.js",
+      "sha256": "2c0f5bbb79d07dfea405146a62d7e15a7a9e890d29e38b7db2631fcf6e480da8",
+      "match": true
+    },
+    {
+      "path": ".next/server/server-reference-manifest.js",
+      "sha256": "ce01006c00e1f63bcbfe41b3f7edd260d969b41d0a323b705c44e1ef9df13d8c",
+      "match": true
+    }
+  ]
+}

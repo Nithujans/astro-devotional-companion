@@ -174,3 +174,5 @@ Sprint 0 S0-12: Tamizharasu supplied a scoped written view on client-only 0.0.1 
 9 December 2026 · S0-12 reconciled all 15 run #37 archive identities against collected texts, shipping evidence and scoped counsel review. Commercial release remains BLOCKED. [Evidence and roles](compliance/RELEASE_CHECKLIST.md#run-37-archive-reconciliation--9-december-2026)
 
 9 December 2026 · S0-12 [web candidate trace](compliance/evidence/web-deps-e868059/REPORT.md). Three dev dependencies confirmed at build time. Standalone package files absent; bundled retention remains unverified in the server and browser. Commercial release remains blocked.
+
+9 December 2026 · S0-12 [private webpack trace summary](compliance/evidence/web-deps-e868059/private-build-summary/REPORT.md): three exact lint-tool packages absent from the node and browser compiler graphs. All 23 compiler JS chunks matched the original candidate. Unmatched generated artifacts remain unverified. Commercial release remains blocked.
