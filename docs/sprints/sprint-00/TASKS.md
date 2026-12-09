@@ -186,3 +186,5 @@ S0-12 update, 6 December 2026: [client-only counsel follow-up](../../compliance/
 9 December 2026 · S0-10 web formatting remediation passed locally. Next: verify all three hosted browser outcomes on the published fix. [Test record](TEST_RESULTS.md)
 
 9 December 2026 · S0-10 hosted browser verification COMPLETE. [Foundation run 35](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48244174937), commit f39bf153d636b2dced6fc81a3849696c992a5e9c. The [integration job](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48244174937/job/148098436184) passed web formatting and all three Playwright tests in 8.3 seconds.
+
+9 December 2026 · S0-10 backend formatting remediation passed locally. [Run 35 backend log](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48244174937/job/148098436280) flagged only tests/golden/test_book_calculations.py. Ruff 0.17.6 from uv.lock formatted that file. Hosted verification of the fix is pending; commercial release eligibility remains open.

@@ -93,15 +93,15 @@ def test_bphs_pisces_aries_birth_balance_wraparound():
 @pytest.mark.parametrize(
     ("offset_arcmin", "lord", "years"),
     [
-        (0, "Ketu", 7),        # Aswini, Makha, Moola
-        (800, "Venus", 20),    # Bharani, Poorvaphalguni, Poorvashada
-        (1600, "Sun", 6),      # Krittika, Uttarphalguni, Uttarashada
-        (2400, "Moon", 10),    # Rohini, Hasta, Sravana
-        (3200, "Mars", 7),     # Mrigasira, Chitra, Dhanista
-        (4000, "Rahu", 18),    # Aridra, Swati, Satabhisa
-        (4800, "Jupiter", 16), # Punarvasu, Visakha, Poorvabhadra
+        (0, "Ketu", 7),  # Aswini, Makha, Moola
+        (800, "Venus", 20),  # Bharani, Poorvaphalguni, Poorvashada
+        (1600, "Sun", 6),  # Krittika, Uttarphalguni, Uttarashada
+        (2400, "Moon", 10),  # Rohini, Hasta, Sravana
+        (3200, "Mars", 7),  # Mrigasira, Chitra, Dhanista
+        (4000, "Rahu", 18),  # Aridra, Swati, Satabhisa
+        (4800, "Jupiter", 16),  # Punarvasu, Visakha, Poorvabhadra
         (5600, "Saturn", 19),  # Pushyami, Anuradha, Uttarabhadra
-        (6400, "Mercury", 17), # Aslesha, Jyeshtha, Revti
+        (6400, "Mercury", 17),  # Aslesha, Jyeshtha, Revti
     ],
 )
 def test_bphs_balance_at_nakshatra_start(cycle_start_deg, offset_arcmin, lord, years):
