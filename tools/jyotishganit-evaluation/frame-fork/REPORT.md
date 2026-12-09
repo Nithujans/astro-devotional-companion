@@ -28,3 +28,11 @@ Run `python -B frame-fork/trace_moon_before.py` in the prepared isolated evaluat
 | Rahu end / Jupiter start | 2050-06-18 23:15:22.698925 | 2050-06-19 01:16:41.765369 |
 
 The first measured difference entering Dasha arithmetic is the sidereal longitude (fork minus reference: −1.1071472655658 arcseconds). Its smaller elapsed fraction puts the Moon start 2:01:19.066444 later. That same offset persists at the Moon, Mars and Rahu ends. It crosses local midnight at the 2050 transition. Substituting the fork longitude into the independent oracle reproduced the traced fork timestamps to within one microsecond. This isolates the date effect without attributing the angular difference to a specific astronomical model component. The fixed-year control and fixture hash check passed (exit 0). Calendar-year convention checks remain open.
+
+## moon_before apparent longitude components · 10 December 2026
+
+At the saved UTC instant 2025-06-15 19:27:30, the reference apparent geocentric tropical Moon (Moshier) is 317.52414318005617° and the fork (DE421/Skyfield) gives 317.52383963224946°. The separately queried apparent True Citra correction is 24.200009165117454° in the reference and the fork’s apparent Spica correction is 24.20001315821787°. The reference queries used saved UT1 JD 2460842.3107665353. Both paths subtract the correction.
+
+With fork minus reference as the sign convention, the tropical contribution is −1.092772104153″ and the correction contributes −0.014375161503″. The observed sidereal difference is −1.107147265566″. The closure residual is +8.95e−11″, consistent with floating-point arithmetic. This split identifies where the difference enters; attribution within the tropical calculation remains untested.
+
+Reproduction: run `python -B frame-fork/compare_moon_components.py` in the prepared isolated evaluation. Exit 0. The fixture hash and saved fork sidereal result were checked. Calendar-year convention checks remain open.
