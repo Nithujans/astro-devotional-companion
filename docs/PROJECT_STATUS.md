@@ -162,3 +162,5 @@ Sprint 0 S0-12: Tamizharasu supplied a scoped written view on client-only 0.0.1 
 9 December 2026 · S0-10 hosted browser verification OPEN. [Foundation run 33](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48146229242) matched commit 52ebc510a945a81e1d519d168de269b8b29f2782. The [integration job](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48146229242/job/147760832106) stopped at the web formatting check before Playwright.
 
 9 December 2026 · S0-10 web formatting blocker fixed locally. Hosted Playwright verification awaits an authorized push of the fix.
+
+9 December 2026 · S0-10 hosted browser verification COMPLETE. [Foundation run 35](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48244174937), commit f39bf153d636b2dced6fc81a3849696c992a5e9c. The [integration job](https://github.com/Nithujans/astro-devotional-companion/actions/runs/48244174937/job/148098436184) passed web formatting and all three Playwright tests in 8.3 seconds.
