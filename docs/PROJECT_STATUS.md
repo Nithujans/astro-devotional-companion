@@ -200,3 +200,9 @@ The internal M05 backend now exposes the current Mahadasha balance and eight sub
 10 December 2026 · Isolated JyotishGanit evaluation: the moon_before geometric Moon longitude gap is −1.093333″ on common axes at shared TT. Differential apparent corrections add +0.000993″. Calendar-year checks remain open. [Trace](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#moon_before-geometric-and-apparent-tropical-longitude--10-december-2026).
 
 10 December 2026 · M03 candidate planning: 54/54 direct JyotishGanit vs Swiss reference longitude checks passed across six matched True Citra cases. London and 2099 remain open. The conditional server-side plan keeps Swiss confined to isolated comparison and requires Lahiri, coverage and data approval before integration. [Evidence and plan](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#conditional-server-side-calculation-plan--10-december-2026).
+
+M03 / D-01 · JyotishGanit 0.1.7 fork inspection found a fixed True Chitra Paksha implementation and no chart-wide Lahiri mode. The six-case Lahiri comparison is blocked pending a candidate implementation. [Capability evidence](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#m03-lahiri-capability-inspection-d-01).
+
+D-01 · The [proposed independent Lahiri specification](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#d-01-proposed-independent-lahiri-specification) records the revised IAE anchor, mean/true frame handling, fork consumers and acceptance checks. Original-page and off-epoch table corroboration remain open.
+
+D-01 source follow-up: the official IAE 2024 table on p. 417 was visually verified; its precession model changed in 2021. The 1989 anchor page and a historical-model off-epoch row remain outstanding. [Acceptance tests and sources](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#d-01-published-value-test-definitions-10-december-2026).
