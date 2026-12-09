@@ -180,3 +180,5 @@ Sprint 0 S0-12: Tamizharasu supplied a scoped written view on client-only 0.0.1 
 9 December 2026 · S0-12 recorded three [inventory dispositions](compliance/RELEASE_CHECKLIST.md) for candidate e868059. Verified exclusion covers 7 server and 16 browser webpack chunks. Copied or unmatched artifacts lacking provenance remain UNVERIFIED.
 
 9 December 2026 · S0-12 [copied polyfill evidence](compliance/evidence/web-deps-e868059/POLYFILL.md). Runtime bytes match both exact upstream npm archive members. The three lint packages have no identified source import or declared runtime dependency path; embedded-code attribution remains UNVERIFIED. Release gate active.
+
+9 December 2026 · S0-12 [polyfill reproduction](compliance/evidence/web-deps-e868059/POLYFILL.md). Both upstream-source builds matched the candidate chunk SHA-256. All three tooling packages are VERIFIED EXCLUDED as modules of this polyfill. Other unresolved artifact dispositions and the commercial release gate remain open.
