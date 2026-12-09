@@ -22,23 +22,31 @@ def birth_balance(birth_moon_mas: int) -> tuple[str, Fraction]:
     return lord, Fraction((NAKSHATRA_MAS - elapsed) * years, NAKSHATRA_MAS)
 
 
+def _ordered_periods(first_lord: str) -> tuple[tuple[str, int], ...]:
+    names = [lord for lord, _ in PERIODS]
+    index = names.index(first_lord)
+    return PERIODS[index:] + PERIODS[:index]
+
+
+def mahadasha_sequence(birth_moon_mas: int) -> list[tuple[str, Fraction]]:
+    """Remaining birth period followed by the next eight full periods, in years."""
+    lord, remaining = birth_balance(birth_moon_mas)
+    following = _ordered_periods(lord)[1:]
+    return [(lord, remaining)] + [(name, Fraction(years)) for name, years in following]
+
+
 def antardasha_years(maha_lord: str) -> list[tuple[str, Fraction]]:
     """Exact durations for a complete Mahadasha, independent of date conversion."""
-    names = [lord for lord, _ in PERIODS]
-    index = names.index(maha_lord)
-    years = PERIODS[index][1]
-    order = PERIODS[index:] + PERIODS[:index]
+    order = _ordered_periods(maha_lord)
+    years = order[0][1]
     return [(lord, Fraction(years * subperiod, 120)) for lord, subperiod in order]
 
 
 def subsequent_ends(first_lord: str, first_end: date) -> list[tuple[str, date]]:
     """D-07. Requires a known first end. Undefined leap anniversaries raise ValueError."""
-    names = [lord for lord, _ in PERIODS]
-    index = names.index(first_lord)
     ends = []
     end = first_end
-    for offset in range(1, len(PERIODS)):
-        lord, years = PERIODS[(index + offset) % len(PERIODS)]
+    for lord, years in _ordered_periods(first_lord)[1:]:
         end = end.replace(year=end.year + years)
         ends.append((lord, end))
     return ends

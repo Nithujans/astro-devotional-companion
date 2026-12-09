@@ -1,11 +1,12 @@
 """M05 internal calculator for a supplied sidereal longitude, in whole arcminutes."""
 
+from fractions import Fraction
 from typing import Annotated
 
 from fastapi import APIRouter, Query
 from pydantic import BaseModel
 
-from app.modules.dasha.domain.vimshottari import birth_balance
+from app.modules.dasha.domain.vimshottari import birth_balance, mahadasha_sequence
 
 router = APIRouter(prefix="/api/v1/dasha", tags=["dasha"])
 
@@ -31,9 +32,15 @@ class Balance(BaseModel):
     ta: str
 
 
-@router.get("/balance")
-def balance(longitude_minutes: Annotated[int, Query(ge=0, lt=21600)]) -> Balance:
-    lord, duration = birth_balance(longitude_minutes * 60_000)
+class MahadashaSequence(BaseModel):
+    current_remaining: Balance
+    following_full: list[Balance]
+
+
+LongitudeMinutes = Annotated[int, Query(ge=0, lt=21600)]
+
+
+def _format_duration(lord: str, duration: Fraction) -> Balance:
     # With whole-arcminute inputs all day remainders terminate within two decimals.
     years, remainder = divmod(duration * 360, 360)
     months, remainder = divmod(remainder, 30)
@@ -55,4 +62,19 @@ def balance(longitude_minutes: Annotated[int, Query(ge=0, lt=21600)]) -> Balance
         days=days,
         en=f"{lord} — {', '.join(english)}",
         ta=f"{TAMIL_LORDS[lord]} — {', '.join(tamil)}",
+    )
+
+
+@router.get("/balance")
+def balance(longitude_minutes: LongitudeMinutes) -> Balance:
+    return _format_duration(*birth_balance(longitude_minutes * 60_000))
+
+
+@router.get("/sequence")
+def sequence(longitude_minutes: LongitudeMinutes) -> MahadashaSequence:
+    """Return the current remaining duration and eight subsequent full durations."""
+    current, *following = mahadasha_sequence(longitude_minutes * 60_000)
+    return MahadashaSequence(
+        current_remaining=_format_duration(*current),
+        following_full=[_format_duration(*period) for period in following],
     )

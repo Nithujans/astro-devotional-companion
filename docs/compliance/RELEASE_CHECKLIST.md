@@ -51,3 +51,9 @@ UNVERIFIED covers the copied polyfill, server launcher, prebuilt or vendored fra
 9 December 2026 · S0-12 [copied polyfill evidence](evidence/web-deps-e868059/POLYFILL.md). Runtime bytes match both exact upstream npm archive members. The three lint packages have no identified source import or declared runtime dependency path; embedded-code attribution remains UNVERIFIED. Release gate active.
 
 9 December 2026 · S0-12 [polyfill reproduction](evidence/web-deps-e868059/POLYFILL.md). Both upstream-source builds matched the candidate chunk SHA-256. All three tooling packages are VERIFIED EXCLUDED as modules of this polyfill. Other unresolved artifact dispositions and the commercial release gate remain open.
+
+9 December 2026 · S0-12 [launcher provenance](evidence/web-deps-e868059/LAUNCHER.md). The upstream Next.js 16.4.6 generator and candidate config reproduced all 7,878 bytes of server.js. Runtime dependency attribution remains separately scoped. Release gate active.
+
+9 December 2026 · S0-12 [server manifest replay](evidence/web-deps-e868059/SERVER_MANIFESTS.md). Both candidate build outputs reproduced byte-for-byte. The runtime ships the middleware build manifest; the interception rewrite manifest is build-only at the traced path. Commercial release gate active.
+
+9 December 2026 · S0-12 [browser manifest verification](evidence/web-deps-e868059/BROWSER_MANIFESTS.md). Shipped SSG bytes matched across build-ID directories; build manifest generator replay reproduced both distinct digests. Release gate active.

@@ -394,3 +394,27 @@ Open http://localhost:3000 on the PC. On the same Wi-Fi, scan the terminal QR wi
 9 December 2026 · S0-12 [copied polyfill evidence](../../compliance/evidence/web-deps-e868059/POLYFILL.md). Runtime bytes match both exact upstream npm archive members. The three lint packages have no identified source import or declared runtime dependency path; embedded-code attribution remains UNVERIFIED. Release gate active.
 
 9 December 2026 · S0-12 [polyfill reproduction](../../compliance/evidence/web-deps-e868059/POLYFILL.md). Both upstream-source builds matched the candidate chunk SHA-256. All three tooling packages are VERIFIED EXCLUDED as modules of this polyfill. Other unresolved artifact dispositions and the commercial release gate remain open.
+
+9 December 2026 · S0-12 [launcher provenance](../../compliance/evidence/web-deps-e868059/LAUNCHER.md). The upstream Next.js 16.4.6 generator and candidate config reproduced all 7,878 bytes of server.js. Runtime dependency attribution remains separately scoped. Release gate active.
+
+9 December 2026 · S0-12 [server manifest replay](../../compliance/evidence/web-deps-e868059/SERVER_MANIFESTS.md). Both candidate build outputs reproduced byte-for-byte. The runtime ships the middleware build manifest; the interception rewrite manifest is build-only at the traced path. Commercial release gate active.
+
+9 December 2026 · S0-12 [browser manifest verification](../../compliance/evidence/web-deps-e868059/BROWSER_MANIFESTS.md). Shipped SSG bytes matched across build-ID directories; build manifest generator replay reproduced both distinct digests. Release gate active.
+
+## Internal M05 Mahadasha sequence
+
+9 December 2026
+
+`GET /api/v1/dasha/sequence?longitude_minutes=15220` accepts absolute sidereal longitude in whole arcminutes (0–21599). At Sagittarius 13°40′, `current_remaining` is Venus, 19 years and 6 months. `following_full` lists Sun 6, Moon 10, Mars 7, Rahu 18, Jupiter 16, Saturn 19, Mercury 17 and Ketu 7 years in order. Durations use the balance endpoint’s existing units. Tests also covered the exact Venus start at 800 arcminutes, Mercury → Ketu at 6800 arcminutes, invalid longitudes and compatibility with `/balance`.
+
+Local checks ran from the mounted backend directory in the `astro-s010-ruff` container, with network disabled. The image and checkout `uv.lock` SHA-256 values matched.
+
+| Command | Result |
+| --- | --- |
+| `python -m pytest -p no:cacheprovider -q tests/test_dasha_api.py` | 5 passed |
+| `python -m pytest -p no:cacheprovider -q` | 128 passed |
+| `ruff check --no-cache app/modules/dasha tests/test_dasha_api.py` | Passed |
+| `ruff format --check --no-cache app/modules/dasha tests/test_dasha_api.py` | 3 files already formatted |
+| `mypy --cache-dir /tmp/mypy app migrations` | Passed, 12 source files |
+
+Coverage applies to arithmetic and API behavior for supplied longitudes. Independent astronomical validation and civil-date conversion are outside this increment.
