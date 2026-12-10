@@ -135,3 +135,28 @@ Run `python -B frame-fork/evaluate_modern_iae.py` from the prepared evaluation d
 | 2025-05-01 00:00:09.184 | 87159.356117627 | +0.306460595 | 87159.662578222 | −0.037421778 | 87159.7 / 87159.7 PASS |
 
 Exit 0, 2/2 passed with decimal round-half-even. The expected numbers are transcribed from the previously frozen table entries. The calculation uses no Swiss calls, coefficients or outputs. This confirms agreement at the printed precision for these instants. The model attribution remains indirect and the historical IAE 1989 source gate remains open.
+
+### Modern IAE chart integration
+
+The isolated overlay now accepts `calculate_birth_chart(..., ayanamsa_mode="modern_iae")` and reports “Modern IAE (2021 onward)”. The default and explicit `true_citra` retain the Spica-based correction. The chart computes the chosen value once and supplies it to the ascendant, planets including nodes, Panchanga, Vimshottari and motional strengths. Divisional charts use the resulting D1 data. Unsupported mode names raise ValueError. The standalone strength helper retains its prior default for existing callers.
+
+Run `python -B frame-fork/verify_chart_modes.py` from the prepared evaluation. Exit 0. Both full chart results reproduced the frozen printed values with decimal round-half-even at 0.1″: 2024-01-01 residual −0.023166617″ and 2025-05-01 residual −0.037421778″ (computed minus printed). The check verified the shifts in D1 planet longitudes and the shared correction passed to Panchanga, Vimshottari and motional strengths, and rejected an unsupported historical mode. Default True Citra reproduced all 510 saved comparison rows exactly (397 PASS, 33 FAIL, 80 UNVERIFIED). The run used the offline evaluation data, checked the frozen fixture digest and did not load the Swiss module. These benchmarks verify the correction at two instants; derived chart and date outputs still need independent acceptance evidence. Historical Lahiri verification remains open.
+
+### Independent D1 Moon longitude at the 2025 Asvini exit
+
+The [corrected IAE 2025](https://packolkata.imd.gov.in/download/IAE2025.zip), printed p. 373 (PDF p. 379), defines the end of the first Nakshatra as the geocentric Moon reaching exactly 13°20′ along the nirayana ecliptic. Printed p. 386 (PDF p. 392), Gregorian May 25 row, lists that exit at 11h12.4m IST. This supplies a known angular boundary and a rounded event time; it is not a continuously tabulated longitude with subarcsecond precision. The geographic inputs use the volume’s central station; the Moon observable is geocentric. The event epoch is 2025-05-25 11:12:24 IST = 05:42:24 UTC = 05:43:33.184 TT.
+
+In the prepared evaluation run `python -B frame-fork/compare_iae_moon.py`. The modern_iae chart returned 13.3324975020° (13°19′56.991007″) at the printed epoch. Signed shortest residual (chart minus boundary) = −3.008993″. **PASS** at the existing inclusive 0.01° independent angular limit. Separately, interpreting the table’s 0.1-minute precision as nearest rounding gives a ±3-second interval. Its endpoints had residuals −4.889849″ and −1.128137″. At +4 and +5 seconds they were −0.501184″ and +0.125768″. The chart crosses 4–5 seconds late: **FAIL** at printed-time precision, within the project’s 1-minute transition tolerance on this case. Nearest-time rounding is the diagnostic convention; the source pages establish the display precision. Exit 1 preserves the stricter discrepancy. Cause unassigned.
+
+Control replay: `python -B frame-fork/verify_chart_modes.py` exited 0, both frozen ayanamsa rows passed, and all 510 True Citra comparison rows reproduced their previous dispositions. Neither run imported Swiss. Historical Lahiri and wider planetary accuracy remain open.
+
+### Second preselected Moon exit (Bharani)
+
+Selected the next dated exit on printed p. 386 of the same corrected IAE 2025 before running the chart. The 26 May row gives Nakshatra 2 ending at 08h23.7m IST (08:23:42 IST, 02:53:42 UTC); by p. 373 its geocentric nirayana Moon boundary is 26°40′. The source PDF hash matched the previously recorded digest. Signed residuals are chart minus boundary at the printed instant.
+
+| Exit | Residual | Chart crossing relative to print | ≤36″ | Within ±3 s | Within ±60 s |
+| --- | ---: | ---: | --- | --- | --- |
+| Asvini, 25 May | −3.008993″ | +4 to +5 s | PASS | FAIL | PASS |
+| Bharani, 26 May | −2.392740″ | +3 to +4 s | PASS | FAIL | PASS |
+
+The Bharani residuals at +3 and +4 s are −0.500454″ and +0.130308″. The later crossing repeats, with a lag about one second smaller. The ±3 s test assumes rounding to nearest tenth-minute. Two consecutive rows do not establish a general bias. Running `python -B frame-fork/compare_iae_moon.py` in the prepared evaluation reproduced both rows, exit 1 for the strict printed-time checks. Swiss was not imported. Historical validation remains open.

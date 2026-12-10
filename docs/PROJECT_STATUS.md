@@ -212,3 +212,9 @@ M03 / D-01 · IAE 2025 p. 415 supplies the second modern true-ayanamsa benchmark
 M03 / D-01 · Both modern IAE editions specify IAU 2000A nutation with IAU 2006 adjustments and TT centuries. The ayanamsa footers identify the longitude term; their link to that particular series is inferred. [Source pages and unchanged benchmarks](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#modern-nutation-model-and-strength-of-the-table-evidence).
 
 M03 / D-01 · Offline modern IAE replay passed both frozen true-ayanamsa rows at 0.1″ precision using adjusted IAU 2000A. Residuals were −0.02317″ (2024) and −0.03742″ (2025). Historical D-01 remains open. [Results](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#modern-iae-two-row-numerical-replay).
+
+M03 / D-01 · The isolated JyotishGanit chart entry point supports modern IAE. Both published rows passed and the default True Citra replay matched all 510 saved rows. Historical Lahiri and production adoption remain open. [Verification](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#modern-iae-chart-integration).
+
+M03 / D-01 · The modern IAE D1 Moon passed the 0.01° angular criterion at the published Asvini exit (−3.008993″); its crossing was 4–5 seconds later than the printed epoch and failed the nearest-0.1-minute check. [Evidence and control replay](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#independent-d1-moon-longitude-at-the-2025-asvini-exit).
+
+M03 / D-01 · A preselected second IAE 2025 Moon exit (Bharani) crossed 3–4 s late versus 4–5 s for Asvini. Both meet project angular and timing limits; both miss the nearest-tenth-minute diagnostic. [Two-case replay](../tools/jyotishganit-evaluation/frame-fork/REPORT.md#second-preselected-moon-exit-bharani).
